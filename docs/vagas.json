@@ -1,34 +1,110 @@
 {
  "meta": {
-  "atualizado_em": "2026-11-29T18:42:09+00:00",
+  "atualizado_em": "2026-11-30T23:23:52+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 654,
+    "brutas": 650,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 899,
+    "brutas": 828,
     "empresas_com_erro": []
    },
    "lever": {
     "ok": true,
-    "brutas": 147,
+    "brutas": 151,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1700,
-  "aceitas_hoje": 44,
-  "novas_hoje": 0,
+  "brutas": 1629,
+  "aceitas_hoje": 46,
+  "novas_hoje": 4,
   "descartes": {
-   "nível acima de júnior": 85,
+   "nível acima de júnior": 96,
    "nível estagio desativado": 8,
-   "não é de dados": 998,
-   "antiga": 565
+   "não é de dados": 933,
+   "antiga": 546
   }
  },
  "vagas": [
+  {
+   "id": "gupy:12960340",
+   "fonte": "Gupy",
+   "titulo": "Analista de Dados e Inteligência Artificial | Campinas/SP",
+   "empresa": "Programa de Estágio Arcor 2026",
+   "local": "Campinas, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-11-30",
+   "link": "https://programadeestagioarcor.gupy.io/job/eyJqb2JJZCI6MTI5NjAzNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Apoiar as iniciativas de Dados, Analytics e Inteligência Artificial da Arcor Brasil, colaborando com as áreas de negócio e equipes corporativas para transformar dados em informação útil, facilitar a adoção de ferramentas analíticas e desenvolver casos de uso de IA que gerem valor para a organização.\nResponsabilidades e atribuiçõesLevantar necessidades de informação e análise das áreas de negócio;\nElaborar relatórios, dashboards e análises para suporte à tomada de decisão;\nParticipar de projetos de Dados e IA em atividades de levantamento, validação, testes, documentação e adoção;\nTrabalhar com equipes corporativas para garantir o uso correto de modelos de dados, métricas e ferramentas analíticas;\nRealizar controles de qualidade dos dados;\nApoiar iniciativas de governança de dados;\nCapacitar usuários em ferramentas de reporting, analytics e inteligência artificial aprovadas pela companhia.\nRequisitos e qualificaçõesGraduação completa em Engenharia de Sistemas, Ciência de Dados, Estatística, Administração ou áreas afins;\nExperiência em análise de dados, Business Intelligence, reporting e ferramentas de visualização;\nConhecimento em plataformas cloud, inteligência artificial e automação;Pós graduação será considerado um diferencial.\nInformações adicionaisVale Alimentação 🛒 Refeição no Local 🍛 Assistência Médica (Unimed) 🏥 Assistência Odontológica 🦷 Previdência Privada 💵TotalPass (Academia) 🏋️‍♀️ Cartão Multibenefícios 💳 Bônus Anual 💰 Seguro de Vida 🛡️Transporte Fretado 🚌",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-11-30T23:23:52+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12907443",
+   "fonte": "Gupy",
+   "titulo": "BI - Almoxarife",
+   "empresa": "Brasal",
+   "local": "Goiânia, Goiás",
+   "uf": "GO",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-11-30",
+   "link": "https://brasal.gupy.io/job/eyJqb2JJZCI6MTI5MDc0NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "A Brasal Incorporações, empresa renomada por suas construções de empreendimentos de alto padrão, está em busca de profissionais qualificados para integrar sua equipe.Não construímos apenas edifícios; criamos espaços que transformam vidas! Somos uma equipe apaixonada, inovadora e comprometida com a qualidade e a sustentabilidade. Se você é um profissional que acredita que cada projeto é uma nova oportunidade de fazer a diferença, queremos você no nosso time!Junte-se a nossa equipe! Candidate-se agora mesmo. Responsabilidades e atribuiçõesAcompanhar o processo de compras (solicitação, ordens de compras, pedido atendido e pedido pendente);Armazenar e identificar todos os materiais, observando as boas práticas de estocagem e recomendações do fabricante e a ficha de armazenamento de materiais;Avaliar o funcionamento dos equipamentos devolvidos e providenciar o reparo e o desconto financeiro do respectivo funcionário responsável quando necessário;Controlar a entrega e devolução de equipamentos e ferramentas utilizadas no canteiro;Controlar o acesso de pessoas dentro do almoxarifado;Controlar o inventário de equipamentos da obra;Efetuar lançamentos da movimentação de entradas e saídas de materiais do estoque;Fazer solicitação de materiais ao setor de suprimentos através do sistema de acompanhamento à obra;Imprimir o relatório de estoque do sistema de acompanhamento à obra (semanalmente) inspeciona-lo e validá-lo no estoque;Orientar os seus auxiliares;Realizar manutenção do almoxarifado, deixando-o limpo e organizado;Receber os materiais, conferindo preço e qualidade do produto, valor da nota fiscal e cnpj do fornecedor, data da solicitação e ordem de compra;Responder pelo inventário do patrimônio e equipamentos locados e por todo material estocado;Supervisionar o estoque de materiais e o estoque mínimo comunicando o engenheiro responsável quando o estoque estiver abaixo do mínimo;Requisitos e qualificaçõesQualificações Essenciais:Ensino Médio Completo;Experiência atuando em Compras e Controle de Estoque ;Entendimento sobre movimentação e armazenagem de materiais;Pacote Office (Excel, Word e PowerPoint);Diferenciais:Certificações ou cursos complementares relacionados à área de atuação;Formação em Logística ou Administração;Experiência prévia em construção civil de alto padrão.Informações adicionais🚌 Vale Transporte;🥘Alimentação no local;❤️ Seguro de Vida;🏥 Plano de Saúde;🥼 Assistência Médica e Odontológica;🥳 Folga de Aniversário;📚 Parcerias Educacionais;🥤 Descontos em Produtos (Loja Conceito).",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-11-30T23:23:52+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "greenhouse:c6bank:4754066005",
+   "fonte": "Greenhouse",
+   "titulo": "Analista de Analytics Júnior | Fraud Prevention",
+   "empresa": "C6 Bank",
+   "local": "São Paulo, Brazil",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "",
+   "publicada_em": "2026-11-30",
+   "link": "https://job-boards.greenhouse.io/c6bank/jobs/4754066005",
+   "descricao": "Nossa área de Prevenção a fraudes\n A área de prevenção a fraudes atua na identificação, prevenção e mitigação de riscos, buscando proteger nossos clientes e o banco por meio da evolução contínua de processos, produtos e ferramentas. \n O time de Dados em prevenção a fraudes apoia todas as frentes de fraudes, desde estratégia a operações, com análise de dados, automações, estudos e criação de visualizações, contribuindo para que a tomada de decisão seja concreta e com base em dados. \n Suas atividades como CSixer \n Desenvolver alertas e automações para o time de operações utilizando Python/SQL; \n Criação de relatórios e visualizações para a diretoria de fraude; \n Acompanhar os principais indicadores da área de Canais e Cartões; \n Desenvolver estudo de regras, com backtest estruturado e visualização para o time de estratégia, a fim de mitigar fraudes. \n Requisitos e experiência \n Ensino superior completo ou em andamento em Análise e Desenvolvimento de Sistemas, Ciência de Dados, Tecnologia da Informação ou áreas relacionadas; \n Perfil analítico, organizado, proativo e orientado à resolução de problemas; \n Capacidade de trabalhar de forma colaborativa e interagir com diferentes áreas; \n Conhecimentos em análise e manipulação de dados utilizando Python e SQL; \n Familiaridade com GCP, HTML e Power BI para desenvolvimento de soluções, análises e visualizações. \n Nossos benefícios \n Vale-Refeição; \n Vale-Alimentação; \n Plano de saúde e odontológico; \n Auxílio-Creche; \n Seguro de Vida; \n WellHub | TotalPass; \n Conexa | Psicologia Viva - Terapia online sem custo; \n Carbon Academy; \n Cartão C6 Carbon ; \n Carbon Spa - Salão de beleza localizado em nosso escritório; \n Carbon Care - Ambulatório localizado em nosso escritório; \n Sala de amamentação; \n Empresa Cidadã - Prorrogação do prazo da licença-maternidade e licença-paternidade; \n Bicicletário; \n Vestiário; \n Van corporativa; \n Espaço de convivência - Videog ame, mesa de sinuca, playball, churrasqueira, chopeira, lanchonete, diversos locais de descanso, redes, cesta de basquete e horta colaborativa e orgânica. \n C6 BANK \n PARA UMA VIDA EXTRAORDINÁRIA \n Atendemos pessoas físicas, MEIs e PMEs em todos os estados do Brasil. Sem agências físicas, oferecemos mais de 90 produtos e serviços financeiros feitos para todos os perfis de clientes. \n Estamos localizados em São Paulo/SP e contamos com mais de 3.000 CSixers que estão sempre a mil por hora. Em pouco mais de cinco anos, conquistamos muitos prêmios e reconhecimentos. \n No C6 Bank, acreditamos que a diversidade impulsiona a inovação e fortalece nosso ambiente de trabalho. Por isso, promovemos uma cultura inclusiva, que valoriza a equidade e garante oportunidades para todas as pessoas, independentemente de raça, cor, idade, credo, deficiência, nacionalidade, estado civil, orientação sexual, identidade ou expressão de gênero. Aqui, todo mundo é bem-vindo para ser quem é. \n Confira mais informações no vídeo abaixo:",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-11-30T23:23:52+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "lever:ciandt:d1dc0a9d-6fd5-4ab1-b8cd-1f0d24376c20",
+   "fonte": "Lever",
+   "titulo": "[ Job - 32881 ] Data Developer Jr, Brazil",
+   "empresa": "CI&T",
+   "local": "Brazil",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "Homeoffice",
+   "publicada_em": "2026-11-30",
+   "link": "https://jobs.lever.co/ciandt/d1dc0a9d-6fd5-4ab1-b8cd-1f0d24376c20",
+   "descricao": "Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.\nCom 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy. \nSomos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e inovamos todos os dias.\nImportante: se você reside na Região Metropolitana de Campinas, sua presença nos escritórios da cidade será obrigatória, conforme a política de frequencia vigente.\n\n\nEstamos em busca de uma pessoa Data Developer Júnior com vontade de aprender e desenvolver suas habilidades em administração e sustentação de bancos de dados. Essa pessoa atuará em parceria com os times técnicos e de SRE, apoiando o monitoramento, a manutenção e a evolução dos ambientes SQL Server, contribuindo para a disponibilidade, segurança e performance das bases de dados.\nPrincipais Responsabilidades e Conhecimentos\nApoiar a sustentação e o monitoramento de bancos de dados relacionais, com foco em SQL Server.\nCriar, manter e executar consultas SQL (DML e DDL), além de apoiar atividades básicas de modelagem de dados.\nRealizar leituras, ajustes e manutenções simples em Stored Procedures e Functions utilizando T-SQL.\nApoiar a identificação e resolução de problemas relacionados a acessos, bloqueios e lentidão em consultas.\nAuxiliar na gestão de segurança dos bancos de dados, incluindo permissões e concessão de acessos aos usuários.\nColaborar com os times técnicos e de SRE na análise de performance e na sustentação dos ambientes.\nTecnologias e Conhecimentos\nSQL Server e T-SQL (nível básico a intermediário).\nFerramentas de gerenciamento de bancos de dados, como SQL Server Management Studio (SSMS) ou DBeaver.\nNoções de linguagens de script para automações, como PowerShell, Shell Script ou Python.\nConhecimentos básicos de arquitetura e administração de bancos de dados relacionais.\nDiferenciais\nNoções de visualização e monitoramento de dados com Grafana, incluindo acompanhamento ou criação de dashboards.\nConhecimentos básicos de ambientes em nuvem, como Azure, AWS ou GCP.\nCursos, certificações de nível inicial (como Microsoft Azure Data Fundamentals) ou projetos acadêmicos e práticos envolvendo SQL Server.\n",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-11-30T23:23:52+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:12938825",
    "fonte": "Gupy",
@@ -45,7 +121,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -64,7 +140,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -83,7 +159,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -102,7 +178,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -121,7 +197,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -140,7 +216,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -159,7 +235,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -178,7 +254,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -216,7 +292,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -235,7 +311,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -254,7 +330,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -273,7 +349,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -292,7 +368,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -311,7 +387,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -330,7 +406,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -349,7 +425,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-24T20:39:39+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -368,7 +444,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-24T20:39:39+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -387,7 +463,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-24T20:39:39+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -425,7 +501,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -482,7 +558,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -501,7 +577,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -539,7 +615,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-20T18:36:48+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -558,7 +634,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -596,7 +672,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -653,7 +729,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -672,7 +748,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -691,7 +767,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -710,7 +786,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -729,7 +805,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-18T18:51:04+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -748,7 +824,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-18T18:51:04+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -767,7 +843,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-18T18:51:04+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -786,7 +862,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-18T18:51:04+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -805,7 +881,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-18T18:51:04+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -825,7 +901,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-18T18:51:04+00:00",
    "ultima_vez": "2026-11-29T18:42:09+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12902384",
@@ -843,7 +919,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-18T18:51:04+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -862,7 +938,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-18T18:51:04+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -881,7 +957,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-17T19:10:40+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -900,7 +976,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-17T19:10:40+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -939,7 +1015,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-17T19:10:40+00:00",
    "ultima_vez": "2026-11-29T18:42:09+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12790936",
@@ -957,7 +1033,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-17T19:10:40+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -1033,7 +1109,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-16T20:29:01+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -1052,7 +1128,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-16T20:29:01+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -1071,7 +1147,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-16T20:29:01+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {
@@ -1090,7 +1166,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-16T20:29:01+00:00",
-   "ultima_vez": "2026-11-29T18:42:09+00:00",
+   "ultima_vez": "2026-11-30T23:23:52+00:00",
    "ativa": true
   },
   {

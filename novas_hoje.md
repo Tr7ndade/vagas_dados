@@ -1,6 +1,8 @@
-# 4 vagas novas — 2026-11-30
+# 6 vagas novas — 2026-12-02
 
-- **Analista de Dados e Inteligência Artificial | Campinas/SP** · Programa de Estágio Arcor 2026 · Campinas, São Paulo · `nao_informado` — [abrir](https://programadeestagioarcor.gupy.io/job/eyJqb2JJZCI6MTI5NjAzNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **BI - Almoxarife** · Brasal · Goiânia, Goiás · `nao_informado` — [abrir](https://brasal.gupy.io/job/eyJqb2JJZCI6MTI5MDc0NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista de Analytics Júnior | Fraud Prevention** · C6 Bank · São Paulo, Brazil · `junior` — [abrir](https://job-boards.greenhouse.io/c6bank/jobs/4754066005)
-- **[ Job - 32881 ] Data Developer Jr, Brazil** · CI&T · Brazil · `junior` — [abrir](https://jobs.lever.co/ciandt/d1dc0a9d-6fd5-4ab1-b8cd-1f0d24376c20)
+- **Assessor de Planejamento Estratégico (Foco em Dados) - Sede Administrativa - Rondonópolis/MT** · Sicredi · Rondonópolis, Mato Grosso · `nao_informado` — [abrir](https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5NjkzMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analista de Dados e Inteligência Artificial | Campinas/SP** · Arcor do Brasil - Conectando Pessoas a Oportunidades · Campinas, São Paulo · `nao_informado` — [abrir](https://arcor.gupy.io/job/eyJqb2JJZCI6MTI5NjY5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Desarrollador Power BI** · Stefanini Latam · Ciudad de Buenos Aires · `junior` — [abrir](https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NjExODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **BI - Jovem Aprendiz** · Brasal · Goiânia, Goiás · `trainee` — [abrir](https://brasal.gupy.io/job/eyJqb2JJZCI6MTI5NjY3MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analista de BI (Business Intelligence) - Goiânia/Goias** · Brasil Terrenos · Goiânia, Goiás · `nao_informado` — [abrir](https://vemprabrasilterrenos.gupy.io/job/eyJqb2JJZCI6MTI5NTMwNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analista Administrativo de BI (Business Intelligence)** · Planit Gerenciamento de Projetos · Itabuna, Bahia · `nao_informado` — [abrir](https://planit.gupy.io/job/eyJqb2JJZCI6MTI5NjU3MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)

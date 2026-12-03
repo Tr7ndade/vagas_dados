@@ -1,8 +1,14 @@
-# 6 vagas novas — 2026-12-02
+# 12 vagas novas — 2026-12-03
 
-- **Assessor de Planejamento Estratégico (Foco em Dados) - Sede Administrativa - Rondonópolis/MT** · Sicredi · Rondonópolis, Mato Grosso · `nao_informado` — [abrir](https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5NjkzMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista de Dados e Inteligência Artificial | Campinas/SP** · Arcor do Brasil - Conectando Pessoas a Oportunidades · Campinas, São Paulo · `nao_informado` — [abrir](https://arcor.gupy.io/job/eyJqb2JJZCI6MTI5NjY5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Desarrollador Power BI** · Stefanini Latam · Ciudad de Buenos Aires · `junior` — [abrir](https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI5NjExODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **BI - Jovem Aprendiz** · Brasal · Goiânia, Goiás · `trainee` — [abrir](https://brasal.gupy.io/job/eyJqb2JJZCI6MTI5NjY3MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista de BI (Business Intelligence) - Goiânia/Goias** · Brasil Terrenos · Goiânia, Goiás · `nao_informado` — [abrir](https://vemprabrasilterrenos.gupy.io/job/eyJqb2JJZCI6MTI5NTMwNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista Administrativo de BI (Business Intelligence)** · Planit Gerenciamento de Projetos · Itabuna, Bahia · `nao_informado` — [abrir](https://planit.gupy.io/job/eyJqb2JJZCI6MTI5NjU3MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **PROFESSOR ADJUNTO I - PROJETO EM CIÊNCIA DE DADOS VI - IBMEC BRASILIA** · Ibmec · Brasília, Distrito Federal · `junior` — [abrir](https://ibmec.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **ASSISTENTE ADMINISTRATIVO - INTELIGÊNCIA DE DADOS E OPERAÇÕES** · Grupo Piracanjuba · Goiânia, Goiás · `nao_informado` — [abrir](https://piracanjuba.gupy.io/job/eyJqb2JJZCI6MTI5NjA0NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analista Financeiro | Foco em Dados** · Brisanet · Pereiro, Ceará · `nao_informado` — [abrir](https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI5NTU5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Águas do Sertão / Analista de Dados** · Águas do Sertão: nosso compromisso é transformar o futuro! · Maceió, Alagoas · `nao_informado` — [abrir](https://aguasdosertao.gupy.io/job/eyJqb2JJZCI6MTI2MTM0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Atendimento ao Cliente para Coleta de Dados - Catalão/GO (200h)** · Montreal | Tecnologia e Inovação · Catalão, Goiás · `nao_informado` — [abrir](https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NzIxNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Atendimento ao Cliente para Coleta de Dados - Buriti Shopping/GO (180h)** · Montreal | Tecnologia e Inovação · Aparecida de Goiânia, Goiás · `nao_informado` — [abrir](https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NzIwNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Engenheiro de Dados** · Hitss Brasil · São Paulo, São Paulo · `nao_informado` — [abrir](https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzE4ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **BI - Auxiliar de Serviços Gerais | Exclusiva PCD** · Brasal · Goiânia, Goiás · `nao_informado` — [abrir](https://brasal.gupy.io/job/eyJqb2JJZCI6MTIzMDU1MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **BI - Ajudante Geral de Obra** · Brasal · Goiânia, Goiás · `nao_informado` — [abrir](https://brasal.gupy.io/job/eyJqb2JJZCI6MTI5MDcyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **BI - Ajudante Geral de Obra** · Brasal · Goiânia, Goiás · `nao_informado` — [abrir](https://brasal.gupy.io/job/eyJqb2JJZCI6MTI5NTUxNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analista de BI Júnior - Tecnologia da Informação** · Grupo Wheaton · São Bernardo do Campo, São Paulo · `junior` — [abrir](https://wheaton.gupy.io/job/eyJqb2JJZCI6MTI5NzY1MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **ANALISTA BUSINESS INTELLIGENCE JR** · Simpress · Santana de Parnaíba, São Paulo · `junior` — [abrir](https://simpress.gupy.io/job/eyJqb2JJZCI6MTI5MzE2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)

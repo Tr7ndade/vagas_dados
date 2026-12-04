@@ -1,14 +1,10 @@
-# 12 vagas novas — 2026-12-03
+# 8 vagas novas — 2026-12-04
 
-- **PROFESSOR ADJUNTO I - PROJETO EM CIÊNCIA DE DADOS VI - IBMEC BRASILIA** · Ibmec · Brasília, Distrito Federal · `junior` — [abrir](https://ibmec.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **ASSISTENTE ADMINISTRATIVO - INTELIGÊNCIA DE DADOS E OPERAÇÕES** · Grupo Piracanjuba · Goiânia, Goiás · `nao_informado` — [abrir](https://piracanjuba.gupy.io/job/eyJqb2JJZCI6MTI5NjA0NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista Financeiro | Foco em Dados** · Brisanet · Pereiro, Ceará · `nao_informado` — [abrir](https://brisanet.gupy.io/job/eyJqb2JJZCI6MTI5NTU5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Águas do Sertão / Analista de Dados** · Águas do Sertão: nosso compromisso é transformar o futuro! · Maceió, Alagoas · `nao_informado` — [abrir](https://aguasdosertao.gupy.io/job/eyJqb2JJZCI6MTI2MTM0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Atendimento ao Cliente para Coleta de Dados - Catalão/GO (200h)** · Montreal | Tecnologia e Inovação · Catalão, Goiás · `nao_informado` — [abrir](https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NzIxNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Atendimento ao Cliente para Coleta de Dados - Buriti Shopping/GO (180h)** · Montreal | Tecnologia e Inovação · Aparecida de Goiânia, Goiás · `nao_informado` — [abrir](https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5NzIwNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Engenheiro de Dados** · Hitss Brasil · São Paulo, São Paulo · `nao_informado` — [abrir](https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzE4ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **BI - Auxiliar de Serviços Gerais | Exclusiva PCD** · Brasal · Goiânia, Goiás · `nao_informado` — [abrir](https://brasal.gupy.io/job/eyJqb2JJZCI6MTIzMDU1MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **BI - Ajudante Geral de Obra** · Brasal · Goiânia, Goiás · `nao_informado` — [abrir](https://brasal.gupy.io/job/eyJqb2JJZCI6MTI5MDcyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **BI - Ajudante Geral de Obra** · Brasal · Goiânia, Goiás · `nao_informado` — [abrir](https://brasal.gupy.io/job/eyJqb2JJZCI6MTI5NTUxNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista de BI Júnior - Tecnologia da Informação** · Grupo Wheaton · São Bernardo do Campo, São Paulo · `junior` — [abrir](https://wheaton.gupy.io/job/eyJqb2JJZCI6MTI5NzY1MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **ANALISTA BUSINESS INTELLIGENCE JR** · Simpress · Santana de Parnaíba, São Paulo · `junior` — [abrir](https://simpress.gupy.io/job/eyJqb2JJZCI6MTI5MzE2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analista de Dados** · Gradus · São Paulo, São Paulo · `nao_informado` — [abrir](https://gradus.gupy.io/job/eyJqb2JJZCI6MTI5ODkwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analista de RH | Dados e Automação** · Confidencial · Rio de Janeiro, Rio de Janeiro · `nao_informado` — [abrir](https://confidencialsaude.gupy.io/job/eyJqb2JJZCI6MTI5ODcyNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)** · NÚCLEO ENGENHARIA CONSULTIVA S.A. · Remoto · `nao_informado` — [abrir](https://nucleoengenharia.gupy.io/job/eyJqb2JJZCI6MTI5ODM2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Desenvolvedor Python / Analista de dados** · VENHA SER #SANGUELARANJA 🧡🚀 · Belo Horizonte, Minas Gerais · `nao_informado` — [abrir](https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5ODIyMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **22768-Cientista de Dados** · Hitss Brasil · Remoto · `nao_informado` — [abrir](https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI3OTM5NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **22608-Analista de Segurança de Banco de Dados JR** · Hitss Brasil · Brasília, Distrito Federal · `junior` — [abrir](https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **ANALISTA DADOS JR - Brasília - DF** · Stefanini Group · Brasília, Distrito Federal · `junior` — [abrir](https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Data Engineer** · ioasys · Santa Rita, Paraíba · `nao_informado` — [abrir](https://ioasys.gupy.io/job/eyJqb2JJZCI6MTI5ODIzNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)

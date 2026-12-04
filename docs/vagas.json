@@ -1,34 +1,186 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-03T12:36:00+00:00",
+  "atualizado_em": "2026-12-04T19:03:24+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 593,
+    "brutas": 595,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 793,
+    "brutas": 801,
     "empresas_com_erro": []
    },
    "lever": {
     "ok": true,
-    "brutas": 141,
+    "brutas": 134,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1527,
-  "aceitas_hoje": 47,
-  "novas_hoje": 12,
+  "brutas": 1530,
+  "aceitas_hoje": 44,
+  "novas_hoje": 8,
   "descartes": {
-   "nível acima de júnior": 74,
-   "nível estagio desativado": 7,
-   "não é de dados": 887,
-   "antiga": 512
+   "nível acima de júnior": 78,
+   "nível estagio desativado": 11,
+   "não é de dados": 890,
+   "antiga": 507
   }
  },
  "vagas": [
+  {
+   "id": "gupy:12989048",
+   "fonte": "Gupy",
+   "titulo": "Analista de Dados",
+   "empresa": "Gradus",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-04",
+   "link": "https://gradus.gupy.io/job/eyJqb2JJZCI6MTI5ODkwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "A Gradus é uma consultoria de gestão brasileira de grande prestígio nacional e internacional, com 30 anos de história, reconhecida pela qualidade de seus profissionais e pelo alto impacto que gera em seus clientes através das soluções analíticas que desenvolve. Como exemplo, nos últimos anos, recebemos 3 prêmios internacionais por soluções desenvolvidas por nosso time. Além disso, temos um plano de carreira acelerado e com foco na formação e capacitação de nossos colaboradores, oferecendo acesso a plataformas de aprendizado online, treinamentos presenciais e cursos de MBA patrocinados.Como analista de dados, você terá a oportunidade de desenvolver soluções de machine learning, otimização e simulação para grandes empresas do cenário nacional e internacional.Responsabilidades e atribuiçõesCompetências desejadas:Interesse em aprender com empresas de vários setores, em projetos de consultoriaCapacidade de traduzir problemas de negócio em problemas matemáticosTrabalho em equipe e bom relacionamento interpessoalRaciocínio lógico e capacidade analíticaRequisitos e qualificaçõesHabilidades desejadas:Conhecimento em ferramentas e de modelagem de dados (Python, R, Alteryx, AMPL, AnyLogic, Arena, etc)Conhecimento em ferramentas de ETL e DataViz (Excel, SQL, Tibco, Power BI, etc)Experiência com gestão de indicadores de negóciosExperiência na área de análise/ciência de dadosConsistente habilidade analítica e de resolução de problemasInformações adicionaisRemuneração e benefícios:Salário competitivo, pareado com os de consultoria de gestãoVale refeiçãoBônus anuais por performancePlano de Saúde e OdontológicoTreinamentos e eventos",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-04T19:03:24+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12987263",
+   "fonte": "Gupy",
+   "titulo": "Analista de RH | Dados e Automação",
+   "empresa": "Confidencial",
+   "local": "Rio de Janeiro, Rio de Janeiro",
+   "uf": "RJ",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-04",
+   "link": "https://confidencialsaude.gupy.io/job/eyJqb2JJZCI6MTI5ODcyNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Se você quer trabalhar com propósito e fazer a diferença na vida das pessoas, esta oportunidade pode ser para você.Empresa de grande porte do setor de saúde busca profissional para atuar na área de Dados e Automação de RH. A pessoa vai transformar dados de RH em decisões, em um ambiente que valoriza o trabalho em equipe, o desenvolvimento contínuo e a excelência.\nResponsabilidades e atribuiçõesExtrair, tratar e cruzar bases de dados provenientes de sistemas oficiais e/ou Data Lake, garantindo qualidade e consistência das informações;Construir dashboards e relatórios em Power BI e em HTML (com apoio de IA generativa), assegurando padronização de métricas, documentação de regras de negócio e rastreabilidade dos indicadores;Acompanhar os dashboards e relatórios em produção, monitorando atualizações, tratando inconsistências e garantindo a aderência às regras de negócio;Identificar oportunidades e desenvolver automações de processos e rotinas analíticas de RH com IA generativa (Microsoft Copilot e Claude), como consolidação de bases, geração de relatórios e atendimento a demandas recorrentes;Documentar regras de negócio, premissas analíticas e os fluxos automatizados com IA (prompts, etapas e ganhos obtidos);Escalar demandas estruturantes para o time técnico quando necessário.Requisitos e qualificaçõesSuperior completo em Administração, Economia, Recursos Humanos, Engenharia ou áreas correlatas;Experiência com manipulação, tratamento e análise de bases de dados;Experiência em automação de processos com IA generativa, utilizando Microsoft Copilot e Claude (construção de prompts estruturados e fluxos de trabalho automatizados);Excel avançado;Power BI intermediário ou avançado;Capacidade de estruturar análises quantitativas e priorizar demandas de negócio.Informações adicionais🏥 Assistência médica;😁 Assistência odontológica;🍽️ Vale Refeição;🛡️ Seguro de vida;🤝 Convênios com empresas parceiras;💰 Bônus por resultados.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-04T19:03:24+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12983657",
+   "fonte": "Gupy",
+   "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
+   "empresa": "NÚCLEO ENGENHARIA CONSULTIVA S.A.",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-03",
+   "link": "https://nucleoengenharia.gupy.io/job/eyJqb2JJZCI6MTI5ODM2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "A Núcleo Engenharia é uma empresa colaborativa, que valoriza\nas pessoas e incentiva o desenvolvimento dos profissionais de cada área. Por\nisso, buscamos um profissional que compartilhe da mesma ideia e seja\ncomprometido com os nossos objetivos.\nSomos uma empresa diversa e inclusiva. Nossos processos\nseletivos são conduzidos de forma imparcial, onde prevalece o respeito e a\nigualdade. Todas as vagas são disponíveis para PCD também.\nSe você se identifica com os nossos valores, #VemPraNúcleo!Responsabilidades e atribuiçõesBuscamos profissional com formação em Engenharia e\nperfil voltado ao desenvolvimento de soluções de dados, analytics e\nautomação, capaz de compreender necessidades de negócio e transformá-las em\nsoluções digitais que aumentem a produtividade, confiabilidade das informações\ne eficiência dos processos.\nProcuramos um profissional hands-on, proativo, autônomo,\ncomprometido e com disposição para aprender continuamente, inclusive sobre\nprocessos e áreas de negócio diferentes daquelas em que já possui experiência.\nO profissional deverá ser capaz de atuar desde a compreensão\ne investigação de um problema até o desenvolvimento, implantação e evolução da\nsolução, trabalhando com Databricks, SQL, Power BI, práticas de CI/CD e\ntecnologias de dados, em ambiente corporativo.\nA posição está especialmente voltada à aplicação de dados e\ntecnologia em processos relacionados a engenharia, manutenção e planejamento.Informações adicionais\n Formação\n superior completa em Engenharia, em qualquer modalidade ou área;\n Experiência\n ou conhecimento consistente em desenvolvimento de soluções utilizando Databricks;\n Conhecimento\n sólido em SQL, incluindo consultas, transformação e manipulação de\n dados;\n Conhecimento\n em práticas de CI/CD, versionamento e processos de implantação de\n soluções;\n Conhecimento\n em Microsoft Power BI, contemplando:\n desenvolvimento\n de dashboards e relatórios;\n DAX;\n Power\n Query;\n modelagem\n e transformação de dados;\n publicação,\n atualização e gerenciamento de soluções no Power BI Service.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-04T19:03:24+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12982238",
+   "fonte": "Gupy",
+   "titulo": "Desenvolvedor Python / Analista de dados",
+   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+   "local": "Belo Horizonte, Minas Gerais",
+   "uf": "MG",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-03",
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5ODIyMzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "A FCamara está em busca de uma pessoa desenvolvedora de sistemas para atuar diretamente na construção da inteligência de dados da área, automatizando processos, desenvolvendo dashboards executivos e transformando dados operacionais em decisões para os produtos de Consignado Privado, FGTS e Crediário Digital.\nResponsabilidades e atribuiçõesAtividades que o profissional irá exercer.· Discutir e buscar entender o levantamento dos requisitos, mapeamento de Processos com foco para automação de atividades para uso em Python ou IA;Construir e manter dashboards com os KPIs principais da área por produto e em visão consolidada;Desenvolver automações dos processos de conciliação em Python e R;Tratar e transformar dados dos sistemas operacionais da área para análises recorrentes;Escrever e ajustar queries em SQL para análises de comportamento de esteira e performance de produtos;Criar relatórios operacionais e gerenciais para diretoria e stakeholders;Atender demandas de dados das áreas operacionais com análises que apoiem decisões; Realizar reuniões e ou questionários, além de utilizar insumos existentes visando entender o contexto do negócio e respectivamente do processoAlinhamento com o PO do time do cliente; Criar e Manter as documentações, bem como as evidências de homologação e de aceitação atualizadas;Monitoramento e Suporte dos Processos desenvolvidos;Retroalimentar o time de projetos quanto a necessidade de adequação nas entregas visando atenuar ou evitar falhas em produção;Seguir fluxo de Monitoramento e CriseRequisitos e qualificaçõesHard Skill:· Experiência prévia em análise de dados com entregas em produção e impacto mensurável;Domínio de SQL para extração e transformação de dados;Conhecimento em Python ou R para automações e scripts;Experiência com ferramentas de BI / Tableau para construção de dashboards executivos e operacionais;Familiaridade com monitoramento de KPIs e SLAs em contexto de operações ou produtos;Formação em Ciência de Dados, Engenharia, Estatística, Sistemas de Informação ou áreas correlatas.Desejavel experiencias com ambientes Cloud, principalmente AWSDesejavel experiencias no uso de IA como apoio a desenvolvimentoSoft Skill:•Perfil que gosta de pesquisar e buscar alternativas de solução a problemas· Excelente comunicação· Pessoa que cativa os colegas e atua na equipe como um motivador dos demais perante os desafios que o time receberá· Proatividade",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-04T19:03:24+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12793969",
+   "fonte": "Gupy",
+   "titulo": "22768-Cientista de Dados",
+   "empresa": "Hitss Brasil",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-03",
+   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI3OTM5NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesDesenvolver, implementar e otimizar soluções de Inteligência Artificial Tradicional (predição, classificação, segmentação, recomendação, entre outros) e Inteligência Artificial Generativa (LLMs, agentes inteligentes, RAG e automação baseada em IA).Conduzir projetos de Ciência de Dados, desde a exploração e tratamento de dados até a construção, validação e monitoramento de modelos.Desenvolver soluções utilizando Python para processamento, análise de dados e machine learning.Estruturar e consumir dados em bancos relacionais, garantindo qualidade, performance e governança das informações.Projetar, implementar e manter pipelines de dados e integrações com diferentes fontes.Trabalhar em conjunto com áreas de negócio para identificar oportunidades e traduzir necessidades em soluções analíticas e de IA.Apoiar a evolução da arquitetura de dados e das plataformas analíticas da organização.Garantir boas práticas de desenvolvimento, documentação, versionamento e monitoramento de modelos e soluções de dados.\nRequisitos e qualificaçõesRequisitos necessáriosEnsino superior completo em cursos de Tecnologia.Experiência com Ciência de Dados e desenvolvimento de modelos de Machine Learning.Conhecimento em Inteligência Artificial Tradicional (predição, classificação, clustering, entre outros).Conhecimento em Inteligência Artificial Generativa, incluindo LLMs e agentes inteligentes.Domínio de Python e principais bibliotecas voltadas para análise e modelagem de dados.Experiência com bancos de dados relacionais e linguagem SQL.Conhecimento em PostgreSQL e/ou Amazon Aurora.Vivência em ambientes de nuvem, preferencialmente AWS.Requisitos desejáveisConhecimento e experiência com Databricks.Conhecimento em OpenSearch para indexação, busca e análise de dados.Experiência com MLOps, implantação e monitoramento de modelos em produção.Conhecimento em arquiteturas de IA Generativa, RAG (Retrieval-Augmented Generation) e engenharia de prompts.Experiência com serviços de dados e IA da AWS (SageMaker, Bedrock, Lambda, Glue, entre outros).\nInformações adicionaisQuer conhecer todas as nossas vagas? Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-04T19:03:24+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12948251",
+   "fonte": "Gupy",
+   "titulo": "22608-Analista de Segurança de Banco de Dados JR",
+   "empresa": "Hitss Brasil",
+   "local": "Brasília, Distrito Federal",
+   "uf": "DF",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-03",
+   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesGerar relatórios e pareceres com base nos dados identificados nos repositórios de logs e nas ferramentas de monitoração de banco de dados;Analisar consultas SQL executadas nos ambientes de banco de dados;Identificar oportunidades de melhoria em consultas SQL, com ênfase em segurança;Monitorar proativamente os acessos aos bancos de dados;Identificar e analisar atividades suspeitas ou não autorizadas nos ambientes de banco de dados;Apoiar a análise de registros de auditoria e eventos de acesso às informações;Contribuir para a identificação de possíveis vulnerabilidades relacionadas ao acesso e à manipulação de dados.\nRequisitos e qualificaçõesRequisitos necessários\nGraduação em TI ou em qualquer curso + pós graduação em TI (360h);\nExperiência em TI preferência em segurança da informação;\nExperiência na utilização de ferramentas de banco de dados: DB2 para z/OS e Unix; Oracle; SQL Server; CA IDMS; SYBASE; PostgreSQL; Cachè. ;Conhecimento e uso de solução de Database Activity Monitoring (DAM).Informações adicionaisQuer conhecer todas as nossas vagas? Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-04T19:03:24+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12980393",
+   "fonte": "Gupy",
+   "titulo": "ANALISTA DADOS JR - Brasília - DF",
+   "empresa": "Stefanini Group",
+   "local": "Brasília, Distrito Federal",
+   "uf": "DF",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-03",
+   "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!(Presencial)Requisitos e qualificaçõesColetar, filtrar e limpar dadosDesenvolver sistemas de banco de dadosConhecimento em governanca e gestao de dados, incluindo politicas, normativos, dados abertos, catalogacao e gestao de acessos;Capacidade de pesquisa, analise e interpretacao de normas e documentos, bem como de elaboracao e revisao de documentos institucionais;Habilidade de planejamento, organizacao e acompanhamento simultaneo de projetos, iniciativas, planos de acao e demandas;Capacidade de articulacao e comunicacao com diferentes areas, incluindo acompanhamento de solicitacoes e encaminhamentos;Habilidade para organizar e apoiar as atividades dos curadores, colegiados e das demais instancias e atores da governanca de dados, incluindo reunioes, pautas, atas e acompanhamento de deliberacoes, bem como propor e promover acoes periodicas de comunicacao para fortalecer a cultura de dados institucional.Capacidade de planejar e executar acoes de comunicacao e divulgacao institucional, incluindo acompanhamento de planos de comunicacao;Conhecimento em ferramentas Microsoft Office (Word, Excel e PowerPoint), SharePoint, Sistema Eletronico de Informacoes (SEI) e ferramentas de colaboracao e gestao de atividades;Organizacao, agilidade, autonomia e proatividade, com capacidade de priorizar demandas, cumprir prazos, acompanhar entregas simultaneas, antecipar necessidades e propor solucoes e melhorias.Ensino Superior CompletoInformações adicionais🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melhores estabelecimentos;🛫 Clube de viagens;🐶 Convênio para pets.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-04T19:03:24+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12982345",
+   "fonte": "Gupy",
+   "titulo": "Data Engineer",
+   "empresa": "ioasys",
+   "local": "Santa Rita, Paraíba",
+   "uf": "PB",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-03",
+   "link": "https://ioasys.gupy.io/job/eyJqb2JJZCI6MTI5ODIzNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "A ioasys é especialista na criação de soluções digitais para empresas que buscam evoluir de forma consistente. Combinamos estratégia, design, dados e inteligência artificial para transformar desafios complexos em soluções relevantes e escaláveis. Atuamos com centralidade no cliente, metodologias ágeis e abordagem voltada ao usuário para apoiar marcas na construção de experiências, produtos e negócios preparados para o futuro.Para a posição de Data Engineer, estamos buscando um profissional que saiba fornecer o melhor ambiente técnico para que cientistas de dados criem suas entregas, definir, gerenciar e otimizar soluções em nuvem em termos de desempenho e custos, executar e otimizar configurações de rede, escrever documentos técnicos de design relacionados ao desempenho geral, armazenamento de dados, data lake / data warehouse, CI/CD, DataOps, soluções de pipeline de dados (ETL/ELT), IaaS, PaaS e SaaS.Você fará parte de um time horizontal e transparente que não apenas valoriza suas ideias, mas também espera que você participe da construção da empresa conosco.Responsabilidades e atribuições• Elaborar documentos técnicos de arquitetura e design;• Gerenciar o ambiente Databricks;• Gerenciar componentes de nuvem AWS, Azure e GCP;• Desenvolver soluções utilizando (Java / Python / Spark / Scala);• Configurar componentes de rede em ambientes híbridos;• Definir boas práticas para armazenamento de dados relacionais e não relacionais;• Implementar melhorias em ambientes de Data Lake e Data Warehouse;• Implementar e gerenciar bancos de dados SQL e NoSQL;• Definir e desenvolver soluções de DevOps, Docker e Kubernetes;• Discutir e definir as melhores soluções para integrações de sistemas;• Apoiar a criação de processos de governança de dados;• Discutir as melhores soluções para dar suporte à estratégia de BI self-service da empresa.Requisitos e qualificações• Familiaridade com metodologias ágeis;• Experiência com Databricks, SQL, Python, ETL/ELT, Modelagem de Dados, Data Lake, Data Warehouse e ferramentas de visualização de dados;• Conhecimento em AWS CloudWatch, KMS, Glue, Lambda, S3, Redshift, Snowflake, Jenkins, GitLab, Denodo e Kubernetes;• Alta capacidade de aprendizado.Qualificações desejáveis:• Experiência em projetos internacionais é um diferencial;• Fluência em português e inglês (escrito e falado).Informações adicionaisBenefícios que fazem a diferençaQualidade de vida e bem-estar💪 Wellhub para você se manter saudável🧠 Apoio emocional: 2 consultas mensais gratuitas de terapia online no Zenklub🛍️ Descontos especiais: até 35% em produtos Alpa🐕 Licença PET: 2 dias corridos de folga ao adotar um petzinho﻿🐈‍⬛ Guapeco: plano de saúde para seu pet❤️ Seguro de vida com ampla coberturaDesenvolvimento e crescimento💡 Talks e cursos internos ministrados por nossos especialistas📚 Curso de Inglês e Espanhol para impulsionar suas habilidades nos idiomasFlexibilidade e estilo de vida🕗 Horário flexível para equilibrar vida pessoal e profissional👕 No dress code – seja você mesmo(a)!✈️ OnHappy para viagens incríveis🎂 Day Off no seu aniversárioFacilidades para o seu dia a dia🪙 Moeda interna com loja de produtos própriosVem com a gente! Se inscreve aí! :)",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-04T19:03:24+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:12976041",
    "fonte": "Gupy",
@@ -45,7 +197,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -64,7 +216,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -83,7 +235,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -102,7 +254,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -121,7 +273,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -140,7 +292,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -159,7 +311,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -178,7 +330,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -197,7 +349,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -216,7 +368,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -231,11 +383,11 @@
    "contrato": "CLT",
    "publicada_em": "2026-12-02",
    "link": "https://wheaton.gupy.io/job/eyJqb2JJZCI6MTI5NzY1MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Atuar com o time DEV de BI, elaborando os\nentregáveis, estimativas utilizando o modelo Scrum;Realizar o entendimento de necessidade de dados junto ao cliente (Brainstorm)\n(Levantamento e Especificação);Realizar levantamento de dados utilizando instruções SQL;Desenvolver processos de ETL (tratamento dos dados e carga de dados na STAGING\ne DW (Snow Flake);Demonstrar as entregas para os clientes;Auxiliar na criação e manutenção de painéis (Dashboard) com base na ferramenta\noficial de visualização da empresa.\nRequisitos e qualificaçõesFormação:\n Superior\n Completo: Tecnologia da Informação, Matemática, Estatística e áreas a fins\nConhecimentos Obrigatórios :\n Lógica\n de programação\n Modelagem\n Dimensional e relacional\n Instrução\n SQL\n Desenvolvimento\n de processo ETL (PDI)\n Metodologia\n ágil\n (Scrum/Kanban)\n Inglês\n Intermediário\nConhecimentos Desejáveis:\n Banco\n de Dados Cloud (AWS, Azure...)\n Sistema\n de versionamento de códigos (Git)\n Fundamentos\n conceito de storytelling\n Arquitect\n MSTR\n Inglês\n Técnico para Leitura\nInformações adicionais Benefícios:\n Assistência\n Médica;\n Assistência\n Odontológica;\n Estacionamento\n ou Freado;\n Refeição\n no local;\n Cesta\n Básica;\n Seguro\n de Vida\n Convênio\n Farmácia\n WellHub\n P.R.E.",
+   "descricao": "Atuar com o time DEV de BI, elaborando os\nentregáveis, estimativas utilizando o modelo Scrum;Realizar o entendimento de necessidade de dados junto ao cliente (Brainstorm)\n(Levantamento e Especificação);Realizar levantamento de dados utilizando instruções SQL;Desenvolver processos de ETL (tratamento dos dados e carga de dados na STAGING\ne DW (Snow Flake);Demonstrar as entregas para os clientes;Auxiliar na criação e manutenção de painéis (Dashboard) com base na ferramenta\noficial de visualização da empresa.\nRequisitos e qualificaçõesFormação:\n Superior\n Completo: Tecnologia da Informação, Matemática, Estatística e áreas a fins\nConhecimentos Obrigatórios :\n Lógica\n de programação\n Modelagem\n Dimensional e relacional\n Instrução\n SQL\n Desenvolvimento\n de processo ETL (PDI)\n Metodologia\n ágil\n (Scrum/Kanban)\n Inglês\n Intermediário\nConhecimentos Desejáveis:\n Banco\n de Dados Cloud (AWS, Azure...)\n Sistema\n de versionamento de códigos (Git)\n Fundamentos\n conceito de storytelling\n Arquitect\n MSTR\n Inglês\n Técnico para Leitura\nInformações adicionais Benefícios:\n Assistência\n Médica;\n Assistência\n Odontológica;\n Estacionamento\n ou Fretado;\n Refeição\n no local;\n Cesta\n Básica;\n Seguro\n de Vida\n Convênio\n Farmácia\n WellHub\n P.R.E.",
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -254,7 +406,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -273,7 +425,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -292,7 +444,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -311,7 +463,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -330,7 +482,7 @@
    "nivel": "trainee",
    "motivo_nivel": "título/contrato de trainee ou aprendiz",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -350,7 +502,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12965702",
@@ -368,7 +520,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -406,7 +558,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -425,7 +577,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -463,7 +615,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -482,7 +634,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -501,7 +653,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -520,7 +672,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -539,7 +691,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -558,7 +710,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -577,7 +729,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -596,7 +748,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -634,7 +786,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -642,7 +794,7 @@
    "fonte": "Gupy",
    "titulo": "Administrador de Dados Jr.",
    "empresa": "PagBank",
-   "local": "São Paulo, São Paulo",
+   "local": "Sao Paulo, São Paulo",
    "uf": "SP",
    "brasil": true,
    "modalidade": "hibrido",
@@ -653,7 +805,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -672,7 +824,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -691,7 +843,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -711,7 +863,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12915904",
@@ -729,7 +881,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -748,7 +900,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -768,7 +920,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-24T20:39:39+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12935887",
@@ -786,7 +938,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-24T20:39:39+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -806,7 +958,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-24T20:39:39+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12867693",
@@ -843,7 +995,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -900,7 +1052,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-12-03T12:36:00+00:00",
+   "ultima_vez": "2026-12-04T19:03:24+00:00",
    "ativa": true
   },
   {
@@ -920,7 +1072,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "lever:ciandt:e7de1475-a9a0-4cb1-86d0-6bf3bf0914a7",
@@ -958,7 +1110,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-20T18:36:48+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12923220",
@@ -977,7 +1129,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12922439",
@@ -1015,7 +1167,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12815457",
@@ -1072,7 +1224,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12922569",
@@ -1091,7 +1243,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12921860",
@@ -1110,7 +1262,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12913306",

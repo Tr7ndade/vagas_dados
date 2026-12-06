@@ -1,2 +1,2 @@
-# 0 vagas novas — 2026-12-05
+# 0 vagas novas — 2026-12-06
 

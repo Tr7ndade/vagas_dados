@@ -1,15 +1,15 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-05T18:46:24+00:00",
+  "atualizado_em": "2026-12-06T18:44:09+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 590,
+    "brutas": 585,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 797,
+    "brutas": 799,
     "empresas_com_erro": []
    },
    "lever": {
@@ -18,14 +18,14 @@
     "empresas_com_erro": []
    }
   },
-  "brutas": 1520,
-  "aceitas_hoje": 44,
+  "brutas": 1517,
+  "aceitas_hoje": 43,
   "novas_hoje": 0,
   "descartes": {
    "nível estagio desativado": 12,
    "nível acima de júnior": 81,
-   "não é de dados": 884,
-   "antiga": 499
+   "não é de dados": 886,
+   "antiga": 495
   }
  },
  "vagas": [
@@ -45,7 +45,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -64,7 +64,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -83,7 +83,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -102,7 +102,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -121,7 +121,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -140,7 +140,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -159,7 +159,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -178,7 +178,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -197,7 +197,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -216,7 +216,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -235,7 +235,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -254,7 +254,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -273,7 +273,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -292,7 +292,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -311,7 +311,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -330,7 +330,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -349,7 +349,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -368,7 +368,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -387,7 +387,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -406,7 +406,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -425,7 +425,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -444,7 +444,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -463,7 +463,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -482,7 +482,7 @@
    "nivel": "trainee",
    "motivo_nivel": "título/contrato de trainee ou aprendiz",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -520,7 +520,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -558,7 +558,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -577,7 +577,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -615,7 +615,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -634,7 +634,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -653,7 +653,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -672,7 +672,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -691,7 +691,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -710,7 +710,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -729,7 +729,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -748,7 +748,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -787,7 +787,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
    "ultima_vez": "2026-12-05T18:46:24+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12601655",
@@ -805,7 +805,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -824,7 +824,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -843,7 +843,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -881,7 +881,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -900,7 +900,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -938,7 +938,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-24T20:39:39+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -995,7 +995,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -1052,7 +1052,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-12-05T18:46:24+00:00",
+   "ultima_vez": "2026-12-06T18:44:09+00:00",
    "ativa": true
   },
   {
@@ -2576,25 +2576,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12839697",
-   "fonte": "Gupy",
-   "titulo": "ANALISTA DE DADOS JR - ( HIBRIDO / RJ)  - RHA4494",
-   "empresa": "Spread Tecnologia",
-   "local": "Rio de Janeiro, Rio de Janeiro",
-   "uf": "RJ",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-06",
-   "link": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI4Mzk2OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Venha fazer parte de uma empresa que ama transformar com tecnologia e abraça a diversidade em todas as suas formas!Requisitos e qualificações\nEstamos em busca de um(a) Analista de Dados com experiência em linguagem R para atuar na análise, tratamento e interpretação de dados, contribuindo para a geração de insights estratégicos, automação de processos e apoio à tomada de decisões.ResponsabilidadesDesenvolver análises estatísticas e modelos utilizando a linguagem R.Realizar extração, tratamento, transformação e análise de grandes volumes de dados.Criar e automatizar rotinas de processamento e análise de dados.Desenvolver relatórios, dashboards e indicadores de desempenho (KPIs).Identificar tendências, padrões e oportunidades de melhoria por meio dos dados.Trabalhar com bancos de dados relacionais e consultas SQL.Apoiar áreas de negócio na construção de análises e soluções orientadas a dados.Garantir qualidade, consistência e confiabilidade das informações.Requisitos técnicosExperiência prática com programação em R para análise e manipulação de dados.Conhecimentos em SQL e bancos de dados.Experiência com análise exploratória de dados (EDA).Conhecimentos em estatística descritiva e inferencial.Experiência com tratamento, limpeza e transformação de dados.Conhecimento em visualização de dados e construção de indicadores.Familiaridade com ferramentas de BI, como Power BI.Conhecimento em Excel avançado.Formação superior em Ciência de Dados, Estatística, Matemática, Ciência da Computação, Engenharia ou áreas correlatas.DiferenciaisConhecimentos em Python.Experiência com pacotes R, como dplyr, tidyr, ggplot2 e Shiny.Experiência com modelagem estatística, séries temporais e modelos preditivos.Conhecimentos em Machine Learning.Experiência com ambientes de nuvem (Azure, AWS ou GCP).Vivência em empresas dos setores de energia, gás, utilities ou infraestrutura.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-06T17:29:18+00:00",
-   "ultima_vez": "2026-11-06T17:29:18+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12811440",
    "fonte": "Gupy",
    "titulo": "Especialista I - Analytics e Estratégia Comercial",
@@ -3355,25 +3336,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12817647",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados",
-   "empresa": "Gradus",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-30",
-   "link": "https://gradus.gupy.io/job/eyJqb2JJZCI6MTI4MTc2NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Gradus é uma consultoria de gestão brasileira de grande prestígio nacional e internacional, com 30 anos de história, reconhecida pela qualidade de seus profissionais e pelo alto impacto que gera em seus clientes através das soluções analíticas que desenvolve. Como exemplo, nos últimos anos, recebemos 3 prêmios internacionais por soluções desenvolvidas por nosso time. Além disso, temos um plano de carreira acelerado e com foco na formação e capacitação de nossos colaboradores, oferecendo acesso a plataformas de aprendizado online, treinamentos presenciais e cursos de MBA patrocinados.Como analista de dados, você terá a oportunidade de desenvolver soluções de machine learning, otimização e simulação para grandes empresas do cenário nacional e internacional.Responsabilidades e atribuiçõesCompetências desejadas:Interesse em aprender com empresas de vários setores, em projetos de consultoriaCapacidade de traduzir problemas de negócio em problemas matemáticosTrabalho em equipe e bom relacionamento interpessoalRaciocínio lógico e capacidade analíticaRequisitos e qualificaçõesHabilidades desejadas:Conhecimento em ferramentas e de modelagem de dados (Python, R, Alteryx, AMPL, AnyLogic, Arena, etc)Conhecimento em ferramentas de ETL e DataViz (Excel, SQL, Tibco, Power BI, etc)Experiência com gestão de indicadores de negóciosExperiência na área de análise/ciência de dadosConsistente habilidade analítica e de resolução de problemasInformações adicionaisRemuneração e benefícios:Salário competitivo, pareado com os de consultoria de gestãoVale refeiçãoBônus anuais por performancePlano de Saúde e OdontológicoTreinamentos e eventos",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-06T17:29:18+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12791611",
    "fonte": "Gupy",
    "titulo": "Cientista de Dados (Sustentação de Modelos)",
@@ -3830,25 +3792,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12682531",
-   "fonte": "Gupy",
-   "titulo": "BI - Oficial de Manutenção (Pedreiro e Pintor)",
-   "empresa": "Brasal",
-   "local": "Brasília, Distrito Federal",
-   "uf": "DF",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://brasal.gupy.io/job/eyJqb2JJZCI6MTI2ODI1MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Brasal Incorporações, empresa renomada por suas construções de empreendimentos de alto padrão, está em busca de profissionais qualificados para integrar sua equipe de produção de obras.Você é um pedreiro, eletricista ou pintor talentoso, com experiência em obras de construção civil de excelência?Então esta é a sua chance de fazer parte de uma das empresas líderes no setor de incorporação imobiliária.Junte-se a nossa equipe! Candidate-se agora mesmo.Responsabilidades e atribuições Aplicar fundo preparador para a pintura antes de aplicar a massa de pintura;Aplicar massa e lixar a superfície para que não haja imperfeições;Aplicar tinta de acordo com a especificação de projeto;Auxiliar atividades de acordo com a demanda dos profissionais com os quais esteja trabalhando;Auxiliar na carga e descarga de materiais;Auxiliar nas atividades operacionais rotineiras relacionadas aos atendimentos de assistência técnica;Executar demandas oriundas de solicitações de assistência técnica, conforme orientação do superior imediato;Executar limpeza do local após a realização dos serviços de manutenção;Executar serviços de elevação de blocos cerâmicos, de concreto e elementos vazados;Instalar tubulações, distribuir, assentar e vedar tubulações, fixar redes, frenar tubulações, identificar com cores as tubulações conforme finalidade;Montar os tubos e conexões no local a ser aplicado;Para manutenção de pintura, verificar se a superfície está limpa e livre de material pulverulento;Proteger as instalações após a realização do teste;Realizar a aplicação de chapisco, taliscamento, reboco, requadrações em geral, contrapiso, assentamentos de contramarco, porta corta fogo, colocação de tela, aperto de alvenaria, lavagem de estrutura e preparação de argamassas;Realizar a limpeza e manutenção básica de ferramentas que estão sob seus cuidados;Realizar a proteção e sinalização das áreas a serem trabalhadas;Realizar concretagens de lajes, pilares, pilaretes cintas, canaletas e estruturas pré-moldadas;Realizar o assentamento de cerâmicas, soleiras e peitoris;Realizar o preparo, medição, homogeneização e abastecimento de argamassas;Realizar serviços de mapeamento de nível, taliscamento e marcação de alvenaria;Realizar serviços em unidades de clientes, habitadas ou não, e em áreas comuns de condomínios;Selecionar materiais a serem aplicados de acordo com a manutenção solicitada;Testar cada tipo de instalação após a montagem de acordo com a exigência do fabricante;Utilizar Equipamentos de Proteção Individuais – EPI’s e Equipamentos de Proteção Coletivas – EPC’s de acordo com a recomendação do fabricante;Verificar se a superfície foi toda coberta pela tinta;Verificar se há interferências das instalações hidráulicas com outras instalações;Requisitos e qualificaçõesQualificações Essenciais:Ensino Fundamental;Experiência atuando no pós-obra (manutenção predial);Diferenciais:Curso técnico ou profissionalizante na área de construção civil;Experiência prévia em construção de alto padrão;Familiaridade com a leitura e interpretação de plantas e projetos;Informações adicionaisSalário + Gratificação;🚌 Vale Transporte;💳 Vale Alimentação;❤️ Seguro de Vida;🥼 Assistência Médica e Odontológica;🥳 Folga de Aniversário;📚 Parcerias Educacionais;🥤 Descontos em Produtos (Loja Conceito).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-06T17:29:18+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12802239",
    "fonte": "Gupy",
    "titulo": "ANALISTA DE BUSINESS ANALYTICS",
@@ -4188,120 +4131,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-04T20:49:57+00:00",
    "ultima_vez": "2026-11-09T20:43:38+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12778250",
-   "fonte": "Gupy",
-   "titulo": "Cientista de Dados | Machine Learning, NLP & IA Generativa",
-   "empresa": "Stefanini Group",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-23",
-   "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI3NzgyNTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!#LI-REMOTE#LI-LV1Responsabilidades e atribuiçõesEstamos em busca de uma pessoa Cientista de Dados com experiência em Machine Learning, Processamento de Linguagem Natural (NLP) e IA Generativa, que queira atuar no desenvolvimento e na avaliação de soluções inteligentes, desde a experimentação até o apoio à implantação em produção.Se você gosta de desafios técnicos, tem curiosidade para investigar problemas complexos e se preocupa com a qualidade, a segurança e a confiabilidade das soluções de IA, essa oportunidade pode ser para você! 💡Buscamos uma pessoa que combine conhecimento técnico, autonomia e pensamento crítico, com capacidade de transformar desafios complexos em soluções de IA confiáveis, escaláveis e úteis para o negócio.\n🔎 Principais responsabilidadesDesenvolver, construir e validar modelos preditivos utilizando técnicas de Machine Learning.Aplicar técnicas de NLP e IA Generativa para desenvolver soluções baseadas em dados e linguagem natural.Trabalhar com Transformers, embeddings, busca semântica e arquiteturas RAG.Desenvolver aplicações com LLMs utilizando frameworks como LangChain ou LangGraph.Avaliar a qualidade e a confiabilidade das aplicações de IA, considerando precisão das respostas, alucinações, segurança, privacidade e implementação de guardrails.Apoiar a implantação, o monitoramento e a evolução dos modelos e aplicações em produção.Utilizar boas práticas de versionamento de código e colaborar com as equipes envolvidas no desenvolvimento das soluções.Investigar problemas, propor melhorias e contribuir para a evolução contínua das aplicações de Inteligência Artificial.\nRequisitos e qualificações\n🛠️ Requisitos obrigatóriosDomínio de Python, SQL, estatística e Machine Learning.Experiência prática na construção e validação de modelos preditivos.Experiência prática com NLP e IA Generativa.Conhecimento de Transformers e bibliotecas como Hugging Face.Experiência com embeddings, busca semântica e arquiteturas RAG.Conhecimento de pelo menos um framework de orquestração de aplicações com LLMs, como LangChain ou LangGraph.Experiência na avaliação de aplicações baseadas em LLMs, considerando qualidade das respostas, alucinações, segurança, privacidade e guardrails.Conhecimento de Git e capacidade de apoiar a implantação e o monitoramento de soluções em produção.Autonomia técnica, pensamento analítico e boa comunicação.✨ Conhecimentos que serão diferenciaisExperiência com processamento de textos clínicos e documentos não estruturados.Conhecimento de técnicas de avaliação de LLMs, incluindo LLM as a Judge.Vivência com Databricks, Spark, MLflow, Docker, Airflow ou Azure Data Factory.Conhecimento de APIs de inferência, infraestrutura como código e observabilidade.Experiência com ambiente de nuvem Azure.Experiência com dados de saúde, LGPD, validação clínica, interoperabilidade e qualidade de dados clínicos.\nInformações adicionaisModelo de Atuação: RemotoModelo de Contratação: CLT Stefanini 🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melhores estabelecimentos;🛫 Clube de viagens;🐶 Convênio para pets.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-06T17:29:18+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12693734",
-   "fonte": "Gupy",
-   "titulo": "ANALISTA DE BANCO DE DADOS JR (DBA)",
-   "empresa": "Rodobens",
-   "local": "São José do Rio Preto, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-23",
-   "link": "https://rodobenscarreiras.gupy.io/job/eyJqb2JJZCI6MTI2OTM3MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Sobre a Rodobens:Com mais de 70 anos no mercado, a Rodobens é um dos maiores grupos financeiros do Brasil e tem ajudado milhares de pessoas a tirarem seus planos do papel e realizarem seus sonhos, independentemente do tamanho deles.Contando com serviços de: consórcio, empréstimo, concessionárias próprias, financiamentos, seguros, telemedicina, e-commerce pra peças de automóveis, locação de veículos pessoais e de veículos comerciais, a Rodobens tem cada vez mais colocado clientes como o centro de seus valores e prezado pela inovação e praticidade.Por que a Rodobens?Narrando uma história de conquistas desde 1949, a Rodobens está sediada em São José do Rio Preto, mas possui uma unidade de negócio em São Paulo e diversas concessionárias espalhadas por todo o Brasil.Aqui na Rodobens nós incentivamos que cada pessoa seja ela mesma. Acreditamos que diferentes visões e vivências são essenciais para o desenvolvimento da empresa e para a construção de um ambiente acolhedor.Somos uma empresa que respeita a pluralidade de identidades e trabalha para promover uma cultura inclusiva. Não fazemos distinção de raça, cor, religião, identidade de gênero, orientação sexual, nacionalidade, deficiência ou idade em nenhuma etapa do processo seletivo, reforçando nosso compromisso com a diversidade.A Rodobens é certificada peloGreat Place to Work (GPTW), reconhecimento que reflete nossa cultura de cuidado, desenvolvimento e resultado. Aqui, você encontra um ambiente colaborativo, desafios reais de negócio e espaço para protagonismo de carreira. Venha construir com a gente.Saiba mais sobre a área de atuaçãoÁreas CompartilhadasAs Áreas Compartilhadas Rodobens são formadas pelo Centro de Serviços Compartilhados (CSC) e Corporativo. Essas áreas são responsáveis pelos processos transacionais e estratégicos das Unidades Comerciais da Rodobens, compreendem, portanto: Controladoria, Finanças, Gente&Gestão, Marketing, Jurídico e Tecnologia da Informação.Responsabilidades e atribuições🎯 No dia a dia você irá:﻿Apoiar na gestão e manutenção de bancos de dados.Realizar atividades de criação, atualização e exclusão de usuários, bem como a administração de permissões.Dar suporte ao time no atendimento de chamados técnicos relacionados a banco de dados.Acompanhar e monitorar os ambientes de banco de dados utilizando as ferramentas disponíveis.Auxiliar na validação de scripts e na análise de desempenho dos bancos de dados.\nRequisitos e qualificações📝Para participar do nosso processo você precisa ter:\nEscolaridade: Ensino Superior Completo (Ciencia da Computação, Engenharia da Computação)Habilidades:Perfil analítico, organizado e proativo.Capacidade de atuar em ambientes críticos e sob pressão.Boa comunicação e trabalho em equipe.Visão voltada para estabilidade, segurança e melhoria contínua.Conhecimento obrigatório:Conhecimentos em SQL ServerNoções de comandos SQL (SELECT, INSERT, UPDATE, DELETE, PROCEDURE, VIEWS)Conhecimento diferencial:Oracle Database, PostgreSQL, Azure SQL, MySQL, ZabbixIdioma: Inglês\nInformações adicionais📍 Local de trabalho:TI | Infraestrutura | São José do Rio Preto/SP ✅ Modelo de trabalho: Hibrido 📌 Benefícios pra você!VR ou VAVale transporteAssistência médicaAssistência odontológicaAuxílio farmáciaDescontos especiais em produtos comercializados pela Rodobens e parceiros credenciadosCursos e treinamentos em várias competências na Universidade RodobensSeguro de vida em grupoSessões de psicoterapiaPPRPrograma de Saúde Financeira – Super RicoWellhub Day Off de aniversárioClube de Vantagens Rodobens: Descontos especiais em produtos e serviços.Tá afim de fazer o bem? Aqui na Rodobens proporcionamos oportunidades de participar em várias ações de voluntariado🕑 Jornada de trabalho:De segunda a sexta-feira, 8h as 18h, com 1h de almoço.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-06T17:29:18+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12775292",
-   "fonte": "Gupy",
-   "titulo": "Data Engineer",
-   "empresa": "Stefanini Latam",
-   "local": "Santiago",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-23",
-   "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI3NzUyOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "¡Se parte de Stefanini!En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor¡Data Engineer!Responsabilidades y atribucionesResponsabilidadesComprender las necesidades del cliente y traducir las necesidades del negocio en soluciones basadas en datos para el equipoImplementar y mantener soluciones de datos, con enfoque en la toma de decisionesGarantizar la seguridad y la fiabilidad de las operaciones, garantizando la disponibilidad y el rendimiento de los datosGarantizar la seguridad de los datos y el rendimiento del proyectoCrear y mantener procesos ETLRealizar la ingesta y transformación de datos para el equipo de FinanzasCrear y estructurar el Data LakeRequisitos y calificacionesRequisitosSQL Looker, Metabase u otras plataformas de datos de autoservicio | Para ponerse siempre en el lugar del clienteTableau, Power BI u otras herramientas de visualización de datos Python GCPUso de IAJira Informaciones adicionalesbeneficios Stefanini",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-06T17:29:18+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12744774",
-   "fonte": "Gupy",
-   "titulo": "Analista de BI JR - (Presencial)",
-   "empresa": "ESSENTIA GROUP",
-   "local": "Palhoça, Santa Catarina",
-   "uf": "SC",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-23",
-   "link": "https://essentiagroup.gupy.io/job/eyJqb2JJZCI6MTI3NDQ3NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Estamos em busca de profissionais apaixonados pela área de BI. A Essentia Group desenvolve soluções inovadoras para as mais diversas especialidades da área da saúde, sempre buscando melhorar a vida das pessoas. Devido a isto, buscamos importar as melhores matérias- primas, embalagens e maquinários de produção. Realizando também, a exportação de nossos produtos para outros países. Se você quer fazer parte disso tudo, vem trabalhar conosco!Responsabilidades e atribuiçõesAtuar em melhorias do BI e CRM, buscando demandas da área correlata, gestores e analistas dos setores operacionais, trazendo novas soluções e ideias, e monitorando demandas e projetos;Auxiliar nas demandas operacionais, ajudando na inovação, manutenção e melhorias de painéis e planilhas.Analisar e sugerir melhorias nos fluxos de operação correlacionadas a área de BI e CRM.Apoiar na implantação e aprimoramento de reports, atuando como interface com clientes internos.Colaborar na comunicação entre diferentes departamentos e equipes da organização.Monitorar tendências tecnológicas e coletar dados para análises.Desenvolver e atualizar relatórios conforme necessário.Requisitos e qualificações*Possuir ensino superior completo em Administração, Economia, Matemática/Estatística, Engenharia ou áreas afins;*Possuir conhecimento avançado em Excel;*Ter experiência com dashboards gerenciais;*Possuir nível de Inglês Intermediário;*Possuir experiência anterior na área de inteligência de mercado;Informações adicionaisBenefíciosVale-Alimentação ou Refeição de R$ 30,00 por dia (sem desconto de 20%);Vale-Transporte ou Vale combustível (sem desconto de 6%);Plano de Saúde Unimed (mensalidade coberta pela empresa);Plano Odontológico Uniodonto;Bônus de Merecimento;﻿Gympass (Wellhub);Kit polivitamínico mensal;Produtos da linha Essential Nutrition disponíveis nos refeitórios;Seguro de Vida;Desconto de 50% em nossos produtos;Rede de descontos em lojas e restaurantes;Presente de final de ano;Sala de meditação/ descanso;Programa de promoção à saúde com atendimento médico, pediátrico e psicológico;Projeto Be Generous - suplementação para as colaboradoras durante a gestação;Convênio com faculdades, cursos de idiomas e escolas educação infantil;Bolsa de Auxílio Educação de até 50% do valor do curso;Horário de Trabalho: De segunda a quinta das 08:00 às 18:00 e sexta das 08:00 às 17:00 ( Presencial)",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-06T17:29:18+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12770244",
-   "fonte": "Gupy",
-   "titulo": "BI - Recepcionista Atendente",
-   "empresa": "Brasal",
-   "local": "Uberlândia, Minas Gerais",
-   "uf": "MG",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-23",
-   "link": "https://brasal.gupy.io/job/eyJqb2JJZCI6MTI3NzAyNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Brasal Incorporações, empresa renomada por suas construções de empreendimentos de alto padrão, está em busca de profissionais qualificados para integrar sua equipe.Não construímos apenas edifícios; criamos espaços que transformam vidas! Somos uma equipe apaixonada, inovadora e comprometida com a qualidade e a sustentabilidade. Se você é um profissional que acredita que cada projeto é uma nova oportunidade de fazer a diferença, queremos você no nosso time!Junte-se a nossa equipe! Candidate-se agora mesmo. Responsabilidades e atribuiçõesAgendar e acompanhar corretores e clientes nas visitas nas obras;Apresentar a unidade decorada aos clientes e corretores;Auxiliar na realização de eventos internos;Conferir o inventário do stand diariamente;Controlar chaves e registrar informações do decorado;Coordenar a utilização das salas de atendimento e treinamento;Efetuar e atender ligações telefônicas, filtrar os assuntos, encaminhar as ligações e transmitir recado;Efetuar e fazer o controle e compras de materiais de escritório, limpeza e copa;Elaborar relatório de controle de atendimentos realizados pelos corretores e pelas imobiliárias;Elaborar relatório de controle de visitas motivadas e espontâneas dos clientes;Encaminhar os clientes para atendimento com os corretores;Processar a correspondência recebida, organizá-las e distribuir para os destinatários;Receber e distribuir ligações telefônicas, fazendo as anotações e controles necessários;Receber materiais e serviços no stand e encaminhar para a sede as notas fiscais para pagamento;Recepcionar e cadastrar clientes que visitam o stand;Recepcionar visitantes e clientes, anunciando e encaminhando-os as pessoas solicitadas;Zelar pela manutenção geral da central de decorados, salão de vendas e sala de treinamento;Requisitos e qualificaçõesQualificações Essenciais:Ensino Médio Completo;Experiência atuando em Atendimento ao Cliente;Pacote Office (Excel, Word e PowerPoint);Diferenciais:Certificações ou cursos complementares relacionados à área de atuação;Experiência prévia em construção civil de alto padrão.Informações adicionais🚌 Vale Transporte;💳 Vale Alimentação;❤️ Seguro de Vida;🥼 Assistência Médica e Odontológica;🥳 Folga de Aniversário;📚 Parcerias Educacionais;🥤 Descontos em Produtos (Loja Conceito).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-06T17:29:18+00:00",
-   "ativa": false
-  },
-  {
-   "id": "greenhouse:wildlifestudios:8912839002",
-   "fonte": "Greenhouse",
-   "titulo": "Associate Data Engineer",
-   "empresa": "Wildlife Studios",
-   "local": "São Paulo, Brazil",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "",
-   "publicada_em": "2026-10-23",
-   "link": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8912839002",
-   "descricao": "We are looking for a talented Associate Data Engineer to join Wildlife’s Operations team in São Paulo, Brazil. \n Sitting at the intersection of business strategy, technology, and execution, our Operations organization spans Finance, Corporate Development, People, and Legal. We're on a mission to transform these functions into an AI-native operation, fundamentally rethinking how work gets done. \n This is where you come in. You will play a critical role in driving this transformation, sitting at the center of the AI revolution within our business. You will design, build, and maintain the data pipelines, AI-powered workflows, and automation systems that replace manual processes, unlock new capabilities, and enable our teams to operate at a whole new level of scale and efficiency. \n What you'll do \n Build & Maintain Pipelines: Design, develop, and optimize data pipelines and integration scripts using Databricks, SQL, Python, and Git to automate workflows across the entire Operations team. \n Leverage AI-Powered Development Tools: Use AI coding assistants and agentic development tools to accelerate implementation, troubleshoot complex logic, and build, test, and iterate on high-quality automation solutions efficiently. \n Partner with Stakeholders: Collaborate closely with non-technical business partners to understand operational pain points, translate business logic into technical requirements, and deliver automated solutions. \n Ensure Data & System Quality: Monitor, audit, and maintain data integrity and workflow reliability across connected operational systems. \n Continuous Process Improvement: Identify bottleneck routines, map existing workflows, and proactively implement automations that eliminate manual overhead. \n What you'll need \n Education / Level: Recent graduate or early-career professional in Computer Science, Data Engineering, Software Engineering, Applied Math, or related technical fields. \n Core Tech Stack: Strong foundational knowledge of programming logic, SQL, Python, and version control using Git. \n Data Platform Familiarity: Hands-on project or academic experience with Databricks or PySpark/data processing environments. \n AI-Assisted Workflow: Experience or high comfort using AI coding tools (e.g., Claude Code, Codex) as a primary way to write, refactor, and speed up code development. \n Cross-Functional Communication: Outstanding communication skills with the ability to explain complex technical solutions clearly to non-technical business teams. \n Language & Presence: Advanced/Fluent English and ability to work hybrid from our São Paulo office (Itaim Bibi) 3 days/week. \n More about you \n You are naturally curious, proactive, and thrive on solving complex logical puzzles. \n You are comfortable taking initiative and working in a fast-paced environment with ambiguity. \n You bridges the gap easily between technical implementation and business context. \n You default to leveraging technology and AI to automate repetitive problems rather than doing them manually. \n About Wildlife \n Wildlife is one of the leading mobile game developers and publishers in the world. We have released more than 60 titles, reaching billions of people around the globe. Today, we have offices in Brazil, Argentina, Ireland, and the United States. Here, we create games that will excite, intrigue, and engage our players for years to come! \n Equal Opportunity \n Wildlife is proud to be an Equal Opportunity and Affirmative Action employer. We do not discriminate based on race, colour, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state, and local law.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-06T17:29:18+00:00",
    "ativa": false
   }
  ]

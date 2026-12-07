@@ -1,34 +1,186 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-06T18:44:09+00:00",
+  "atualizado_em": "2026-12-07T23:49:08+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 585,
+    "brutas": 593,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 799,
+    "brutas": 785,
     "empresas_com_erro": []
    },
    "lever": {
     "ok": true,
-    "brutas": 133,
+    "brutas": 126,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1517,
-  "aceitas_hoje": 43,
-  "novas_hoje": 0,
+  "brutas": 1504,
+  "aceitas_hoje": 50,
+  "novas_hoje": 8,
   "descartes": {
-   "nível estagio desativado": 12,
-   "nível acima de júnior": 81,
-   "não é de dados": 886,
-   "antiga": 495
+   "nível acima de júnior": 95,
+   "nível estagio desativado": 15,
+   "não é de dados": 868,
+   "antiga": 476
   }
  },
  "vagas": [
+  {
+   "id": "gupy:12973335",
+   "fonte": "Gupy",
+   "titulo": "22880-Engenheiro de Dados Multicloud",
+   "empresa": "Hitss Brasil",
+   "local": "Brasília, Distrito Federal",
+   "uf": "DF",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-07",
+   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesDesenvolver e manter pipelines de ingestão, integração e transformação de dados provenientes de múltiplos provedores de nuvem;Integrar dados de consumo e faturamento em nuvem a um Data Lake corporativo;Realizar a normalização e padronização dos dados conforme o padrão FOCUS;Implementar processos de tratamento, validação e organização dos dados;Desenvolver e manter estruturas de dados voltadas ao consumo analítico;Automatizar processos de integração e processamento de dados por meio de linguagens de programação e scripts;Implementar práticas de monitoramento, observabilidade e controle de qualidade dos dados;Garantir a segurança, integridade e controle de acesso às informações;Disponibilizar bases de dados confiáveis para análises, indicadores e soluções de Inteligência Artificial.Requisitos e qualificaçõesRequisitos necessáriosFormação superior em Tecnologia da Informação ou áreas correlatas, acrescida de pós graduação em TI;Experiência em Engenharia de Dados e arquitetura de Data Lake;Experiência na integração de dados provenientes de múltiplos provedores de nuvem;Conhecimento em normalização e padronização de dados de consumo e faturamento em nuvem, preferencialmente seguindo o padrão FOCUS;Domínio de SQL avançado e modelagem de dados para consumo analítico;Experiência com ferramentas de integração, processamento e orquestração de dados;Conhecimento em desenvolvimento e automação de pipelines utilizando linguagens de programação e scripts;Conhecimento em práticas de qualidade, monitoramento e observabilidade de dados;Conhecimento em segurança da informação, governança e controle de acesso a dados.Certificações desejáveisCertificação em Engenharia de Dados;Certificação em Engenharia Analítica.Informações adicionaisQuer conhecer todas as nossas vagas? Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-07T23:49:08+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12936680",
+   "fonte": "Gupy",
+   "titulo": "Pessoa Engenheira de Dados - Foco em Automação SAP",
+   "empresa": "BIP Brasil",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-07",
+   "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI5MzY2ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos um(a) profissional com experiência em Microsoft Power Platform, para atuar no desenvolvimento, sustentação e otimização de automações corporativas utilizando Power Automate Cloud e Desktop, Power Apps Canvas, Dataverse e SharePoint.Será responsável pela manutenção de fluxos e aplicações, integrações com SAP, automações RPA, tratamento de dados com Power Query e Dataflows, resolução de incidentes e implementação de melhorias.\nResponsabilidades e atribuiçõesPrincipais atividades:\nDesenvolver, manter e otimizar fluxos no Power Automate Cloud e Power Automate Desktop (RPA)Realizar sustentação, manutenção corretiva e evolutiva de aplicações Power Apps Canvas, utilizando Power FxDesenvolver e manter integrações entre Power Apps, Power Automate, Dataverse, SharePoint e SAPAtuar na automação de processos SAP por meio do Power Automate Desktop, SAP GUI Scripting e VBScriptCriar, ajustar e monitorar Dataflows, incluindo tratamento e transformação de dados com Power QueryGerenciar tabelas, relacionamentos, consultas, atualizações e regras de negócio no Microsoft DataverseImplementar tratamento de erros, mecanismos de retry, monitoramento, logs e notificações automatizadasAdministrar conexões, máquinas de execução RPA, permissões e referências de conexãoRealizar implantação e manutenção de soluções entre ambientes de Desenvolvimento, Homologação e ProduçãoExecutar testes integrados, homologações técnicas e validações de processos automatizadosDocumentar fluxos, integrações, regras de negócio e procedimentos de sustentaçãoTrabalhar em conjunto com equipes funcionais, técnicas e de infraestrutura na análise de incidentes e implementação de melhorias\nRequisitos e qualificaçõesFormação:Ciência da computação, engenharia e áreas relacionadas.Competências esperadas:\nObrigatórias:Experiência com integrações SAPExperiência sólida com Microsoft Power Platform, especialmente Power Automate Cloud e DesktopExperiência com Microsoft Dataverse, incluindo modelagem de dados, relacionamentos, consultas e operações CRUDConhecimento em Power Automate Dataflows e Power Query (linguagem M)Experiência prática com RPA e automação de aplicações desktop, preferencialmente SAPConhecimento em SAP GUI Scripting, VBScript e manipulação de interfaces SAPDiferenciais:Conhecimento em APIs REST, HTTP, OData e FetchXMLExperiência com Microsoft Entra ID, Azure e administração do Power PlatformInformações adicionaisCONHEÇA NOSSOS BENEFÍCIOSAlguns dos nossos benefícios são flexíveis para que você possa distribuí-los de acordo com suas necessidades, interesses e momento de vida. São eles:All Points (Programa de pontos para passagens áreas e hospedagens);Assistência Médica;Assistência Odontológica;Seguro de vida;Convênio para Pet;Mobilidade (incluindo opção de combustível e Uber, 99);Reembolso Flex (óculos, vacinas, educação, shows e outros);Vale Refeição e/ou Vale Alimentação.Outros benefícios:Birthday off;Gympass;Consultoria financeira e empréstimo facilitado;Clube Alelo com diversos descontos em lojas e farmácias;Licença Maternidade de 180 dias;Licença Paternidade de 30 dias;Auxílio creche no primeiro ano do bebê;Vale Transporte conforme a demanda do projeto ou área;Programa de bônus anual;Comissionamento por indicação de novos clientes.PROGRAMAS DE DESENVOLVIMENTOUm dos pontos fortes de ser Biper é que ousamos em pensar como empreendedores e moldamos nosso futuro com nossa capacidade de pensar minuciosamente e agir com três passos à frente, pavimentando o caminho para o futuro que nossos clientes querem viver.E para isso, precisamos estar constantemente aprendendo e reaprendendo, somos #LifeLongLearning.Na BIP temos programas consolidados a nível Global e nacional para que você tenha uma jornada de desenvolvimento, crescimento e liberdade para você conquistar o que sonha. Aqui você é o protagonista da sua carreira!Vamos juntos nessa? Confere os principais programas que a BIP pode te oferecer para você chegar aonde deseja:Um centro de CAPACITAÇÃO e FORMAÇÃO Global com os conteúdos e cursos mais atualizados do mercado;Flex Time - um momento da sua semana dedicado para o seu desenvolvimento;Programas de mentoria com Líderes referências em sua atuação;Avaliação de Desempenho semestral;Cultura de Feedback e 1:1 recorrentes com sua liderança e time;Acompanhamento de um Plano de Desenvolvimento personalizado pra você e com seus objetivos;Darwin - Programa global de formação de jovens talentos, para desenvolver soft e hard skills;Grounding –Um programa Global de formação para os profissionais recém contratados em todo o mundo que estão no começo da carreira de consultoria;Induction - Onboarding Internacional conduzido por Heads de RH e negócio para os novos entrantes da Bip de todos os países para promover nossa cultura, valores, proposito e apresentar nossos programas de iniciativa Global. Spinnaker: Treinamento focado em aprimorar habilidades estratégicas de Gerentes e Gerentes Seniores, apoiando e facilitando o desenvolvimento de negócios dentro de ",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-07T23:49:08+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12936744",
+   "fonte": "Gupy",
+   "titulo": "Pessoa Engenheira de Dados - Foco em Power Platform",
+   "empresa": "BIP Brasil",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-07",
+   "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI5MzY3NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos um(a) profissional com experiência em Microsoft Power Platform, para atuar no desenvolvimento, sustentação e otimização de automações corporativas utilizando Power Automate Cloud e Desktop, Power Apps Canvas, Dataverse e SharePoint.Será responsável pela manutenção de fluxos e aplicações, automações RPA, tratamento de dados com Power Query e Dataflows, resolução de incidentes e implementação de melhorias.\nResponsabilidades e atribuiçõesPrincipais atividades:\nDesenvolver, manter e otimizar fluxos no Power Automate Cloud e Power Automate Desktop (RPA)Realizar sustentação, manutenção corretiva e evolutiva de aplicações Power Apps Canvas, utilizando Power FxDesenvolver e manter integrações entre Power Apps, Power Automate, Dataverse, SharePointAtuar na automação de processos SAP por meio do Power Automate DesktopCriar, ajustar e monitorar Dataflows, incluindo tratamento e transformação de dados com Power QueryGerenciar tabelas, relacionamentos, consultas, atualizações e regras de negócio no Microsoft DataverseImplementar tratamento de erros, mecanismos de retry, monitoramento, logs e notificações automatizadasAdministrar conexões, máquinas de execução RPA, permissões e referências de conexãoRealizar implantação e manutenção de soluções entre ambientes de Desenvolvimento, Homologação e ProduçãoExecutar testes integrados, homologações técnicas e validações de processos automatizadosDocumentar fluxos, integrações, regras de negócio e procedimentos de sustentaçãoTrabalhar em conjunto com equipes funcionais, técnicas e de infraestrutura na análise de incidentes e implementação de melhorias\nRequisitos e qualificaçõesFormação:Ciência da computação, engenharia e áreas relacionadasCompetências esperadas:\nObrigatórias:Experiência sólida com Microsoft Power Platform, especialmente Power Automate Cloud e DesktopExperiência com Microsoft Dataverse, incluindo modelagem de dados, relacionamentos, consultas e operações CRUDConhecimento em Power Automate Dataflows e Power Query (linguagem M)Experiência prática com RPA e automação de aplicações desktop, preferencialmente SAPDiferenciais:Conhecimento em APIs REST, HTTP, OData e FetchXMLExperiência com Microsoft Entra ID, Azure e administração do Power PlatformInformações adicionaisCONHEÇA NOSSOS BENEFÍCIOSAlguns dos nossos benefícios são flexíveis para que você possa distribuí-los de acordo com suas necessidades, interesses e momento de vida. São eles:All Points (Programa de pontos para passagens áreas e hospedagens);Assistência Médica;Assistência Odontológica;Seguro de vida;Convênio para Pet;Mobilidade (incluindo opção de combustível e Uber, 99);Reembolso Flex (óculos, vacinas, educação, shows e outros);Vale Refeição e/ou Vale Alimentação.Outros benefícios:Birthday off;Gympass;Consultoria financeira e empréstimo facilitado;Clube Alelo com diversos descontos em lojas e farmácias;Licença Maternidade de 180 dias;Licença Paternidade de 30 dias;Auxílio creche no primeiro ano do bebê;Vale Transporte conforme a demanda do projeto ou área;Programa de bônus anual;Comissionamento por indicação de novos clientes.PROGRAMAS DE DESENVOLVIMENTOUm dos pontos fortes de ser Biper é que ousamos em pensar como empreendedores e moldamos nosso futuro com nossa capacidade de pensar minuciosamente e agir com três passos à frente, pavimentando o caminho para o futuro que nossos clientes querem viver.E para isso, precisamos estar constantemente aprendendo e reaprendendo, somos #LifeLongLearning.Na BIP temos programas consolidados a nível Global e nacional para que você tenha uma jornada de desenvolvimento, crescimento e liberdade para você conquistar o que sonha. Aqui você é o protagonista da sua carreira!Vamos juntos nessa? Confere os principais programas que a BIP pode te oferecer para você chegar aonde deseja:Um centro de CAPACITAÇÃO e FORMAÇÃO Global com os conteúdos e cursos mais atualizados do mercado;Flex Time - um momento da sua semana dedicado para o seu desenvolvimento;Programas de mentoria com Líderes referências em sua atuação;Avaliação de Desempenho semestral;Cultura de Feedback e 1:1 recorrentes com sua liderança e time;Acompanhamento de um Plano de Desenvolvimento personalizado pra você e com seus objetivos;Darwin - Programa global de formação de jovens talentos, para desenvolver soft e hard skills;Grounding –Um programa Global de formação para os profissionais recém contratados em todo o mundo que estão no começo da carreira de consultoria;Induction - Onboarding Internacional conduzido por Heads de RH e negócio para os novos entrantes da Bip de todos os países para promover nossa cultura, valores, proposito e apresentar nossos programas de iniciativa Global. Spinnaker: Treinamento focado em aprimorar habilidades estratégicas de Gerentes e Gerentes Seniores, apoiando e facilitando o desenvolvimento de negócios dentro de um ecossistema complexo.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-07T23:49:08+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12896168",
+   "fonte": "Gupy",
+   "titulo": "Cientista de Dados - IA aplicada",
+   "empresa": "Beep Saúde",
+   "local": "Rio de Janeiro, Rio de Janeiro",
+   "uf": "RJ",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-07",
+   "link": "https://beepsaude.gupy.io/job/eyJqb2JJZCI6MTI4OTYxNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Somos a equipe de Dados da Beep Saúde, guardiões da cultura de dados que impulsiona o futuro da empresa.Estamos buscando um(a) cientista de dados talentoso e motivado para utilizar técnicas avançadas de análise de dados para identificar oportunidades e solucionar desafios de negócio. Este papel exigirá capacidade analítica excepcional e habilidades técnicas sólidas para manipular grandes conjuntos de dados.A Beep vem crescendo bastante e com esse crescimento, novos desafios estão surgindo. Buscamos uma pessoa que nos ajude a superar esses desafios, tornando nossos dados cada vez mais essenciais na geração de insights valiosos para a tomada de decisão.Responsabilidades e atribuições\nResponsabilidades e atribuições\nDesenvolver e colocar em produção modelos preditivos e analíticos, com foco em entregas rápidas e iterativas.\nUsar IA generativa e agentes como aceleradores no desenvolvimento, na análise e na automação.\nGarantir que as soluções sejam escaláveis, explicáveis e medidas pelo impacto real no negócio.\nTransformar problemas de negócio em entregas claras e objetivas, com critério de sucesso definido.\nComunicar resultados e recomendações de forma simples para lideranças.\nRequisitos e qualificações\nRequisitos e qualificações\nFormação em área quantitativa (Estatística, Matemática, Engenharia, Economia ou similar).\nExperiência comprovada colocando modelos de ML/estatísticos em produção.\nCases implementados usando IA (LLMs, agentes, automação) para acelerar entregas.\nDomínio de Python e SQL.\nBase sólida em estatística e validação de modelos.\nDiferenciais\nExperiência com GCP.\nVivência com previsão (séries temporais) ou problemas de operação.\nInformações adicionais💰 Benefícios para os Beepers:Para sua saúde e de seus dependentes – Plano de Saúde e Odontológico | Sulamérica.Benefício Farmácia: até 40% de desconto em medicamentos.Pacote de alimentação: VA/VRPensando na sua saúde física e mental: GymPass / Total Pass /Seguro de Vida.Para seu desenvolvimento: descontos em instituições de ensino parceiras.Vale transporte.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-07T23:49:08+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12941056",
+   "fonte": "Gupy",
+   "titulo": "Analista de Dados",
+   "empresa": "Votorantim Cimentos",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-07",
+   "link": "https://votorantimcimentos.gupy.io/job/eyJqb2JJZCI6MTI5NDEwNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Há 90 anos construímos o futuro do Brasil e\nda construção. Somos uma multinacional brasileira de construção e soluções\nsustentáveis, presente em 9 países, com mais de 13.900 pessoas. Aqui, o\ndesenvolvimento é real: somos uma escola formadora, com mobilidade entre áreas\ne negócios, ambiente exigente e respeitoso, e carreiras construídas ao longo do\ntempo. Na Votorantim Cimentos, nada nasce pronto. Tudo é construção — e a sua\ncarreira pode ser a próxima.A posição de Analista de Dados Pleno será responsável por impulsionar a inovação em Legal Operations, com perfil\ndesenvolvedor e capacidade de transformar necessidades do Jurídico em soluções\ninternas, automações, painéis e ferramentas low code. A posição combinará essa\natuação com as rotinas de indicadores, relatórios executivos, auditoria,\ncontroles SOX, circularização e melhoria de processos. \nResponsabilidades e atribuições• Conduzir processos e rotinas de Legal\nOperations de ponta a ponta, organizando prazos, responsáveis, controles,\ninterfaces e tratamento de pendências. \n• Consolidar e analisar indicadores, KPIs e\nSLAs das áreas jurídicas, mantendo dashboards em Power BI, apresentações e\nrelatórios executivos mensais para a liderança. \n• Desenvolver, manter e evoluir\ninternamente controles, painéis, aplicativos, fluxos e automações com Excel,\nPower BI, Power Automate, Power Apps e outras ferramentas Microsoft. \n• Atuar como agente de inovação do\nJurídico, identificando oportunidades, prototipando soluções, avaliando\nviabilidade, conduzindo testes e apoiando a internalização de ferramentas e\nautomações. \n• Conduzir as rotinas de auditoria do\nJurídico, incluindo execução e reporte dos controles SOX, organização de\nevidências e acompanhamento de pendências. \n• Conduzir a circularização de advogados,\nincluindo preparação e validação de bases e cartas, interface com áreas\njurídicas, escritórios e auditoria, controle de prazos, retornos e\nconciliações. \n• Consolidar e acompanhar metas, evidências\ne reportes periódicos do Jurídico, organizando informações das áreas para\napresentação à liderança. \n• Zelar pelo sigilo, pela guarda e pela\nintegridade das informações, cumprindo as políticas de ética, compliance,\nsegurança da informação e governança da Companhia. Domínio em desenvolvimento low code no ecossistema Microsoft, com capacidade de desenvolver e implementar aplicações, automações e soluções digitais.Analisar dados e indicadores do Jurídico, identificando tendências, desvios e oportunidades e traduzindo-os em insights para apoiar decisões de negócio.\nRequisitos e qualificações• Ensino superior completo em\nAdministração, Engenharia, Economia, Contabilidade, Tecnologia, Dados, Direito\nou áreas correlatas. \n• Experiência com análise de dados,\nindicadores, relatórios executivos, automação de processos. \n• Domínio avançado de Excel e experiência\nna criação, manutenção e análise de dashboards em Power BI. \n• Experiência prática no desenvolvimento de\nsoluções low code com ferramentas da Microsoft. \n• Organização, autonomia, pensamento\nanalítico e comunicação clara. Experiência sólida em desenvolvimento low code no ecossistema Microsoft, com capacidade de transformar necessidades de negócio em soluções digitais.Forte capacidade analítica e experiência com dados, com habilidade para interpretar informações, identificar padrões e transformar análises em insights relevantes para o negócio.\nInformações adicionaisBenefícios que apoiam sua jornada\nNa Votorantim Cimentos, oferecemos benefícios para apoiar sua saúde, sua\nfamília e seus planos para o futuro:\nSaúde e bem-estar\n Plano médico ou\n seguro-saúde;\n Plano odontológico;\n Telemedicina;\n Auxílio-medicamentos*;\n Apoio à saúde mental e\n Pilar 24h;\n TotalPass e programas\n de qualidade de vida*.\nApoio à família\n Auxílio-creche ou\n babá*;\n Apoio para material\n escolar*;\n Programa VC e Seu\n Bebê*;\n Vale-enxoval e licença\n parental estendida*;\n Benefícios de fim de\n ano*.\nAlimentação e mobilidade\n Vale-alimentação,\n vale-refeição ou acesso ao refeitório*;\n Vale-transporte,\n fretado ou estacionamento*.\nSegurança financeira e reconhecimento\n Seguro de vida;\n Previdência privada*;\n Participação nos\n resultados ou remuneração variável*;\n Day off de\n aniversário*;\n Programa de\n reconhecimento por tempo de casa.\n*O pacote de benefícios pode variar conforme o negócio, a unidade de\ntrabalho, o cargo, o acordo coletivo e as regras de elegibilidade. Consulte as\ncondições aplicáveis a esta oportunidade ao longo do processo seletivo.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-07T23:49:08+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12952052",
+   "fonte": "Gupy",
+   "titulo": "ANALISTA BUSINESS INTELLIGENCE JR",
+   "empresa": "Simpress",
+   "local": "Santana de Parnaíba, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-07",
+   "link": "https://simpress.gupy.io/job/eyJqb2JJZCI6MTI5NTIwNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Venha fazer parte da Simpress, líder em outsourcing de TI no Brasil! \nO que nos move é a nossa missão: tornar a vida do cliente mais fácil. \nTemos um ambiente inovador, que exige movimento e entrega. Valorizamos o aprendizado contínuo e oferecemos oportunidades para que todo profissional se desenvolva, assuma o protagonismo da sua jornada e impulsione sua carreira. \nSe você se conecta com o nosso jeito de ser, junte-se ao nosso time de #Simlovers! Responsabilidades e atribuições\nVocê vai atuar conectando dados de diferentes áreas — logística reversa, estoque e produção — para dar à área de planejamento uma visão completa e confiável do que está previsto, do que precisa ser produzido e do que já retornou. No dia a dia, suas principais entregas serão:Estruturar, tratar e modelar dados brutos em SQL, construindo bases sólidas que sustentem as análises de planejamento.Automatizar a atualização de relatórios e indicadores, criando rotinas frequentes que eliminem atualizações manuais.Conectar e integrar diferentes bases de dados (reversa, estoque, produção) para consolidar uma visão única do fluxo de devolução de equipamentos e peças.Apoiar a área de planejamento com análises de custo e retorno de equipamentos, cruzando o que está em processo logístico reverso com o que já está disponível em estoque.Desenvolver modelagens de dados e dashboards que apoiem decisões sobre necessidade de produção e previsão de chegada de produtos.Construir indicadores de negócio que deem visibilidade ao planejamento de produção e insumos.\nRequisitos e qualificações\nEnsino superior completo.Experiência com SQL e Power BI.Conhecimento em Python — fundamental para ampliar as formas de conexão e automação entre bases de dados.Vivência em modelagem de dados.Experiência na construção de indicadores de negócio.Conhecimento em integração e conexão entre diferentes bases de dados.Diferenciais\nExperiência prévia com Python (não só conhecimento teórico).Experiência com Power Automate.Vivência em planejamento logístico, planejamento de insumos ou produção.\nInformações adicionaisSimpress para todos: acreditamos que o sucesso do nosso negócio está na diversidade das nossas pessoas, em suas experiências, conhecimentos, culturas, gêneros, etnias, religiões, pessoas com deficiência e todo tipo de pluralidade. Todas as nossas vagas são abertas a todos e todas. Você se conecta com nossa cultura? Então, vem fazer parte do nosso time de Simlovers!\n✨ Confira os benefícios que fazem parte dessa jornada:\n💰 Participação nos Resultados (PLR): Reconhecimento acima da média do mercado, valorizando as conquistas construídas juntos.\n💙 Saúde e Bem-estar\n🏥 Assistência médica e odontológica para colaboradores e dependentes;\n📲 Telemedicina sem coparticipação;\n🧠 Programas de Saúde Mental e Alimentação Saudável;\n🏋️ Wellhub e TotalPass;\n🍽️ Vale-refeição ou Alimentação;\n🎂 Day Off de Aniversário.\n👨‍👩‍👧 Família: Programa Empresa Cidadã, com licença-maternidade de 180 dias e licença-paternidade de 20 dias.\n🎓 Desenvolvimento: Sim Universidade, nossa universidade corporativa com cursos e trilhas que estimulam o aprendizado contínuo e o crescimento profissional;\nParcerias educacionais com instituições de ensino reconhecidas.\n🤝 Programa de Indicações: Aqui, boas indicações para trabalhar com a gente são reconhecidas.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-07T23:49:08+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
+   "ativa": true
+  },
+  {
+   "id": "greenhouse:ebanx:8219821003",
+   "fonte": "Greenhouse",
+   "titulo": "Finance Data Transformation Analyst (Mid Level)",
+   "empresa": "EBANX",
+   "local": "Curitiba or São Paulo | Hybrid ",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "",
+   "publicada_em": "2026-12-07",
+   "link": "https://job-boards.greenhouse.io/ebanx/jobs/8219821003",
+   "descricao": "EBANX is one of the most successful fintechs to emerge from Latin America — and today, we are building a truly global payments company. Our mission has remained constant from day one: to unlock access and enable companies and consumers to participate in the digital economy, no matter where they are.\nWhat started as a bold vision has grown into a platform that connects some of the world’s largest digital businesses with customers across 21 of the fastest-growing markets. We operate where complexity exists — turning local challenges into global opportunities, and building the infrastructure that allows payments to move further, faster, and smarter.\nWe are a team of builders and problem-solvers. We think globally, act with curiosity, and believe diversity of thought is a competitive advantage.\n As EBANX enters its next phase of hyper growth, we are looking for people who want to shape the future of payments, expand what’s possible, and help connect businesses and consumers across borders.\nLet’s build what’s next — together.\n As a Finance Data Transformation Analyst (Mid Level) at EBANX, your mission will be to work on strategic transformation initiatives, leveraging data, automation, and AI-based solutions to optimize financial processes, enhance information quality, and generate measurable business impact.\n You will play a technical and analytical reference role, connecting Finance, Data, and Technology teams from ideation through implementation and scaling of solutions.\n Main requirements for this position: \n Support financial transformation initiatives through the execution of automation, analytics, and AI projects, contributing to the optimization of critical financial processes;\n Implement and support the integration of AI-driven and automation solutions to improve data quality, support decision-making, and generate business value;\n Participate in the full lifecycle of transformation initiatives (requirements gathering, solution design support, implementation, and results tracking), under the guidance of senior analysts or team leadership;\n Contribute as a technical or functional focal point in specific analytical projects and products, helping organize demands, engage stakeholders, and align with team objectives;\n Collaborate closely with business areas, Data, and IT to ensure solution integration and avoid duplication of efforts;\n Translate business problems into analytical and technical requirements, performing exploratory analyses to support decision-making;\n Use databases, SQL, and analytical tools to query, manipulate, and analyze financial data with quality and consistency;\n Develop analytical solutions and automations with moderate autonomy, following technical, architectural, and best-practice guidelines;\n Support research, testing, and proof-of-concept initiatives for new tools, methods, or analytical approaches;\n Communicate analyses, results, and insights clearly to diverse audiences, fostering a data-driven culture;\n Demonstrate strong analytical skills, organization, and adaptability in an environment with multiple demands and priorities;\n Contribute to knowledge sharing through documentation, training, and support for business areas in the use of analytical tools;\n Show a proactive attitude in identifying opportunities for improvement in processes and analyses;\n Strong verbal and written communication skills (advanced English required)\n What else would we like to see? \n Knowledge of or interest in understanding the company’s business model;\n Familiarity with financial processes and concepts;\n Basic to intermediate knowledge of applied statistics, analytical models, and/or AI solutions (e.g., simple predictive analyses, automations, basic anomaly detection, or early applications of generative AI);\n Previous experience applying data analysis to support business decisions;\n Strong time management skills and ability to handle multiple tasks simultaneously;\n A collaborative, organized, curious profile with a continuous learning mindset;\n Ability to develop solutions in compliance with security, architectural, and compliance standards, with support when needed.\n EBANX offers: \n Performance Bonus: Annual bonus program based on company results.\n Meal Allowance: Monthly allowance to support your meals.\n EBANX Education: Financial assistance for undergraduate, graduate, and MBA programs to support your professional growth.\n EBANX Skills: Dedicated budget for courses, certifications, and workshops to encourage continuous learning.\n Language Classes: Language classes to support your personal and professional development.\n Health & Well-being: Medical and dental plans with extensive coverage, including support for dependents and wellness programs.\n Flexible Work Culture: Semi-flexible hours, additional day off on your birthday, and year-end break to support work-life balance.\n Well-being Program: Access to activities and resources that promote physical and mental health.\n Learn more about our #ebanxlife",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-07T23:49:08+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12945349",
+   "fonte": "Gupy",
+   "titulo": "Planner - Consultor(a) (Analista de Dados)",
+   "empresa": "TIM Brasil",
+   "local": "Rio de Janeiro, Rio de Janeiro",
+   "uf": "RJ",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-11-25",
+   "link": "https://vemprotime.gupy.io/job/eyJqb2JJZCI6MTI5NDUzNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "#SomosMaisNaTIMFazer parte da TIM é se conectar com o que acreditamos e ter MAIS sintonia com todo o TIMe. É aprender novas formas de oferecer ao mundo um trabalho com MAIS propósito.Aprendizado na TIM é MAIS que possibilidade.É o que nos move a fazer MAIS e melhor. É desenvolver habilidades com criatividade e transformar tecnologia em MAIS liberdade.Tecnologia na TIM é MIAS que ter a melhor cobertura.É imaginar as possibilidades com MAIS inovação, conectando todos e todas, com respeito e agilidade.Diversidade e Inclusão na TIM é MAIS que abraçar.É uma cultura cada vez MAIS essencial para o nosso dia a dia. É criar um impacto MAIS positivo sendo quem você é.Vem ser você e fazer parte de um TIMe que tem a coragem para inovar, a liberdade para tentar e a vontade de fazer a diferença na vida das pessoas.#imagineaspossibilidadesResponsabilidades e atribuiçõesResponsável pela elaboração, planejamento e governança do orçamento (capex e opex).• Bases de reporting: Extrair, gerar e consolidar os dados de OPEX e CAPEX de todas as áreas para as prévias semanais, o fechamento mensal, o Forecast, o Budget e os demais entregáveis, mantendo uma base única e confiável.• Materiais de consolidação: Montar, manter e atualizar os materiais consolidados da área (bases, templates, dashboards e apoio aos reports executivos), assegurando a padronização de layout, nomenclaturas e versões.• Qualidade dos dados: Conciliar o realizado com o contábil, verificar a consistência entre as prévias, identificar lançamentos ou reclassificações atípicos e sinalizá-los aos responsáveis de cada área.• Calendário de entregas: Controlar e acompanhar as entregas internas e para outras áreas, de acordo com os prazos oficiais acordados.• Extrações recorrentes: Executar, padronizar e automatizar as extrações do SAP e das demais fontes utilizadas como insumo da área.• Governança das bases: Assegurar a acurácia dos dados, mantendo dicionário de dados, de-para de contas, centros de custo e ordens, e histórico de versões, de forma a garantir a rastreabilidade das informações e a conformidade com as evidências SOX (Compliance).• Controles operacionais: Mapear rotinas manuais e repetitivas e automatizá-las com Microsoft 365 Copilot, Power Automate, Power Apps, Power Query e VBA, propondo ações de melhoria contínua.Requisitos e qualificações• Ensino Superior completo em Administração, Ciências Contábeis, Economia, Engenharia de Produção, Sistemas de Informação, Ciência de Dados, Data Analytics, Tecnologia ou áreas correlatas. Requisitos• Experiência em Planning & Control, Controladoria, FP&A ou Contabilidade, com vivência em rotinas de fechamento, prévias e provisões.• Experiência com automação, Excel avançado (VBA), banco de dados, modelagem de bases e dashboards.• Vivência com SAP (extração de relatórios e transações).• Familiaridade com ferramentas de IA generativa (ex.: Microsoft 365 Copilot).Diferenciais• Power Automate, Power Apps, Power BI, SQL e Python.• Vivência em Telecom ou em empresas de grande porte com múltiplas diretorias.• Inglês intermediário.Informações adicionaisNa TIM, o seu bem-estar é o nosso bem-estar, por isso o programa Conexão Bem + Estar tem o propósito de fortalecer o cuidado genuíno da TIM e suas famílias, por meio de iniciativas práticas em diversas frentes para todos e todas estarem sempre bem, na vida pessoal e profissional.Fique por dentro dos nossos benefícios:• Assistência Médica e Odontológica*• Benefício Medicamentos*• Gympass*• Vale Alimentação e/ou Refeição• Vale Transporte• Previdência Privada• Aparelho celular com Internet Ilimitada e franquia de Voz• Curso de inglês online extensível a 1 familiar ou amigo• Programa de Treinamento e Capacitação Internos• Participação nos Lucros• Meu primeiro benefício – Auxílio para filhos até 2 anos de idade• Reembolso Creche (para pais ou mães)• Modelos de trabalho e jornada flexíveis• Happy Day – Dia de folga no mês do aniversárioE outros!*Extensível a dependentes legais",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-07T23:49:08+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:12989048",
    "fonte": "Gupy",
@@ -45,7 +197,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -64,7 +216,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -83,7 +235,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -102,7 +254,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -121,7 +273,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -140,7 +292,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -159,7 +311,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -178,7 +330,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -197,7 +349,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -216,7 +368,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -235,7 +387,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -254,7 +406,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -273,7 +425,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -292,7 +444,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -311,7 +463,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -331,7 +483,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
    "ultima_vez": "2026-12-06T18:44:09+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12972045",
@@ -349,7 +501,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -368,7 +520,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -387,7 +539,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -406,7 +558,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -425,7 +577,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -444,7 +596,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -463,7 +615,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -482,7 +634,7 @@
    "nivel": "trainee",
    "motivo_nivel": "título/contrato de trainee ou aprendiz",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -520,7 +672,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -558,7 +710,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -577,7 +729,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -615,7 +767,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -634,7 +786,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -653,7 +805,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -672,7 +824,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -691,7 +843,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -710,7 +862,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -729,7 +881,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -748,7 +900,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -805,7 +957,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -824,7 +976,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -843,7 +995,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -881,7 +1033,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -900,7 +1052,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -938,7 +1090,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-24T20:39:39+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -995,7 +1147,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {
@@ -1052,7 +1204,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-12-06T18:44:09+00:00",
+   "ultima_vez": "2026-12-07T23:49:08+00:00",
    "ativa": true
   },
   {

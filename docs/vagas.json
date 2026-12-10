@@ -1,34 +1,129 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-08T21:56:34+00:00",
+  "atualizado_em": "2026-12-10T00:54:20+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 578,
+    "brutas": 577,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 778,
+    "brutas": 804,
     "empresas_com_erro": []
    },
    "lever": {
     "ok": true,
-    "brutas": 124,
+    "brutas": 122,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1480,
-  "aceitas_hoje": 52,
-  "novas_hoje": 6,
+  "brutas": 1503,
+  "aceitas_hoje": 50,
+  "novas_hoje": 5,
   "descartes": {
-   "nível acima de júnior": 88,
-   "nível estagio desativado": 12,
-   "não é de dados": 860,
-   "antiga": 468
+   "nível acima de júnior": 81,
+   "nível estagio desativado": 14,
+   "não é de dados": 886,
+   "antiga": 472
   }
  },
  "vagas": [
+  {
+   "id": "gupy:13003608",
+   "fonte": "Gupy",
+   "titulo": "Administrador de Banco de Dados I - Foco em Oracle - 15:00 às 23:45",
+   "empresa": "Central Ailos",
+   "local": "Blumenau, Santa Catarina",
+   "uf": "SC",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-09",
+   "link": "https://centralailos.gupy.io/job/eyJqb2JJZCI6MTMwMDM2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Se você quer colocar seu talento em expansão, embarque com a gente nessa jornada de oportunidades, desenvolvimento e muita cooperação para mover você em direção a um universo a ser explorado!\nEstamos em busca de uma pessoa para atuar como DBA I, com foco em Oracle, apoiando a sustentação, evolução e modernização dos ambientes de banco de dados que suportam soluções críticas para o negócio. Essa posição terá atuação híbrida em Blumenau e será responsável por acompanhar rotinas de administração, monitoramento, backup, atualizações, migrações e automações, contribuindo para a estabilidade, segurança e performance dos ambientes. É uma oportunidade para profissionais que desejam desenvolver sua carreira em banco de dados, atuando ao lado de especialistas e participando de iniciativas de evolução tecnológica, cloud e melhoria contínua dos serviços. O horário de atuação é das 15h às 23h45.\nResponsabilidades e atribuiçõesApoiar a melhoria das tecnologias de banco de dados, acompanhando as iniciativas do time, executando atividades técnicas definidas e sugerindo ajustes identificados no dia a dia para aumentar a eficiência dos ambientes.Apoiar e executar atualizações de banco de dados de baixa a média complexidade, como aplicação de patches e upgrades planejados, seguindo os procedimentos estabelecidos, monitorando o comportamento dos ambientes após as mudanças e escalando os desvios identificados.Acompanhar rotinas de manutenção, monitorando indicadores, identificando consultas e processos com comportamento fora do padrão e aplicando ajustes básicos de tuning com orientação do time.Cumprir as políticas de segurança da informação, executando concessões e revogações de acesso conforme as solicitações aprovadas, apoiando revisões de permissões e coletando evidências para auditorias e controles internos.Acompanhar o relacionamento com fornecedores, abrindo e acompanhando chamados de suporte, registrando informações técnicas, apoiando a execução das atividades contratadas e reportando ao time os desvios de prazo ou de qualidade.Executar e monitorar rotinas de backup, restore e monitoramento, verificando a execução dos jobs, tratando falhas conforme os procedimentos, realizando restores solicitados e participando de testes de recuperação e contingência.Apoiar projetos de migração de banco de dados, inclusive para cloud, executando etapas definidas no plano, realizando validações pré e pós-migração, documentando as atividades e comunicando os riscos e impedimentos identificados.Apoiar o desenvolvimento e a manutenção de automações, utilizando scripts e ferramentas adotados pelo time, executando e acompanhando as rotinas automatizadas e sugerindo oportunidades de redução de esforço manual nas atividades operacionais.Requisitos e qualificaçõesÉ essencial:Disponibilidade de atuação híbrida em Blumenau;Superior em andamento em Ciências da Computação, Análise de Sistemas ou áreas afins;Experiência em banco de dados OracleÉ diferencial:Superior completo em Ciências da Computação, Análise de Sistemas ou áreas afins;Certificações Banco de dados Oracle;Vivência com PostgreSQL, SQL Server, MySQL, MongoDB, etc.Sistemas operacionais Linux, UNIX (AIX) e Windows.Informações adicionaisO QUE TAMBÉM TEMOS POR AQUI...• Assistência Médica – se precisar é bom ter• Assistência Odontológica – porque amamos sorrisos por aqui• Programa Renascer – uma vida renasce a outra• Datas Significativas – a gente ama sentir o que faz sentido• Investimento em Educação – estamos com você na jornada do aprendizado ;)• Participação nos Resultados – construímos juntos, celebramos juntos no dia do Perten-ser!• Plano de Desenvolvimento Individual – valorizamos seu protagonismo de carreira• Previdência Privada – gostamos de pensar nas possibilidades do futuro• Seguro de Vida – importante, né! rs• Tempo Juntos – reconhecemos quem gosta de estar conosco• Vale Refeição e/ou Alimentação – uma delícia!• Vale Transporte – sem descontos ? sim.• Auxílio infantil/babá – porque seu Baby merece ficar em um lugar seguro e acolhedor.PRIVACIDADE E PROTEÇÃO DE DADOSO Sistema Ailos utilizará os dados fornecidos durante sua candidatura para fins relacionados aos processos seletivos e oportunidades profissionais, inclusive por meio de plataformas parceiras de recrutamento. Caso deseje exercer seus direitos relacionados à proteção de dados pessoais ou obter mais informações sobre como tratamos seus dados, consulte nossa Declaração de Privacidade e Proteção de Dados para Candidatos e os canais de atendimento nela disponíveis.Não é necessário qualquer aceite adicional, tratando-se apenas de uma ciência sobre o tratamento dos dados necessários para a participação neste processo seletivo.Juntos, transformamos vidas com segurança, transparência e respeito à sua privacidade.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12956352",
+   "fonte": "Gupy",
+   "titulo": "Engenheiro de Dados Jr.",
+   "empresa": "PagBank",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-09",
+   "link": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI5NTYzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Quando você pensa em carreira, o que vem à sua mente? Propósito? Colaboração? Ser protagonista para fazer a diferença? No PagBank temos tudo isso e muito mais. 💛Estamos em busca de pessoas que vistam a camisa com orgulho. Gente com vontade de facilitar a vida financeira das pessoas e impulsionar negócios!Tá a fim de uma carreira que rende mais? Confira essa oportunidade e #VemProPags!Responsabilidades e atribuiçõesAuxiliar na construção e estruturação de dados para consumo analítico, atendendo aos requisitos funcionais do negócio.Aplicar conceitos de modelagem de dados nas atividades do dia a dia.Auxiliar na investigação e correção de falhas e gargalos de performance simples em consultas e cargas de dados.Apoiar na implementação de rotinas para verificação de qualidade, consistência, integridade e completude das bases de dados.Apoio na construção de Indicadores de governança de dados e de TI utilizando PowerBI para a visualização e acompanhamento.Acompanhar monitorias, alertas operacionais e a saúde dos pipelines de dados existentes.Ajudar no levantamento de requisitos de negócio e técnicos.Documentar fluxos de dados, procedimentos operacionais, dicionários de dados e regras de negócio da área.Seguir padrões de desenvolvimento, versionamento com Git e integração contínua (Jenkins), participando ativamente de revisões de código como aprendiz/revisado.Identificar e propor melhorias nos processos atuais para aumento de produtividade, escalabilidade, estabilidade e/ou controle.Requisitos e qualificaçõesEnsino superior completo em Ciência da Computação, Engenharia, Sistemas de Informação ou áreas correlatas.Conhecimento em SQL para construção de consultas, manipulação de dados e entendimento de joins e agregações.Conhecimento na construção de processos e fluxos de ETL/ELT.Noções de modelagem de dados relacional e dimensional (conceitos de fatos e dimensões).Noções de tuning e otimização de queries SQL simples.Conhecimento em serviços de nuvem AWS, especialmente Amazon S3.Conhecimento em Apache Airflow para acompanhamento e suporte a workflows.Conhecimento em versionamento de código com Git e noções básicas de CI/CD (Jenkins).Noções de monitoramento de dados e acompanhamento de indicadores/métricas operacionais.Conhecimento em utilização de IA.Informações adicionaisConhecimento em arquitetura do Amazon Redshift ou bancos de dados analíticos.Conhecimento em Python aplicado ao processamento e transformação de dados.Familiaridade com Power BI ou ferramentas de visualização para disponibilização de indicadores.Conhecimento introdutório sobre Apache Kafka ou conceitos de streaming.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13007609",
+   "fonte": "Gupy",
+   "titulo": "Processo Seletivo -1797-13007609: Bolsista em Pesquisa e Inteligência de Dados para o Mercado em TIC",
+   "empresa": "Softex",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "Banco de talentos",
+   "publicada_em": "2026-12-09",
+   "link": "https://softex.gupy.io/job/eyJqb2JJZCI6MTMwMDc2MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Uma Breve ContextualizaçãoSomos uma Organização Social Civil de Interesse Público (OSCIP) que atua há 30 anos em prol do fomento da Transformação Digital Brasileira, criando, promovendo e executando iniciativas no âmbito nacional e internacional nas áreas de tecnologia e inovação.Ao longo dessas mais de duas décadas, temos sido instrumento de transformação para a economia brasileira, beneficiando mais de 5 mil startups e mais de 6 mil empresas, capacitando mais de 420 mil pessoas, contribuindo com 50% das exportações do setor de TI, entre outros importantes feitos.Atuamos em todos os estados do Brasil e em 20 países nos setores Industrial, Agronegócio, Comércio e Serviços e Logística nas verticais Gás e Óleo, Telecomunicações, Saúde, Aeroespacial, Automotivo, Segurança.Nossos ValoresInovação;Ética;Transparência;Qualidade;Responsabilidade Social;Criatividade;Orientação a Resultados;Respeito;Colaboração.Nosso ManifestoA Softex é feita de pessoas para pessoas: aquelas inquietas, criativas, íntegras, adaptáveis e inovadoras.A história que escrevemos diariamente, inspira mudanças, gera impacto positivo e muda a qualidade de vida de pessoas dos vários cantos do país.Inspiramos, transformamos realidades, e acreditamos no potencial de cada cidadão.Contribuímos para a geração de empregos, capacitação de jovens e adultos e desenvolvemos novos negócios: sempre com foco no pioneirismo, na geração de oportunidade e na constante busca pela bem comum.Assim é a Softex. Feita de gente. Gente que acredita em um futuro inovador.Responsabilidades e atribuições\nO(a) bolsista selecionado(a) atuará com projetos de pesquisa e inteligência de mercado em Tecnologias da Informação e Comunicação (TICs), contribuindo para a geração de evidências e o suporte à tomada de decisão por meio da análise de dados e estudos setoriais. Para tal, as seguintes atribuições estão previstas:\nrealizar o levantamento, coleta (inclusive via APIs e web scraping), estruturação, tratamento e integração de dados primários e secundários, estruturados e não estruturados, incluindo o pareamento de bases administrativas;desenvolver, automatizar e manter pipelines de dados (ETL/ELT), aplicando rotinas de validação e controle de qualidade;aplicar métodos estatísticos, econométricos e de aprendizado de máquina para análises descritivas, preditivas e de segmentação (como projeções, classificação e clusterização);aplicar técnicas de processamento de linguagem natural (PLN) para extrair e estruturar informações de fontes textuais;construir indicadores, dashboards e visualizações de dados, incluindo análises georreferenciadas;desenvolver pesquisas e análises econômicas, empresariais e setoriais orientadas por dados, além de mapear e caracterizar cadeias produtivas e seus atores por meio de técnicas como análise de redes e matrizes insumo-produto;interpretar resultados e elaborar estudos, relatórios técnicos e conteúdos analíticos acessíveis a públicos não técnicos;documentar processos, metodologias e modelos, garantindo o versionamento, a reprodutibilidade das análises e a conformidade com as normas de governança, segurança e proteção de dados (LGPD);entre outras atividades necessárias ao desenvolvimento dos projetos/programas e ao alcance dos objetivos estratégicos da Softex, priorizando o aprendizado prático do(a) bolsista. Requisitos e qualificaçõesREQUISITOS ESSENCIAISProfissionais de qualquer área do conhecimento, mestre, graduado ou profissional com nível equivalente ao de técnico, com experiência profissional mínima comprovada de 2, 6 e 8 anos respectivamente, em atividades ligadas ao processo de inovação.Experiência na área de TIC, com atuação em pesquisa, análise de dados ou inteligência de mercado.Experiência com engenharia de dados, processos de ETL e pipelines de dados.Experiência com ferramentas de análise e visualização de dados, como Power BI.Conhecimento de metodologias de pesquisa e construção de indicadores.Capacidade de pesquisa, análise crítica e interpretação de informações.Boa capacidade de redação técnica e analítica e comunicação de resultados para diferentes públicos.REQUISITOS DIFERENCIAISGraduação ou pós-graduação em engenharia de software, ciência da computação, ciência de dados, sistemas de informação ou áreas correlatas.Experiência com microdados e bases de dados oficiais.Conhecimento de BigQuery, SQL, e ambientes de computação em nuvem.Experiência em automação de processos de coleta e tratamento de dados.Experiência na elaboração de estudos e produtos de inteligência de mercado.COMPORTAMENTOS VALORIZADOSBoa escrita e comunicação oral: articular ideias com clareza, objetividade e coesão em textos e apresentações, adaptando a linguagem a diferentes públicos.Capacidade analítica: examinar dados e informações de forma crítica, identificar padrões e relações de causa e efeito e fundamentar decisões em evidências.Atenção aos detalhes: revisar processos, códigos e entregas com rigor e precisão, prevenindo inconsistências e assegurando a qualida",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13008352",
+   "fonte": "Gupy",
+   "titulo": "Analista de Business Intelligence Júnior - Realize",
+   "empresa": "Lojas Renner S.A.",
+   "local": "Porto Alegre, Rio Grande do Sul",
+   "uf": "RS",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-09",
+   "link": "https://realize.gupy.io/job/eyJqb2JJZCI6MTMwMDgzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Quer contribuir com o Ecossistema das Lojas Renner S.A.? \nBuscamos um(a) profissional\nem início de carreira para transformar dados em informações e insights que\napoiem decisões de negócio.\nEsta é uma oportunidade\nfocada em aprendizado e desenvolvimento contínuo. Valorizamos mais o seu potencial,\ncuriosidade, raciocínio lógico e vontade de aprender do que o domínio\navançado das tecnologias.\nVocê terá contato com\ndiferentes etapas da jornada de dados, desde o entendimento de problemas e\nnecessidades de negócio até a construção, publicação e evolução de soluções\nanalíticas.\nAo longo dessa jornada,\ncontará com o apoio de profissionais de diferentes especialidades e das\nestruturas de governança de BI, contribuindo para seu desenvolvimento técnico e\npara a adoção de padrões e boas práticas.\nSe você gosta de entender\nproblemas, trabalhar com dados, tem bons fundamentos e quer construir sua\ncarreira em Business Intelligence, queremos conhecer você.\nResponsabilidades e atribuiçõesDesenvolvimento e Análise:\nCriar e evoluir dashboards e relatórios em Power BI, utilizando SQL para\nconsultar, explorar e analisar dados.\nParceria com o Negócio:\nAtuar junto a diferentes áreas para compreender desafios e necessidades,\ntraduzindo-os em análises, indicadores e soluções de BI.\nQualidade e Governança:\nApoiar na construção e evolução das soluções de BI, contribuindo para a\nqualidade, confiabilidade, padronização e documentação dos dados, indicadores e\nsoluções desenvolvidas.\nEvolução Contínua:\nAplicar e desenvolver boas práticas de BI, buscando aprimorar continuamente a\nqualidade técnica, a usabilidade e a capacidade das soluções de gerar valor\npara o negócio.\nRequisitos e qualificaçõesRequisitos:\nGraduação completa em\n Administração, Engenharia, Estatística, Ciência de Dados, Sistemas de\n Informação, Análise e Desenvolvimento de Sistemas ou áreas relacionadas.Conhecimentos básicos de Power\n BI e SQL;Conhecimentos básicos de DAX,\n modelagem dimensional e boas práticas de visualização de dados;Facilidade com números,\n perfil analítico e raciocínio lógico;Interesse em compreender\n problemas de negócio e transformar dados em informações úteis para a\n tomada de decisão;Diferenciais:\nDados e Cloud:\nPython, PySpark, Databricks e Azure.Engenharia de Dados:\nConceitos de Data Lake, pipelines de dados e fundamentos da Arquitetura\nMedalhão.Governança e Ciclo de\nDesenvolvimento: Conceitos de governança aplicados a dados e\nBI, versionamento de código, Git e práticas de CI/CD aplicadas a soluções de\ndados e BI.Negócio:\nConhecimento ou interesse em desenvolver-se no contexto de varejo.\nInformações adicionaisFique por dentro dos nossos benefícios! *Consulte elegibilidade do seu cargo.Para facilitar o seu dia a dia:Vale-Transporte e/ou Fretado para vagas dos nossos CDs*;Vale-Refeição/Alimentação;Vale-Cesta de Natal;Auxílio Home Office (para contratos de trabalho híbrido ou remoto)*;Cartão de crédito multicompras;Desconto de Colaborador nas nossas lojas.Para sua saúde e bem-estar:Assistência Médica;Dr. Be (telemedicina, telepsicologia, coaching nutricional e coaching esportivo)*;Wellhub (Gympass);Programas e Campanhas desenvolvidos para promover o autocuidado da saúde e bem-estar dos nossos colaboradores e seus familiares.Para sua flexibilidade e rotina:Metodologia Balance aplicada junto a liderança e time fortalecendo a comunicação e reconhecimento, bem-estar e estilo de trabalho/ferramentas.Conheça nossa SER (Associação dos Colaboradores Renner S.A.) que dá acesso à mais benefícios:Plano odontológico;Univers - desconto nas farmácias Raia e Drogasil;Convênio de saúde para Pets;Assessoria de Corrida;Desconto em universidades, escolas, cursos de idioma e profissionalizantes;Ingressos de cinemas, parques e muito mais.Pessoas com deficiência são bem-vindas em todas as nossas oportunidades.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13008995",
+   "fonte": "Gupy",
+   "titulo": "Analytics Engineer",
+   "empresa": "Mind Lab",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "PJ",
+   "publicada_em": "2026-12-09",
+   "link": "https://mindlab.gupy.io/job/eyJqb2JJZCI6MTMwMDg5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Garantir que os dados da Mind Lab cheguem confiáveis, versionados e prontos para análises e decisões. A pessoa trabalhará em conjunto com analistas de dados atuando na frente de engenharia em GCP, com GCS como armazenamento e BigQuery, da replicação das bases transacionais até os modelos de negócio consumidos nos dashboards internos (Metabase e Power BI). Também vai consolidar a esteira de CI/CD e a governança de dados e atuar junto às áreas na tradução de perguntas de negócio em modelos e análises.Responsabilidades e atribuiçõesManter e evoluir a arquitetura Lakehouse no BigQuery, organizada nas camadas Raw, Trusted e Semantic, com ingestão, padronização, deduplicação e modelos de negócio;Orquestrar workflows com Airflow, controlando DAGs, dependências, retries, timeouts, pools, backfills, monitoramento e fluxos paralelos por domínio;Desenvolver a ingestão híbrida de Cloud SQL/Postgres, APIs públicas, OData, web scraping e arquivos, tratando paginação, rate limit, checkpoints, filas e idempotência;Executar notebooks Python/SQL parametrizados por Papermill, com rastreabilidade, logs e possibilidade de reprocessamento;Operar a arquitetura GCP com BigQuery, GCS, Secret Manager, Cloud Run/Jobs e Cloud SQL, além de sustentar qualidade, observabilidade, governança e linhagem;Modelar e publicar tabelas fato, dimensões e OBTs na camada Semantic para consumo em Metabase e Power BI, apoiando análises das áreas de negócio e comercial ao traduzir perguntas em datasets, métricas e recomendações junto aos analistas;Monitorar e otimizar custos do GCP, relacionando consumo, volume processado e decisões de arquitetura;Implementar e operar CI/CD de dados no GitHub: pre-commit, GitHub Actions, revisão via CODEOWNERS, deploy versionado, smoke tests e checagem de linhagem;Documentar pipelines, runbooks e catálogo (OpenMetadata).Requisitos e qualificaçõesFormação superior completa em Exatas, Computação, Engenharia, Estatística ou áreas afins;GCP: Vertex AI Workbench como diferencial para notebooks gerenciados;GCP: IAM, BigQuery, GCS, Secret Manager, Cloud Run/Jobs e Cloud SQL;SQL avançado em BigQuery: window functions, MERGE, particionamento/cluster e otimização de custo;Python para dados (pandas), SQL e consumo de APIs;Airflow em produção: DAGs, dependências, reprocessamento e troubleshooting;Git avançado: branching, rebase, resolução de conflito e revisão de PR;CI/CD com GitHub Actions aplicado a código de dados;Modelagem dimensional e de negócio (fatos, dimensões, OBT, granularidade);Testes e qualidade de dados: contagens, unicidade, chaves, reconciliação origem × destino;Experiência em sustentação de pipelines em produção, incluindo investigação de falhas, recuperação e comunicação de incidentes.Desejáveis:dbt ou Dataform; ferramentas de análise de SQL e linhagem, como sqlglot integrado ao OpenMetadata ou equivalente;Noções de Terraform;Metabase e Power BI;OpenMetadata ou outro catálogo de dados;Dados públicos brasileiros (INEP, IBGE, SIOPE/FNDE, Tesouro, PNCP);Estatística aplicada: inferência e cuidados com comparação entre grupos;LLMs para extração ou estruturação de dados;Vivência no setor de educação ou setor público.Diferencial: Disponibilidade para atuação híbrida (até 3x em São Paulo/SP)Informações adicionais\n🫱Modelo de contratação: Pessoa Jurídica;💵Bônus anual;👩‍⚕️Plano de Saúde 100% custeado pela empresa (titular);😎Recesso remunerado;👨‍💻Notebook;🦷Plano Odontológico (opcional);🏃‍♀️Totalpass (opcional).",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:12976061",
    "fonte": "Gupy",
@@ -45,7 +140,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -64,7 +159,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -83,7 +178,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -102,7 +197,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -121,7 +216,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -140,7 +235,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -159,7 +254,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -178,7 +273,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -197,7 +292,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -216,7 +311,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -235,7 +330,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -254,7 +349,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -262,10 +357,10 @@
    "fonte": "Greenhouse",
    "titulo": "Finance Data Transformation Analyst (Mid Level)",
    "empresa": "EBANX",
-   "local": "Curitiba or São Paulo | Hybrid ",
-   "uf": "SP",
+   "local": "Curitiba",
+   "uf": null,
    "brasil": true,
-   "modalidade": "hibrido",
+   "modalidade": "presencial",
    "contrato": "",
    "publicada_em": "2026-12-07",
    "link": "https://job-boards.greenhouse.io/ebanx/jobs/8219821003",
@@ -273,7 +368,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -293,7 +388,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
    "ultima_vez": "2026-12-08T21:56:34+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12989048",
@@ -311,7 +406,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -330,7 +425,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -349,7 +444,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -368,7 +463,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -387,7 +482,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -406,7 +501,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -425,7 +520,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -444,7 +539,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -463,7 +558,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -482,7 +577,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -501,7 +596,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -539,7 +634,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -558,7 +653,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -577,7 +672,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -615,7 +710,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -634,7 +729,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -653,7 +748,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -672,7 +767,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -691,7 +786,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -710,7 +805,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -729,7 +824,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -748,7 +843,7 @@
    "nivel": "trainee",
    "motivo_nivel": "título/contrato de trainee ou aprendiz",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -786,7 +881,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -843,7 +938,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -881,7 +976,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -900,7 +995,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -919,7 +1014,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -938,7 +1033,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -957,7 +1052,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -976,7 +1071,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -995,7 +1090,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -1014,7 +1109,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
-   "ultima_vez": "2026-12-08T21:56:34+00:00",
+   "ultima_vez": "2026-12-10T00:54:20+00:00",
    "ativa": true
   },
   {
@@ -1072,7 +1167,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
    "ultima_vez": "2026-12-08T21:56:34+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12942080",
@@ -1091,7 +1186,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
    "ultima_vez": "2026-12-08T21:56:34+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12941210",
@@ -1110,7 +1205,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
    "ultima_vez": "2026-12-08T21:56:34+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12939952",
@@ -1148,7 +1243,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
    "ultima_vez": "2026-12-08T21:56:34+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "lever:ciandt:13a2a540-1e69-45bf-9ff7-46100468b287",
@@ -1167,7 +1262,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-25T19:56:34+00:00",
    "ultima_vez": "2026-12-08T21:56:34+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12936898",
@@ -1205,7 +1300,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-24T20:39:39+00:00",
    "ultima_vez": "2026-12-08T21:56:34+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12920842",
@@ -3773,25 +3868,6 @@
    "ativa": false
   },
   {
-   "id": "greenhouse:ebanx:8023544003",
-   "fonte": "Greenhouse",
-   "titulo": "Compliance Data, Operations & Solutions Junior Analyst",
-   "empresa": "EBANX",
-   "local": "Curitiba or São Paulo | On-site",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "",
-   "publicada_em": "2026-10-29",
-   "link": "https://job-boards.greenhouse.io/ebanx/jobs/8023544003",
-   "descricao": "At EBANX, you’ll help expand access to payments and technology in some of the world’s most dynamic markets. We’re a unicorn-status fintech , AI-powered , and scaling fast across 29 countries and counting . \nOur platform connects leading global companies to more than 1 billion consumers , enabling seamless cross-border payments where it matters most. We build with purpose, move with speed, and create solutions that are both innovative and inclusive. \nIf you’re looking to be part of a company that’s transforming the future of payments with clarity , ambition , and real-world impact — we’d love to meet you. \n About the Role \nWe are looking for a Compliance Data, Operations & Solutions Junior Analyst to join our Global Compliance team and help us build a more data-driven, efficient, and scalable operation.\nAs EBANX continues to expand globally, our Compliance processes and controls need to evolve alongside the business. Data quality, automation, and technology are essential to making this possible, and this role will contribute directly to that transformation.\nYou will work at the intersection of data, technology, and Compliance, supporting the development of solutions that reduce manual work, improve operational efficiency, strengthen controls, and enable better decision-making. You will also have the opportunity to explore emerging technologies, including artificial intelligence, and apply them to real operational challenges.\n What You'll Do \n Extract, process, organize, and analyze data to support Compliance operations, monitoring activities, reporting, and decision-making.\n Develop and maintain dashboards, reports, and performance indicators to improve visibility into Compliance processes and results.\n Identify opportunities to automate repetitive tasks, reduce manual work, and improve operational efficiency.\n Develop and support automation solutions using tools such as Python, SQL, APIs, and AI-based technologies.\n Contribute to improving data quality, reliability, and accessibility across Compliance processes.\n Support the development, review, and optimization of monitoring rules and controls, including initiatives to reduce false positives.\n Explore and test new technologies, including artificial intelligence, to improve existing workflows and develop more scalable solutions.\n Collaborate with Data Engineering, Software Engineering, and other internal teams to translate operational needs into practical technological solutions.\n Support continuous improvement initiatives that help Compliance scale alongside EBANX's global expansion.\n What We're Looking For \n Currently pursuing or holding a degree in Data Science, Information Systems, Computer Science, Engineering, Economics, Business Administration, or related fields.\n Knowledge of Python for data manipulation, process automation, and integration with APIs.\n Intermediate SQL skills, including querying, joining, and transforming data.\n Familiarity with data analysis and visualization tools.\n Basic understanding of data structures, statistics, and analytical problem-solving.\n Strong analytical thinking, attention to detail, curiosity, and a problem-solving mindset.\n Interest in automation, artificial intelligence, and applying technology to improve business processes.\n Good communication and collaboration skills, with the ability to work across different teams.\n Intermediate English or above.\n Nice to Have \n Experience with Python libraries such as Pandas, Selenium, or BeautifulSoup.\n Familiarity with DBT, Git, Bash, or data transformation workflows.\n Experience with BI tools such as Looker, Power BI, or Tableau.\n Knowledge of workflow automation, AI tools, or AI-assisted development.\n Previous experience or exposure to Compliance, Risk Management, Financial Services, or operational processes.\n Spanish language skills.\n EBANX offers: \n WAVES Program: Annual bonuses based on the company’s performance.\n Meal/Food Allowance: Credit provided on a flexible benefits card.\n EBANX Education: Financial support for undergraduate, graduate, and MBA programs to support your professional growth.\n EBANX Skills: Budget dedicated to workshops, courses, and certifications to encourage your continuous development.\n Language Classes: Spanish, English, and Portuguese lessons for your personal and professional development.\n EBANX Health: Comprehensive medical and dental plans fully covered for the employee, plus subsidies for dependents to take care of your and your family’s well-being.\n EBANX Family: Childcare assistance, extended parental leave for caregivers, and support programs for pregnant employees and children.\n Life Insurance: Fully paid by EBANX.\n Transportation: Parking assistance or transportation vouchers, depending on your needs.\n EBANX Flexible: A special day off on your birthday, semi-flexible working hours (8 hours/day, Monday to Friday), and year-end recess between Christmas and New Year’s without affecting your vacation days.\n EBANX Play: Well-being program i",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-09T20:43:38+00:00",
-   "ativa": false
-  },
-  {
    "id": "lever:ciandt:58dce197-882e-454f-8771-2fcc214542ea",
    "fonte": "Lever",
    "titulo": "[Job-32426] Data Architect  (Databricks), Brazil",
@@ -4207,120 +4283,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-04T20:49:57+00:00",
    "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12783860",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados",
-   "empresa": "Corsan Aegea",
-   "local": "Porto Alegre, Rio Grande do Sul",
-   "uf": "RS",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-26",
-   "link": "https://vagascorsanaegea.gupy.io/job/eyJqb2JJZCI6MTI3ODM4NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Quem somos?A Companhia Riograndense de Saneamento foi fundada em 28 de março de 1966 tendo como objeto a realização de estudos, projetos, construções, operações, exploração e ampliação dos serviços públicos de abastecimento de água potável e de esgotamento sanitário no Rio Grande do Sul.Atualmente, a Corsan atua em 317 municípios, atendendo cerca de 6,5 milhões de gaúchos, pouco mais da metade da população do Estado. Em leilão no dia 20 de dezembro de 2020 a estatal foi adquirida pela Aegea Saneamento, que assumiu a administração da Companhia em 7 de julho de 2023.Por que trabalhar conosco?Porque somos a empresa líder no setor privado de saneamento básico no Brasil. Trabalhamos por um futuro sustentável, colocando nossa paixão em prática fazendo a diferença nos 154 municípios em que atuamos. Levamos saúde, qualidade de vida e dignidade para mais de 21 milhões de pessoas. Somos inspirados a transformar o futuro e melhorar a forma que as pessoas vivem. Empenhamos todos os esforços para contribuir com a sociedade por meio de inovações e serviços que vão além do tratamento e da distribuição de água e esgotamento sanitário. Nossa paixão é tornar cada dia melhor tanto o ambiente que oferecemos a nossos colaboradores, bem como nos serviços que entregamos. Somos uma marca que pede licença para melhorar a vida da população de dezenas de cidades, levando saúde, dignidade e bem-estar.Responsabilidades e atribuições Principais atividades:Desenvolver, analisar e aprimorar relatórios e dashboards utilizando Power BI, Excel, HTML e outras ferramentas de análise e visualização de dados.Consolidar, tratar e reportar dados relacionados à execução dos serviços, garantindo a confiabilidade, a consistência e a qualidade das informações.Analisar indicadores de desempenho, identificar desvios, tendências e oportunidades de melhoria, propondo planos de ação fundamentados em dados.Divulgar periodicamente resultados e indicadores às áreas interessadas, promovendo o alinhamento, a transparência e a tomada de decisão orientada por dados.Interagir com as áreas envolvidas para acompanhar planos de ação, apoiar a resolução de problemas e contribuir para o alcance dos resultados esperados.Promover a melhoria contínua e a padronização de processos, métodos de análise e rotinas de acompanhamento de desempenho.Manter e aperfeiçoar as rotinas de análise, consolidação e divulgação de dados e indicadores, buscando maior eficiência, agilidade e precisão.Monitorar o cumprimento dos indicadores de performance, apoiar as áreas responsáveis no atingimento das metas e contribuir para a melhoria dos resultados operacionais.Requisitos e qualificaçõesRequisitos:Conhecimento em Pacote Office;Experiência com Power BI;Familiaridade com ferramentas de IA;Conhecimento em SQL.Diferenciais:Experiência com automação de processos;Conhecimento em Field Service e/ou SAP;Conhecimento em Python.Informações adicionaisAssistência médica;Assistência odontológica;Zenklub (atendimento direcionado à saúde mental e nutricional);Serviço de assistência gratuito (social, jurídico e financeiro);Seguro de vida;Vale transporte;Gympass;Vale alimentação e/ou refeição;Café da manhã na empresa;Participação nos Lucros e Resultados;",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-09T20:43:38+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12783635",
-   "fonte": "Gupy",
-   "titulo": "Engenheiro(a) de Dados Júnior (PJ)",
-   "empresa": "PRIO",
-   "local": "Rio de Janeiro, Rio de Janeiro",
-   "uf": "RJ",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "PJ",
-   "publicada_em": "2026-10-26",
-   "link": "https://prio.gupy.io/job/eyJqb2JJZCI6MTI3ODM2MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Somos a PRIO, a maior companhia independente de óleo e gás do Brasil. Buscamos continuamente por otimização de processos operacionais e de soluções inovadoras que visem diminuir os custos. Aqui todo trabalho é multidisciplinar e cada desafio é único!Estamos buscando um Engenheiro(a) de Dados Júnior (PJ) para construir, integrar e sustentar soluções de dados que transformem informações corporativas em ativos confiáveis, acessíveis e escaláveis, habilitando decisões, operações e iniciativas analíticas e de Inteligência Artificial em toda a organização. Responsabilidades e atribuiçõesExecutar rotinas básicas de preparação, movimentação e validação de dados, seguindo procedimentos, checklists e orientação técnica;Apoiar documentação de tabelas, pipelines, cargas, campos e regras de transformação;Monitorar execuções, registrar evidências, reportar inconsistências e apoiar triagem de incidentes em pipelines; Contribuir com scripts, consultas SQL e ajustes simples em rotinas existentes. Requisitos e qualificaçõesRequisitos: Curso técnico ou graduação em andamento em TI, Engenharia, Estatística, Dados ou áreas correlatas;Conhecimentos básicos de SQL, Python, lógica de programação, integração de dados e documentação técnica;Certificações de fundamentos em cloud ou dados são desejáveis. Informações adicionaisComo é o processo seletivo na PRIO?Gostamos de já chegar na entrevista te conhecendo um pouco, então pedimos que você preencha ainda na etapa de cadastro alguns testes para podermos avaliar o seu Match com a nossa Cultura :)Depois, nós do time de RH vamos marcar um papo com você. A ideia aqui é aprofundar um pouco mais nas suas experiências, buscando o alinhamento com o perfil da vaga e comportamental que buscamos para a PRIO. Ah, nesse papo também vamos falar sobre a companhia, fluxo do processo, benefícios e tirar suas dúvidas! Dica: Nesse nosso papo, vamos querer saber sobre experiências que você já vivenciou, alinhadas aos valores da PRIO. A ideia é que você consiga nos apresentar essas vivências de forma completa, com contextos, sua responsabilidade, o que você fez e qual foi o resultado!Em seguida, vamos adentrar em aspectos mais técnicos, que podem envolver um case ou a entrevista com o(a) gestor(a) da vaga, onde você poderá conhecer um pouco mais sobre os desafios técnicos da vaga e será avaliado dentro dos requisitos da vaga.Como se preparar para o processo seletivo na PRIO:- Pesquise sobre o negócio da companhia e nossa atuação no setor de óleo e gás;- Busque se atualizar sobre as notícias mais recentes da companhia, sejam da imprensa ou divulgadas em nosso site de relações com investidores;- Acesse nossas redes sociais para conhecer mais sobre como é trabalhar na PRIO! Temos diversos conteúdos na nossa página no Instagram e nosso canal do Youtube!- Pense na sua história e suas principais realizações. Estruture sua trajetória de forma objetiva, organizando os principais resultados para relatá-los na hora da entrevista.- Fale dos sucessos, mas entender as falhas e como você aprendeu com elas também é importante. Prezamos pela transparência, por isso, não tenha medo de falar sobre os seus insucessos.Desejamos a você um bom processo seletivo!",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-09T20:43:38+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12782681",
-   "fonte": "Gupy",
-   "titulo": "Cientista de Dados - Corporativo",
-   "empresa": "Expresso São Miguel",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "PJ",
-   "publicada_em": "2026-10-26",
-   "link": "https://sejaesm.gupy.io/job/eyJqb2JJZCI6MTI3ODI2ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Desenvolver e manter modelos estatísticos e de Machine Learning aplicados a problemas de negócio, contribuindo para a geração de insights e soluções analíticas de impacto. Atuar de forma autônoma no ciclo completo de ciência de dados, da exploração à implantação, colaborando com times multidisciplinares e apoiando decisões operacionais e táticas com base em dados estruturados e não estruturados.Responsabilidades e atribuiçõesDesenvolver, treinar e validar modelos preditivos e descritivos, aplicando técnicas estatísticas e de machine learning para identificar padrões e tendências relevantes ao negócio. Traduzir requisitos e problemas de negócio em questões analíticas objetivas, propondo abordagens técnicas adequadas e executando as soluções com autonomia. Apoiar a Engenharia de Dados na estruturação, transformação e limpeza de dados, assegurando qualidade e integridade nas bases utilizadas nos modelos. Documentar o ciclo de vida dos modelos desenvolvidos, registrando lógica, premissas, versões, parâmetros e resultados de validação, garantindo reprodutibilidade e rastreabilidade. Monitorar o desempenho e a acurácia dos modelos implantados, identificando necessidades de ajuste ou retreinamento para manter sua relevância e eficácia. Desenvolver dashboards e visualizações de dados, facilitando a comunicação dos resultados analíticos para stakeholders técnicos e não técnicos. Definir e acompanhar métricas de performance das soluções analíticas, contribuindo para o alinhamento com os objetivos estratégicos da organização. Colaborar com equipes multidisciplinares: negócio, engenharia e produto, garantindo o alinhamento técnico e a aplicabilidade das soluções desenvolvidas. Reportar aos líderes sobre o andamento dos projetos, resultados obtidos e eventuais dificuldades, assegurando transparência e continuidade das entregas. Acompanhar e apoiar auditorias internas e externas, assegurando aderência a políticas corporativas, requisitos regulatórios e práticas de segurança da informação.Requisitos e qualificaçõesExperiência como Cientista de Dados;Ensino Superior completo em matemática, estatística, engenharias ou tecnologia da informação; Experiência prática com Python aplicado à ciência de dados; Conhecimento de bibliotecas e frameworks de Machine Learning; Conhecimento no desenvolvimento de projetos de Inteligência Artificial Generativa (LLMs, Agentes); Cursos de qualificação ou formação na área de Dados;Desejável vivência nos segmentos de logística e transporte.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-09T20:43:38+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12742508",
-   "fonte": "Gupy",
-   "titulo": "Analista de Banco de Dados Jr - Remoto",
-   "empresa": "Lanlink Informática",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-26",
-   "link": "https://vempralanlink.gupy.io/job/eyJqb2JJZCI6MTI3NDI1MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Missão do Cargo: Apoiar a manutenção, monitoramento e suporte de ambientes de banco de dados, garantindo a disponibilidade, segurança e performance dos dados em conformidade com as diretrizes técnicas e regulatórias da organização.Responsabilidades e atribuiçõesPrincipais Responsabilidades:· Apoiar na administração de bancos de dados SQL Server, MySQL, Oracle e PostgreSQL (criação, manutenção e atualização);· Desenvolver competências técnicas em ambientes Oracle, participando de treinamentos internos, projetos assistidos e atividades supervisionadas;· Executar rotinas de backup e recuperação sob supervisão;· Auxiliar no monitoramento de performance dos bancos de dados e geração de relatórios;· Realizar atendimentos de chamados relacionados a banco de dados e apoio a usuários;· Colaborar com equipes de desenvolvimento na análise e ajuste de consultas SQL;· Documentar processos e manuais técnicos referentes a banco de dados;· Apoiar na implementação de políticas básicas de segurança e controle de acesso;Acompanhar atividades de migração de dados e atualização de versões.Requisitos e qualificações Requisitos: Formação: Ensino Superior completo ou em andamento na área de Tecnologia da Informação ou áreas correlatas; Conhecimentos básicos de SQL e administração de bancos de dados relacionais; Familiaridade com ferramentas de monitoramento e backup de bancos de dados.Certificados:Desejável Certificação ITIL v3 Foundation ou superior; Desejável Certificação MTA/MCSA SQL Server ou equivalente; Desejável Conhecimento introdutório em ambientes Oracle; Experiência Profissional:Experiência em funções relacionadas à análise ou suporte de banco de dados.Informações adicionaisNossos benefícios:Plano de saúde Hapvida, Bradesco ou Unimed (aplicáveis de acordo com a região);Plano odontológico Hapvida Odonto ou Bradesco Dental;Vale Alimentação ou Refeição;Seguro de vida 100% custeado pela Lanlink;Vale transporte;Totalpass;Auster;Convênio farmácia;Convênio faculdades;Plataforma de Educação Corporativa;Kit Bem-vindo ao mundo bebê;Plataforma Moodar.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-09T20:43:38+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12747122",
-   "fonte": "Gupy",
-   "titulo": "Analista de BI (Business Intelligence) - Goiânia/GO",
-   "empresa": "Brasil Terrenos",
-   "local": "Goiânia, Goiás",
-   "uf": "GO",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-26",
-   "link": "https://vemprabrasilterrenos.gupy.io/job/eyJqb2JJZCI6MTI3NDcxMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Realizar Sonhos é o que nos move!Somos uma empresa referência de loteamentos no Brasil, oferecemos um modelo de negócio amplo e com muitas oportunidades de crescimento. Em nosso time você encontrará um bom clima organizacional, com ambiente amistoso, profissionais responsáveis, comprometidos e focados em resultados.Se identificou com estas características? #VempraBrasilTerrenos! 💚🤍Responsabilidades e atribuições\nEstamos buscando alguém apaixonado por resolver problemas complexos através da tecnologia e da análise. Se você gosta de transformar caos em ordem e métricas em planos de ação, este é o seu lugar.Integração de ponta a ponta: Liderar a coleta e consolidação de dados de múltiplas fontes, garantindo que nossa \"base da verdade\" seja sempre íntegra e confiável.Modelagem de alta complexidade: Aplicar algoritmos e modelos estatísticos robustos para descobrir padrões que ninguém mais viu.Dashboarding que engaja: Desenvolver relatórios dinâmicos que realmente apoiam a tomada de decisão (Power BI, Tableau, QlikView), garantindo que os stakeholders tenham acesso à informação certa na hora certa.Consultoria interna: Atuar como um consultor interno para as unidades do grupo, provendo recomendações baseadas em evidências e fortalecendo nossa cultura de data-driven.\nRequisitos e qualificações\nEnsino superior completo em Sistemas de Informação, Ciência da Computação, Estatística, Engenharia ou áreas afins.Experiência comprovada em compreender requisitos de negócio e traduzi-los em soluções eficazes de BI.Experiência no desenvolvimento de dashboards e relatórios em MS Power BI.Conhecimento avançado em MS SQL para consultas e manipulação de bancos de dados relacionais.DesejávelExperiência com modelagem de dados (DAX, ETL) e tratamento de grandes volumes.Conhecimento em linguagens analíticas (Python ou R).Vivência em ambientes de controladoria, financeiro ou operacional.\nInformações adicionaisPensando no bem-estar dos nossos colaboradores, a Brasil Terrenos oferece como benefícios:-Vale alimentação;-Vale transporte;-Seguro de vida;-Plano Odontológico;-Total Pass;-Universidade corporativo;-Kit Natalidade.Jornada de trabalho: Segunda a quinta - 08hrs as 18hrs - Sextas - 08hrs as 17hrs. 1 Hora de intervalo.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-09T20:43:38+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12782303",
-   "fonte": "Gupy",
-   "titulo": "Analista de BI - RJ",
-   "empresa": "Vagas MRM Brasil",
-   "local": "Rio de Janeiro, Rio de Janeiro",
-   "uf": "RJ",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-26",
-   "link": "https://mrm.gupy.io/job/eyJqb2JJZCI6MTI3ODIzMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Buscamos uma pessoa para atuar como Analista de BI, para ficar alocada dentro de um dos clientes da MRM Brasil, uma agência full-service, com maior foco em digital, do Grupo Omnicom(OMC). Uma agência que acredita no poder das intersecções entre estratégia, criatividade e tecnologia, suportado por dados, para criar experiências totalmente humanas. Atuamos a partir do modelo híbrido de agência e consultoria de transformação digital, ajudando a fortalecer o relacionamento entre negócios e pessoas, ajudando marcas a encontrarem seu propósito, aprofundar suas relações e criar experiências que gerem crescimento.A MRM Brasil valoriza a criatividade e inovação, algo que é potencializado em um ambiente diverso e inclusivo, por isso damos prioridade na contratação de grupos minoritários, como pessoas com mais de 45 anos, pretas, pardas, indígenas, pessoas da comunidade LGBTQIAP+ e PCDs.Venha fazer parte de um time Better Together onde sua individualidade é respeitada e valorizada em todos os sentidos!Responsabilidades e atribuições\nSer um pilar estratégico analítico de dados de\nloyalty e CRM dentro do cliente que ficará alocado. Com o uso de técnicas avançadas de customer analytics atrelado ao\nnegócio, esse profissional será responsável por analisar o comportamento do\ncliente e prover insights que suportem as estratégias de crescimento do CRM, do\nprograma de fidelidade e das marcas da empresa \nEsse profissional terá interface com as áreas de negócio, entendendo das dores\ne desafios para prover estudos, insights e soluções analíticas acionáveis.\nParticipará de projetos de dados avançados (machine learning) com foco em\nelevar o patamar de personalização, melhoria da experiência e jornada dos\nconsumidores do programa.\nPrincipais Atividades\n Suportar as decisões\n estratégicas das marcas e do programa através da geração de insights do\n consumidor;\n Realização análises\n estatísticas envolvendo o ciclo de vida do cliente e seu comportamento de\n compra;\n Realização de análises\n de efetividade e retorno das campanhas de crm e loyalty, através de Teste\n A/B;\n Planejar, analisar e\n acompanhar os indicadores de aquisição e retenção de membros do programa;\n Participação em projetos\n de machine learning para personalização de audiências em CRM e mídia;\n Extração, manipulação e\n transformação de grande volume de dados;\n Desenvolver reports,\n dashboards e acompanhamentos estratégicos para a empresa em Power BI;\n Gerir projetos e\n fornecedores de Business Intelligence de crm e loyalty, garantindo\n entregas dentro dos prazos estabelecidos;\nRequisitos e qualificações\nConhecimentos NecessáriosAlta habilidade de comunicação de conceitos técnicos para não técnicos;Alta capacidade analítica com foco no negócio;Domínio em lógica de programação e Big Data (SQL, Python, Pyspark, Jupyter Notebook, etc);Excel intermediário (Tabela Dinâmica, Fórmulas, Campos calculados);Noções de gerenciamento de projetos e metodologias ágeis;Conhecimentos em ferramentas de DataVis em Power BI;Noções de conceitos e aplicações de Machine learning;Noções de conceitos e indicadores digitais (Sessões, CTR, Conversão, etc.)",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-09T20:43:38+00:00",
    "ativa": false
   }
  ]

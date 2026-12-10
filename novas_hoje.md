@@ -1,8 +1,7 @@
-# 6 vagas novas — 2026-12-08
+# 5 vagas novas — 2026-12-10
 
-- **PROFESSOR ADJUNTO I - PROJETO EM CIÊNCIA DE DADOS III - IBMEC BRASÍLIA** · Ibmec · Brasília, Distrito Federal · `junior` — [abrir](https://ibmec.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Atendimento ao Cliente para Coleta de Dados - Planaltina/GO (200h)** · Montreal | Tecnologia e Inovação · Planaltina, Goiás · `nao_informado` — [abrir](https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwMDQ4MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Engenheiro de Dados** · +A Educação · Remoto · `nao_informado` — [abrir](https://maisaedu.gupy.io/job/eyJqb2JJZCI6MTMwMDMzMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **PROFESSOR ADJUNTO I - ENGENHARIA DE DADOS - IBMEC BRASILIA** · Ibmec · Brasília, Distrito Federal · `junior` — [abrir](https://ibmec.gupy.io/job/eyJqb2JJZCI6MTI5NzYwNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **CAS | Cientista de Dados - Foco em Soluções de Crédito e Negócios** · Sicredi · Porto Alegre, Rio Grande do Sul · `nao_informado` — [abrir](https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI5MDYxOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **CAS | Gerência de Auditoria Interna – Auditoria Digital, Dados e Inovação** · Sicredi · Porto Alegre, Rio Grande do Sul · `nao_informado` — [abrir](https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI4NzMxMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Administrador de Banco de Dados I - Foco em Oracle - 15:00 às 23:45** · Central Ailos · Blumenau, Santa Catarina · `junior` — [abrir](https://centralailos.gupy.io/job/eyJqb2JJZCI6MTMwMDM2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Engenheiro de Dados Jr.** · PagBank · São Paulo, São Paulo · `junior` — [abrir](https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI5NTYzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Processo Seletivo -1797-13007609: Bolsista em Pesquisa e Inteligência de Dados para o Mercado em TIC** · Softex · Remoto · `nao_informado` — [abrir](https://softex.gupy.io/job/eyJqb2JJZCI6MTMwMDc2MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analista de Business Intelligence Júnior - Realize** · Lojas Renner S.A. · Porto Alegre, Rio Grande do Sul · `junior` — [abrir](https://realize.gupy.io/job/eyJqb2JJZCI6MTMwMDgzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analytics Engineer** · Mind Lab · São Paulo, São Paulo · `nao_informado` — [abrir](https://mindlab.gupy.io/job/eyJqb2JJZCI6MTMwMDg5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)

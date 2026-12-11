@@ -1,7 +1,12 @@
-# 5 vagas novas — 2026-12-10
+# 10 vagas novas — 2026-12-11
 
-- **Administrador de Banco de Dados I - Foco em Oracle - 15:00 às 23:45** · Central Ailos · Blumenau, Santa Catarina · `junior` — [abrir](https://centralailos.gupy.io/job/eyJqb2JJZCI6MTMwMDM2MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Engenheiro de Dados Jr.** · PagBank · São Paulo, São Paulo · `junior` — [abrir](https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI5NTYzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Processo Seletivo -1797-13007609: Bolsista em Pesquisa e Inteligência de Dados para o Mercado em TIC** · Softex · Remoto · `nao_informado` — [abrir](https://softex.gupy.io/job/eyJqb2JJZCI6MTMwMDc2MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista de Business Intelligence Júnior - Realize** · Lojas Renner S.A. · Porto Alegre, Rio Grande do Sul · `junior` — [abrir](https://realize.gupy.io/job/eyJqb2JJZCI6MTMwMDgzNTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analytics Engineer** · Mind Lab · São Paulo, São Paulo · `nao_informado` — [abrir](https://mindlab.gupy.io/job/eyJqb2JJZCI6MTMwMDg5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Engenheiro de Dados | Cresol CSC (Presencial)** · Cresol Oficial · Francisco Beltrão, Paraná · `nao_informado` — [abrir](https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMTcwMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **22637-Administrador de Banco de Dados – Teradata Vantage** · Hitss Brasil · Remoto · `nao_informado` — [abrir](https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analista de Dados** · Grupo SERENG · Nova Lima, Minas Gerais · `nao_informado` — [abrir](https://gruposereng.gupy.io/job/eyJqb2JJZCI6MTMwMTc1MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Pessoa Engenheira de Dados** · BIP Brasil · Remoto · `nao_informado` — [abrir](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwMTY5NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Coordenação de Produtos de Dados & Governança - Jardim Paulista (589526)** · GPA · São Paulo, São Paulo · `nao_informado` — [abrir](https://corporacaogpa.gupy.io/job/eyJqb2JJZCI6MTMwMDk0MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **ANALISTA DE DADOS JR - SÃO PAULO/SP - Vaga EXCLUSIVA para PESSOA COM DEFICIÊNCIA, PCD** · Itaú Unibanco · São Paulo, São Paulo · `junior` — [abrir](https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI5NjM4NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **18638-Administrador de Banco de Dados - DB2** · Hitss Brasil · Osasco, São Paulo · `nao_informado` — [abrir](https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDQ0NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Data Administrator – Power Designer | Mid/Sênior (Remote)** · Air Company · Remoto · `nao_informado` — [abrir](https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTMzODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Data Engineer - (Mid-Level) | (Remote)** · Air Company · Remoto · `nao_informado` — [abrir](https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **BI - Assistente de Engenharia** · Brasal · Goiânia, Goiás · `nao_informado` — [abrir](https://brasal.gupy.io/job/eyJqb2JJZCI6MTI5ODU5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)

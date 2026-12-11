@@ -1,34 +1,225 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-10T00:54:20+00:00",
+  "atualizado_em": "2026-12-11T03:26:15+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 577,
+    "brutas": 587,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 804,
+    "brutas": 815,
     "empresas_com_erro": []
    },
    "lever": {
     "ok": true,
-    "brutas": 122,
+    "brutas": 121,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1503,
-  "aceitas_hoje": 50,
-  "novas_hoje": 5,
+  "brutas": 1523,
+  "aceitas_hoje": 53,
+  "novas_hoje": 10,
   "descartes": {
-   "nível acima de júnior": 81,
+   "nível acima de júnior": 88,
    "nível estagio desativado": 14,
-   "não é de dados": 886,
-   "antiga": 472
+   "não é de dados": 898,
+   "antiga": 469,
+   "local/modalidade": 1
   }
  },
  "vagas": [
+  {
+   "id": "gupy:13017026",
+   "fonte": "Gupy",
+   "titulo": "Engenheiro de Dados | Cresol CSC (Presencial)",
+   "empresa": "Cresol Oficial",
+   "local": "Francisco Beltrão, Paraná",
+   "uf": "PR",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-10",
+   "link": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTMwMTcwMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Venha fazer a diferença com a gente! 🧡Estamos em busca de um(a) Engenheiro de Dados para fortalecer ainda mais o nosso time!Se você acredita no poder do trabalho em equipe, na construção de um ambiente colaborativo e no impacto positivo que pode gerar na comunidade, essa oportunidade é para você!Aqui na Cresol, crescimento é sobre desenvolver talentos, fortalecer conexões e criar um ambiente onde cada pessoa se sinta valorizada. Se você está pronto(a) para esse desafio e quer fazer parte de algo grandioso, vem para a Cresol e embarque na onda laranja! 🧡✨ Juntos, vamos mais longe! 🚀Responsabilidades e atribuiçõesDesenvolver, manter e evoluir pipelines de dados utilizando arquitetura medalhão (Bronze, Silver e Gold) utilizando DBT, Snowflake e Airflow.Implementar transformações de dados seguindo boas práticas de modelagem dimensional e Star Schema.Atuar na construção de camadas analíticas voltadas para consumo em BI e self-service analytics.Garantir qualidade, rastreabilidade, governança e documentação dos dados.Trabalhar em conjunto com áreas de negócio, engenharia de dados e análises para levantamento e refinamento de requisitos.Identificar oportunidades de melhoria técnica e de negócio nos processos analíticos e modelos de dados.Requisitos e qualificaçõesExperiência/Conhecimentos (Comprovados) prática com Apache Airflow.Experiência/Conhecimentos em dbt-core para transformação de dados.Experiência/Conhecimentos em Snowflake.Experiência com arquitetura Medalhão (Bronze, Silver e Gold).Conhecimento em versionamento com Git e práticas de CI/CD.Experiência na construção de datasets analíticos para ferramentas de BI (QLIK).Capacidade analítica para entendimento e tradução de regras de negócio em modelos de dados escaláveis.Informações adicionaisConfira nossos benefícios:Para o seu crescimento e futuro 🚀Adicional por Tempo de Serviço – Reconhecemos sua dedicação e carreira conoscoAuxílio Pós-Graduação – Investimos no seu conhecimento com um incentivo especial para sua Pós-Graduação.Descontos Educacionais – Possuímos parcerias exclusivas com universidades para Graduação, Pós-Graduação e MBA.Universidade Corporativa Cresol – Aprendizado contínuo para impulsionar sua carreira.Para celebrar os momentos especiais 🎉🥂Day Off de Aniversário – No mês do seu aniversário, além de um presente especial, você tem direito a um dia de folga para você comemorar como quiser!Bônus Papai e Mamãe – A chegada de um filho é um momento único. Por isso, você recebe um incentivo especial para celebrar essa nova fase da sua vida.Kit do Bebê – O cuidado da Cresol já começa desde o nascimento, com um presente especial para acolher quem está chegando na sua família.para seu bebê.Auxílio Casamento – Um apoio financeiro para você celebrar esse novo capítulo da sua história de vida.Auxílio Natal – Um presente para tornar sua ceia ainda mais especial ao lado de quem ama.Para o seu bem-estar e qualidade de vida 🧘🏋️🧠Plano de Saúde – Sua saúde em primeiro lugar, a mensalidade é 100% custeada pela Cresol.Plano Odontológico - Sua saúde também começa pelo sorriso: E o melhor, a mensalidade é 100% custeada pela Cresol, sem custo para realizar os procedimentos contidos no plano. Incentivo à Atividade Física –Acesso a iniciativas como a academias, yoga, meditação e outras práticas voltadas para seu bem-estar.Ginástica Laboral –Momentos de alongamentos e exercícios durante a rotina no trabalho, promovendo mais disposição e cuidado com o seu Bem Estar.Incentivo à Doação de Sangue – Valorizamos atitudes que salvam vidas, reforçamos a cooperação com um benefício financeiro para quem doa sangue.Cresol Acolhe – Cuidado com a sua saúde emocional por meio de sessões de terapia onlines gratuitas para você e até dois dependentes (Cônjuge, filhos e pais). Para sua segurança e estabilidade 🌱💲Seguro de Vida – Proteção extra, incluindo cobertura para doenças graves.Cresol Longevidade – Incentivo à construção de reserva financeira, pensando em um futuro mais seguro.Previdência Privada – Incentivo à construção de reserva financeira, pensando em um futuro mais seguro.Reconhecimentos ao longo da jornada 🏆Prêmio de Reconhecimento – Valorizamos quem faz a diferença e contribui para nossa história.PPR (Programa de Participação nos Resultados) – Com planejamento, o seu desempenho se transforma em Aqui, temos um planejamento e o seu esforço gera reconhecimento e recompensa.Para você e sua família 👨‍👩‍👧 👶🐶Vale Alimentação e/ou Refeição – Para tornar seu dia a dia mais prático.Auxílio Creche – Apoio para a educação e cuidado dos seus filhos até 7 anos.Auxílio Material Escolar – Um incentivo para a educação dos seus filhos de até 11 anos e 11 meses.Vale Transporte – Facilitamos sua locomoção com transporte público coletivo.Férias Flexíveis – Possibilidade de dividir as férias em até três períodos, para melhor organização pessoal.Licença Pet – Adotou um pet? Você ganha 2 dias de folga para curtir esse novo membro da família.Licença Maternidade Estendida – Além dos 120 dias previsto",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12948242",
+   "fonte": "Gupy",
+   "titulo": "22637-Administrador de Banco de Dados – Teradata Vantage",
+   "empresa": "Hitss Brasil",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-10",
+   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuições\nAdministrar, sustentar e monitorar bancos de dados analíticos em ambientes corporativos de grande porte e alta disponibilidade;Atuar na configuração e análise de ambientes baseados na arquitetura do Teradata Vantage Analytic Node e suas funções analíticas;Garantir a continuidade operacional das plataformas de dados analíticos na infraestrutura de Data Center;Realizar troubleshooting, diagnóstico, tratamento e resolução de incidentes e problemas relacionados aos bancos de dados, seguindo as boas práticas da ITIL;Realizar leitura de documentação técnica, abertura e acompanhamento de chamados junto aos fabricantes, incluindo comunicação escrita em inglês.\nRequisitos e qualificaçõesDiploma de graduação em Tecnologia da Informação ou outro curso de nível superior acrescido de pós-graduação na área de TI;Certificação ou treinamento comprovado em ITIL Foundation v3 ou superior, admitindo treinamentos equivalentes devidamente comprovados;Experiência comprovada em empresas de grande porte e ambientes de alta disponibilidade;Experiência prática na administração, sustentação e monitoramento de bancos de dados analíticos;Experiência prática com Teradata Vantage, incluindo arquitetura, administração e funcionalidades analíticas;Experiência com SQL, análise e otimização de consultas e desempenho de bancos de dados;Experiência em troubleshooting, diagnóstico e resolução de incidentes relacionados a bancos de dados;Experiência com procedimentos de backup, recuperação de dados, segurança e controle de acesso;Inglês técnico suficiente para leitura de documentação e comunicação escrita básica com fabricantes.\nTreinamentos Obrigatórios: Apresentar certificados em:Introduction to Teradata Vantage 2.3;Introduction to Teradata Vantage Analytic Node – Part 1: Architecture;Introduction to Teradata Vantage Analytic Node – Part 2: Analytic Functions.\nRequisitos desejáveis: \nExperiência com soluções de Data Warehouse; automação de rotinas administrativas e operacionais de bancos de dados; experiência com sistemas operacionais Linux; experiência com integração de dados e soluções de Business Intelligence (BI); certificações adicionais relacionadas à administração de bancos de dados e tecnologias Teradata.\nInformações adicionaisQuer conhecer todas as nossas vagas? Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13017537",
+   "fonte": "Gupy",
+   "titulo": "Analista de Dados",
+   "empresa": "Grupo SERENG",
+   "local": "Nova Lima, Minas Gerais",
+   "uf": "MG",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-10",
+   "link": "https://gruposereng.gupy.io/job/eyJqb2JJZCI6MTMwMTc1MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "GRUPO SERENG - empresa de engenharia especializada em projetos, consultoria, gerenciamento, apoio técnico e gestão de ativos (manutenção), atuando nos mais diversos segmentos industriais! \nResponsabilidades e atribuiçõesEstruturar, manipular, tratar e organizar grandes bases de dados relacionadas aos projetos.Realizar cruzamentos, comparações, verificações e validações de dados, garantindo consistência, qualidade e rastreabilidade das informações.Desenvolver, manter e aprimorar dashboards, relatórios e visualizações em Power BI.Apoiar a integração de dados entre sistemas corporativos, bases externas e plataformas de reporte.Apoiar a definição de requisitos, realização de testes, validações e implantação de soluções digitais.Mapear fontes de dados, fluxos de informação, regras de negócio e oportunidades de automação.Documentar processos, regras de tratamento, dicionários de dados e evidências para fins de governança e auditoria.Participar de reuniões técnicas e funcionais, contribuindo com análises e recomendações para o andamento do projeto.Identificar inconsistências, gargalos e oportunidades de melhoria nos processos de coleta, tratamento, reporte e visualização de dados.Apoiar a elaboração de indicadores e análises para subsidiar a tomada de decisão.\nRequisitos e qualificaçõesFormação superior completa.Domínio de Power BI para desenvolvimento e manutenção de dashboards e relatórios.Experiência com manipulação, tratamento, organização e análise de grandes volumes de dados.Conhecimento em cruzamento, comparação, validação e conciliação de bases de dados.Conhecimento em ferramentas de análise e tratamento de dados.Capacidade de identificar inconsistências e garantir a qualidade das informações.Conhecimento em organização, documentação e rastreabilidade de dados.Habilidade para trabalhar em conjunto com equipes técnicas, desenvolvedores e áreas de negócio.Desejável experiência com integração de dados, automação de processos e soluções digitais.Desejável conhecimento ou experiência com indicadores ambientais, mudanças climáticas e emissões de gases de efeito estufa.\nInformações adicionaisPlano de Saúde;Seguro de vida;Refeição;Transporte;Convênio com Wellhub (GYMPASS);Suporte Saúde Psicossocial.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13016945",
+   "fonte": "Gupy",
+   "titulo": "Pessoa Engenheira de Dados",
+   "empresa": "BIP Brasil",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-10",
+   "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwMTY5NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos um profissional que domine o ciclo de vida completo\ndos dados — da ingestão e modelagem à análise, modelagem estatística e\ndisponibilização de modelos em produção. Este profissional será responsável por\nprojetar e sustentar pipelines de dados confiáveis e escaláveis, construir data\nlakes/lakehouses e data warehouses, e transformar dados em insumos para decisão\nde negócio por meio de análises avançadas e modelos de Machine Learning.\nExperiência com Inteligência Artificial (IA Generativa, LLMs, RAG) é fortemente\npreferencial. Atuação em squads ágeis (SCRUM e KANBAN), com controle e gestão\nde tarefas no Jira e forte atenção a governança, qualidade e segurança dos\ndados. \nResponsabilidades e atribuiçõesResponsabilidades:\nProjetar, desenvolver e\n sustentar pipelines de dados (batch e streaming) escaláveis, resilientes\n e monitorados; Modelar e evoluir as\n camadas de dados (lake, lakehouse e warehouse), garantindo performance,\n custo adequado e facilidade de consumo; Integrar dados de\n múltiplas fontes (sistemas transacionais, APIs, arquivos, eventos),\n assegurando consistência e rastreabilidade; Implementar controles de\n qualidade, governança, linhagem e catálogo de dados, em conformidade com\n a LGPD e as políticas de segurança da informação; Realizar análises\n exploratórias e estatísticas para identificar padrões, oportunidades e\n riscos de negócio; Desenvolver, treinar,\n validar e colocar em produção modelos de Machine Learning, monitorando\n desempenho, drift e necessidade de retreino; Prototipar e implantar\n soluções de IA (IA Generativa, LLMs, RAG, agentes) que gerem valor\n mensurável para o negócio, com atenção a custo, segurança e qualidade das\n respostas; Traduzir necessidades de\n negócio em problemas de dados e IA, definindo métricas de sucesso e\n comunicando resultados de forma clara a stakeholders técnicos e não\n técnicos; Desenvolver reports\n analíticos e dashboards de acompanhamento de indicadores; Atuar em squads ágeis,\n participando dos ritos de Scrum e Kanban e garantindo o cumprimento de\n prazos e a qualidade das entregas; Manter atualizada a\n documentação técnica de pipelines, modelos de dados e modelos de\n ML; Monitorar e tratar\n incidentes em ambientes de homologação e produção, cumprindo os SLAs\n estabelecidos; Apoiar a disseminação da\n cultura data-driven e de boas práticas de engenharia de dados e IA no\n time; Capacidade de transitar\n entre o discurso técnico e o de negócio; Comprometimento com\n prazos, performance e excelência na entrega. Requisitos e qualificaçõesFormação: Curso superior completo em Ciência da Computação, Engenharia, Estatística, Matemática, Sistemas de Informação ou áreas correlatas;Pós-graduação ou mestrado em Ciência de Dados, Inteligência Artificial, Estatística ou áreas afins;Requisitos:\n Domínio avançado de SQL\n (consultas complexas, otimização, window functions) em bancos relacionais\n (Oracle, PostgreSQL, SQL Server ou equivalentes); Programação em Python\n para dados (Pandas, NumPy, PySpark) e boas práticas de código\n (versionamento, testes, modularização); Construção e manutenção\n de pipelines de dados batch e streaming (ETL/ELT), com tratamento de\n erros, reprocessamento e monitoramento; Processamento distribuído\n com Apache Spark e ecossistema Big Data; Orquestração de fluxos de\n dados (Apache Airflow ou ferramenta equivalente); Modelagem de dados\n analítica: dimensional (Kimball), Data Vault, camadas Bronze/Silver/Gold\n (arquitetura Medallion); Experiência com Data Lake\n / Lakehouse e Data Warehouse (Databricks, Snowflake, BigQuery, Redshift,\n Synapse ou equivalentes); Experiência com ao menos\n um provedor de nuvem (AWS, Azure ou GCP) e seus serviços de dados; Estatística aplicada e\n análise exploratória de dados (EDA); Desenvolvimento,\n validação e avaliação de modelos de Machine Learning (classificação,\n regressão, clusterização, séries temporais) com Scikit-learn ou\n similares; Qualidade e governança de\n dados: validação, catálogo, linhagem e dicionário de dados; Conhecimento da LGPD e de\n práticas de segurança, anonimização e mascaramento de dados\n sensíveis; Versionamento com Git e\n práticas de CI/CD aplicadas a dados; Vivência com metodologias\n ágeis (Scrum/Kanban) e uso diário de Jira ou ferramenta\n equivalente; Geração de documentação\n técnica de pipelines, modelos e bases de dados. \nConhecimentos desejáveis:\nExperiência\n com IA Generativa e LLMs (OpenAI, Anthropic Claude, Azure OpenAI, AWS\n Bedrock, modelos open source); Construção\n de soluções RAG (Retrieval-Augmented Generation), engenharia de prompts e\n uso de bancos vetoriais (pgvector, Pinecone, Weaviate, Chroma ou\n similares); Frameworks\n de orquestração de IA e agentes (LangChain, LlamaIndex ou equivalentes) e\n avaliação de qualidade de respostas de LLMs; MLOps:\n versionamento, deploy, monitoramento e retreino de modelos (MLflow,\n SageMaker, Azure ML, Vertex AI ou similares); Deep Learning e NLP (PyTorch,\n TensorFlow, Hugging Face Transformers); Streaming\n de dados com Kafka, Kinesis, E",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13009428",
+   "fonte": "Gupy",
+   "titulo": "Coordenação de Produtos de Dados & Governança - Jardim Paulista (589526)",
+   "empresa": "GPA",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-10",
+   "link": "https://corporacaogpa.gupy.io/job/eyJqb2JJZCI6MTMwMDk0MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "No GPA, todos(as) são bem-vindos(as).Fazemos questão de respeitar e conviver bem com pessoas diferentes, o que garante uma excelente troca de experiências.Seus conhecimentos e habilidades vão contribuir para essa operação gigantesca, e cumprir com o nosso propósito: Alimentar Sonhos e Vidas! Responsabilidades e atribuiçõesGerir o ciclo de vida de data products, modelos semânticos, camadas analíticas e entregas de BI/visualização alinhadas às necessidades das áreas de negócio.Operacionalizar o modelo de Governança de Dados (políticas, catálogos/linhagem, qualidade, integridade e padronização) para garantir uma visão única dos indicadores corporativos.Apoiar os processos de governança de TI, gestão de serviços, incidentes, mudanças e melhoria contínua ligados às plataformas e produtos de dados (com aderência a ITIL/COBIT).Acompanhar SLA, qualidade de entrega, evolução de backlog com stakeholders de negócio e apoio à gestão de contratos/fornecedores da frente analítica e de governança.Liderar, desenvolver e dar suporte técnico e de carreira a especialistas/analistas de Data Product, BI, Analytics e Governança.\nRequisitos e qualificações\nObrigatórios:Ensino Superior completo em tecnologia, dados, estatística, engenharia, administração ou áreas correlatas.Experiência em gestão de equipes ou liderança técnica de BI, Analytics, Data Products ou Governança de Dados.Vivência prática em definição de KPIs/métricas corporativas, qualidade de dados e tradução de demandas de negócio em soluções analíticas.Conhecimento em arquitetura de dados moderna (Data Warehouse, Data Lake, camadas semânticas) e ferramentas de BI.Boa interlocução com áreas de negócio e noções de governança/processos de TI (ITIL/COBIT).Desejáveis:Pós-graduação ou MBA em Dados, Analytics, Gestão de TI ou Produto/Negócios.Certificações em Governança de Dados (como DAMA/DCAM) ou ITIL/COBIT.Experiência em ambientes de nuvem (AWS, GCP ou Azure), DataOps e operações de grande porte/estruturas matriciais.\nInformações adicionaisBenefíciosSaúde e Bem-estar para você e seus(suas) dependentes:Assistência Médica.Assistência Odontológica.Seguro de Vida.Parceria com academias (GymPass e TotalPass).Como empresa cidadã, também oferecemos extensão da Licença Maternidade/Parentalidade e Paternidade.SESC: Para você e sua família aproveitarem os benefícios nas áreas de educação, saúde, cultura e lazer. Na empresa:Vale refeição ou refeição no local (CDs). PPR: Programa Anual de Participação nos Resultados.Vale Transporte.Benefícios que só o GPA tem:Universidade do Varejo GPA: Valorizamos o protagonismo e incentivamos o autodesenvolvimento dos nossos(as) colaboradores(as) e você poderá ter acesso a ferramentas, conteúdos e soluções educacionais atuais e de excelente qualidade para o seu desenvolvimento. Prosin: Programa de recrutamento interno com oportunidades que contribuem para o desenvolvimento da sua carreira. Programa VEM: Para você aproveitar os descontos em produtos das marcas próprias do GPA.Serviço Social:Atendimento gratuito com psicólogos e assistentes sociais, para você e seus familiares, 7 dias por semana, 24 horas por dia.Você também pode optar por:Cooperativa de Crédito (participantes da Cooperativa possuem descontos exclusivos com empresas parceiras).Previdência Privada.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12963861",
+   "fonte": "Gupy",
+   "titulo": "ANALISTA DE DADOS JR - SÃO PAULO/SP - Vaga EXCLUSIVA para PESSOA COM DEFICIÊNCIA, PCD",
+   "empresa": "Itaú Unibanco",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-10",
+   "link": "https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTI5NjM4NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Você fará parte de um time que trabalha com grandes volumes de dados, construindo soluções que apoiam produtos, análises e decisões do Negócio.Vaga EXCLUSIVA para PESSOA COM DEFICIÊNCIA.Responsabilidades e atribuições\nBuscamos uma pessoa com boa base em SQL e Python e conhecimentos do ecossistema AWS.É importante também ter interesse e conhecimento sobre Inteligência Artificial e IA Generativa, acompanhando novas formas de aplicar essas tecnologias em soluções de dados.Conhecimentos em Databricks e Spark/PySpark serão considerados diferenciais.Buscamos um perfil curioso, analítico e colaborativo, com disposição para aprender, experimentar novas tecnologias e contribuir para a evolução das soluções e produtos de dados do time.\nRequisitos e qualificações\nFormação: Superior Completo ou cursando Idioma: Inglês - IntermediárioTecnologia: SQL, AWS (Glue e Athena), \nDataBricks.Informações adicionaisBenefíciosVale-Refeição;Vale-Transporte;Vale-Alimentação;Auxílio Creche;Assist. Médica;Assist. Odontológica;Seguro de vida;Previdência privada;Convênio com o Gympass e Totalpass;Convênio com a Univers (Drogasil e Droga Raia);Visitas, reservas e hospedagem no Itaú Unibanco Clube (Guarapiranga, Itanhaém e São Sebastião);Programa IUPP (vantagens e descontos em lojas e serviços de diversos parceiros no Brasil e na América Latina);Programa Fique OK;Universidade Corporativa;Descontos em produtos e serviços financeiros;Muito mais!Estamos em constante transformação e te esperamos para contribuir com essa jornada! #VemProItaú O Itaú utilizará os dados fornecidos para fins de processos seletivos, inclusive em bancos de vagas alocados em plataformas terceiras. Caso deseje solicitar oposição a este uso, ou exercer quaisquer um dos seus direitos, entre em contato através de nossos canais, disponíveis na Política de Privacidade de candidatos do Itaú Unibanco (https://www.itau.com.br/privacidade/candidatos/). Não há necessidade de aceitar, trata-se apenas de uma ciência. 🧡 O Itaú UnibancoSomos o maior banco privado brasileiro em valor de mercado e a marca mais valiosa do Brasil, avaliada em R$ 46,9 bilhões segundo o ranking Interbrand 2024, também somos a empresa que mais desenvolve carreiras no Brasil, segundo o LinkedIn Top Companies há 7 anos consecutivos, além de termos recebido o prémio de melhores programas de estágio 2024 pelo CIEE.Com a maior prateleira de produtos do setor no país e por meio de nossas marcas e parcerias comerciais, oferecemos um amplo leque de oportunidades de carreira em diversas áreas de especialização, tudo com um grande propósito – encantar os nossos clientes, entregando o que eles precisam na hora que eles precisam!Hoje contamos com um time de mais de 90mil colaboradores (os itubers) espalhados pelo Brasil e exterior, em que estamos presentes em 18 países.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13013389",
+   "fonte": "Gupy",
+   "titulo": "Data Administrator – Power Designer | Mid/Sênior (Remote)",
+   "empresa": "Air Company",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-10",
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTMzODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.Buscamos uma pessoa profissional para estruturar, organizar e manter os padrões de arquitetura da informação e a governança dos ativos de dados da organização.A atuação conecta as áreas de negócio, arquitetura de dados e times técnicos, garantindo que os dados estejam bem descritos, acessíveis, padronizados e organizados para apoiar análises, integrações e iniciativas de inteligência artificial.\nResponsabilidades e atribuições\nEstruturar e manter padrões de arquitetura da informação e governança de dados.Atuar em conjunto com áreas de negócio, arquitetura de dados e times técnicos.Promover consistência semântica, interoperabilidade e reutilização dos dados.Contribuir para a modelagem conceitual e a definição de glossários corporativos, taxonomias, metadados e políticas de qualidade.Construir e sustentar pipelines de dados ETL/ELT.Trabalhar com bancos de dados relacionais em produção, incluindo consultas SQL e ajustes de desempenho.Aplicar práticas de controle de acesso, segurança e governança de dados\nRequisitos e qualificações\nSQL avançado e ajuste de desempenho de consultas.Bancos de dados relacionais em produção.Construção e sustentação de pipelines ETL/ELT.Controle de acesso, segurança e governança de dados.Diferenciais: Experiência com Databricks ou lakehouse.Experiência com dados de origem SAP.Conhecimento de ITIL ou de processos de sustentação com níveis de serviço.Informações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit maternidade;Licença maternidade e paternidade estendidas; Programa de indicações.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13017645",
+   "fonte": "Gupy",
+   "titulo": "Data Engineer - (Mid-Level) | (Remote)",
+   "empresa": "Air Company",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-10",
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuiçõesProjetar, desenvolver e manter pipelines de dados ETL/ELT.Desenvolver processos de ingestão, transformação e disponibilização de dados.Integrar dados provenientes de sistemas legados, SAP e aplicações corporativas.Construir e manter ambientes Data Lake e Lakehouse.Participar da definição e evolução da arquitetura de dados.Garantir qualidade, segurança, governança e monitoramento dos dados.Atuar na sustentação e melhoria contínua de soluções em produção.Trabalhar em equipe ágil junto a Product Owners, Agile Masters, Analistas de BI e Cientistas de Dados.\nRequisitos e qualificações\nExperiência em Engenharia de Dados.SQL avançado.Python e PySpark.Azure Data Factory.Azure Data Lake.Databricks.SAP Datasphere.Experiência com pipelines ETL/ELT.Modelagem de Dados.Git.Práticas de CI/CD.Conhecimentos desejáveis;Integrações via APIs.Oracle Database.SQL Server.Power BI.Conhecimento em dados industriais ou do segmento de energia.Certificações Azure, Databricks ou SAP.\nInformações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit maternidade;Licença maternidade e paternidade estendidas; Programa de indicações.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12985995",
+   "fonte": "Gupy",
+   "titulo": "BI - Assistente de Engenharia",
+   "empresa": "Brasal",
+   "local": "Goiânia, Goiás",
+   "uf": "GO",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-10",
+   "link": "https://brasal.gupy.io/job/eyJqb2JJZCI6MTI5ODU5OTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "A Brasal Incorporações, empresa renomada por suas construções de empreendimentos de alto padrão, está em busca de profissionais qualificados para integrar sua equipe.Não construímos apenas edifícios; criamos espaços que transformam vidas! Somos uma equipe apaixonada, inovadora e comprometida com a qualidade e a sustentabilidade. Se você é um talento da engenharia que acredita que cada projeto é uma nova oportunidade de fazer a diferença, queremos você no nosso time!Junte-se a nossa equipe! Candidate-se agora mesmo. Responsabilidades e atribuiçõesAcompanhar os clientes durante as visitas das unidades modelos;Apoiar o fornecimento de informações orçamentárias para o cronograma físico-financeiro;Auxiliar na elaboração do orçamento dos empreendimentos imobiliários;Auxiliar o engenheiro de produção durante as medições mensais dos serviços terceirizados;Auxiliar o engenheiro de produção na elaboração e no cumprimento das programações semanais baseadas no cronograma da obra;Auxiliar o engenheiro de produção no preenchimento do diário de obras;Encaminhar para central de relacionamento com clientes os nomes dos clientes que visitaram as obras;Examinar a limpeza e organização do canteiro de obra;Examinar os serviços dos parceiros terceirizados;Examinar os serviços executados;Fiscalizar junto ao engenheiro de produção a qualidade dos serviços executados;Identificar as incompatibilidades entre diversos tipos de projetos e encaminhar ao engenheiro de produção;Quantificar os serviços e os materiais para os orçamentos e para as obras;Realizar medição mensal das etapas da obra para alimentar o cronograma físico-financeiro;Realizar o levantamento de quantitativos de baixa complexidade dos projetos dos empreendimentos;Requisitos e qualificaçõesQualificações Essenciais:Cursando ou Formado em Engenharia Civil;Experiência atuando em obras de construção civil;Domínio em softwares de projetos e gestão(AutoCAD, SketchUp, Revit, MS Project, Prevision);﻿Pacote Office (Excel, Word e PowerPoint);Diferenciais:Certificações ou cursos complementares relacionados à área de atuação;Experiência prévia em obras de construção civil de alto padrão.Informações adicionais🚌 Vale Transporte;💳 Vale Alimentação;❤️ Seguro de Vida;🥼 Assistência Médica e Odontológica;🥳 Folga de Aniversário;📚 Parcerias Educacionais;🥤 Descontos em Produtos (Loja Conceito).",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12944444",
+   "fonte": "Gupy",
+   "titulo": "18638-Administrador de Banco de Dados - DB2",
+   "empresa": "Hitss Brasil",
+   "local": "Osasco, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-03",
+   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDQ0NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesAtender, documentar, analisar e executar planos de contingência e retornos operacionais;Solucionar incidentes e problemas relacionados às bases de dados;Aplicar patchs, realizar automações, análise e tuning de banco de dados;Planejar e executar rotinas de backup e restore;Realizar migração de bases de dados;Configurar e manter replicação standby;Realizar análise de ambientes transacionais;Implantar melhorias e atuar em conjunto com as equipes técnicas em ambientes de alta criticidade;Elaborar documentação técnica.\nRequisitos e qualificaçõesRequisitos necessários\nGraduação em Tecnologia da Informação; Experiência em administração e manutenção de bases de dados em SGBDs, atuando em ambientes multiplataforma com sistemas operacionais Linux e Solaris;Conhecimento prático em: Oracle, SQL Server, PostgreSQL e DB2-UDB;Experiência com automação de processos, análise de desempenho e replicação de dados. Domínio de rotinas de backup, restore e migração de bases;Vivência em ambientes transacionais com alta demanda.Informações adicionaisQuer conhecer todas as nossas vagas? Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:13003608",
    "fonte": "Gupy",
@@ -45,7 +236,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -64,7 +255,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -83,7 +274,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -102,7 +293,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -121,7 +312,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -140,7 +331,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -159,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -178,7 +369,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -197,7 +388,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -216,7 +407,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -235,7 +426,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -254,7 +445,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -273,7 +464,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -292,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -311,7 +502,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -330,7 +521,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -349,7 +540,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -368,7 +559,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -406,7 +597,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -425,7 +616,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -444,7 +635,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -463,7 +654,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -482,7 +673,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -501,7 +692,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -520,7 +711,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -539,7 +730,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -558,7 +749,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -577,7 +768,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -597,7 +788,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
    "ultima_vez": "2026-12-10T00:54:20+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12955176",
@@ -634,7 +825,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -653,7 +844,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -672,7 +863,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -710,7 +901,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -729,7 +920,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -748,7 +939,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -767,7 +958,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -786,7 +977,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -805,7 +996,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -824,7 +1015,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -844,7 +1035,7 @@
    "motivo_nivel": "título/contrato de trainee ou aprendiz",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
    "ultima_vez": "2026-12-10T00:54:20+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12953060",
@@ -882,7 +1073,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
    "ultima_vez": "2026-12-10T00:54:20+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12960340",
@@ -938,7 +1129,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -976,7 +1167,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -995,7 +1186,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -1015,7 +1206,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
    "ultima_vez": "2026-12-10T00:54:20+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12953481",
@@ -1033,7 +1224,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -1052,7 +1243,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
-   "ultima_vez": "2026-12-10T00:54:20+00:00",
+   "ultima_vez": "2026-12-11T03:26:15+00:00",
    "ativa": true
   },
   {
@@ -1072,7 +1263,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
    "ultima_vez": "2026-12-10T00:54:20+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12949311",
@@ -1091,7 +1282,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
    "ultima_vez": "2026-12-10T00:54:20+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12941708",
@@ -1110,7 +1301,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-26T19:36:56+00:00",
    "ultima_vez": "2026-12-10T00:54:20+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12945057",
@@ -2671,25 +2862,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12864663",
-   "fonte": "Gupy",
-   "titulo": "Analista de Inteligência Competitiva | Foco em dados e Projetos | RODOIL",
-   "empresa": "RodOil Distribuidora de Combustíveis S.A.",
-   "local": "Caxias do Sul, Rio Grande do Sul",
-   "uf": "RS",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-10",
-   "link": "https://rodoil.gupy.io/job/eyJqb2JJZCI6MTI4NjQ2NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Estamos em busca de um(a) Analista de Inteligência de Mercado para atuar na Célula de Inteligência Competitiva (CIC). Este(a) profissional será responsável por transformar dados em informações estratégicas, apoiando a definição de preços, o monitoramento do mercado e a análise de tendências que contribuam para a tomada de decisões do negócio.Buscamos alguém com perfil analítico, colaborativo, que goste de trabalhar com dados e tenha facilidade em se comunicar com diferentes áreas da empresa. Responsabilidades e atribuiçõesManter, atualizar e disponibilizar dados e indicadores por meio de dashboards e painéis gerenciais.Consolidar e analisar informações provenientes de diferentes fontes internas e externas, transformando dados em insights para apoiar decisões estratégicas.Estruturar variáveis e indicadores para composição dos painéis da Inteligência Competitiva.Realizar análises de preços, custos e movimentos de mercado, elaborando cotações diárias e semanais para suporte à equipe comercial.Monitorar concorrentes, tendências de mercado e movimentações dos principais players do segmento.Desenvolver estudos de precificação, margem de contribuição, rentabilidade e comportamento do mercado spot.Analisar a carteira comercial, identificando oportunidades de segmentação, crescimento e melhoria de resultados.Elaborar relatórios gerenciais, estudos e apresentações para apoiar a tomada de decisão.Atuar em parceria com as áreas Comercial e demais setores da empresa, fornecendo suporte analítico para negociações e estratégias de mercado.Propor melhorias em processos, indicadores e ferramentas de análise de dados.Requisitos e qualificaçõesEnsino superior completo em Administração, Economia, Engenharia, Estatística ou áreas correlatas;Experiência prévia em análise de dados, inteligência de mercado, business intelligence (BI) ou áreas relacionadas;Domínio do Excel e conhecimento em ferramentas de visualização de dados, como Power BI ou Tableau;Capacidade de interpretar, correlacionar e transformar dados estratégicos em insights relevantes para o negócio;Boa comunicação, perfil analítico, pro atividade e organização.Para candidatos(as) internos(as): Estar há, no mínimo, 6 meses na RodOil Comunicar a liderança direta sobre a candidaturaInformações adicionaisBenefícios que fazem a diferença!🏥 Assistência Médica e Hospitalar - Plano de saúde com ampla cobertura, com 50% da mensalidade subsidiada pela empresa.🦷 Convênio Odontológico - Plano odontológico com cobertura nacional e opção de inclusão de dependentes.🍴 Vale Refeição - Crédito mensal proporcional aos dias úteis trabalhados, com desconto simbólico de apenas 10% em folha.🛒 Vale Alimentação - Crédito mensal para compra de alimentos, mantido inclusive durante férias e licenças.🚗 Vale Mobilidade - Crédito mensal para transporte e/ou deslocamento, podendo ser utilizado com combustível, aplicativos de mobilidade ou passagens.💙 Seguro de Vida - Seguro com coberturas amplas (morte, invalidez, acidentes e auxílio funeral), 100% custeado pela RodOil.👶 Licenças Parentais Estendidas - 180 dias de licença-maternidade e 20 dias de licença-paternidade, conforme a Lei nº 11.770.🎭 Parceria SESC - Descontos em cultura, esporte, lazer, turismo e serviços odontológicos, extensivos aos dependentes.👶 Auxílio Creche - Reembolso de despesas com creche ou cuidador infantil, mediante solicitação ao RH.👨‍👩‍👧 Salário-Família - Benefício legal concedido conforme faixa salarial e documentação vigente.🌹 Auxílio Funeral - Benefício concedido em caso de falecimento do colaborador ou de seus dependentes legais.⏳ Adicional por Tempo de Serviço - Reconhecimento pela dedicação e permanência na empresa, conforme critérios da convenção coletiva.🎓 Universidade Corporativa - Plataforma de aprendizagem online com cursos, trilhas de desenvolvimento e conteúdos atualizados, 100% custeada pela RodOil, apoiando o crescimento profissional e o aprendizado contínuo.🚑 Convênio Resgate Sul - Assistência emergencial com mensalidade 100% custeada pela empresa para o colaborador.☕ Cozinha Equipada - Espaços com geladeiras e micro-ondas, proporcionando mais conforto nas refeições.🍽️ Convênios e Parcerias - Convênios com restaurantes, além de instituições de ensino e academias e muito mais.🏪 Loja de Conveniência na Sede (TriShop) - Mais praticidade para o dia a dia, com acesso facilitado a produtos essenciais.🧉 Chimarrão - Erva-mate e máquina de água quente à disposição dos colaboradores.☕ Máquina de Café Nestlé - Mais de 10 opções de bebidas, disponíveis a custo simbólico para o colaborador.Todas as nossas vagas também estão abertas para colaboradores(as) da RodOil. Se você já faz parte do nosso time e se identifica com essa oportunidade, candidate-se até o dia 20/11/2026.Valorizamos o protagonismo interno e incentivamos o desenvolvimento das nossas pessoas. Gente é a nossa energia!",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-10T17:49:44+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12599447",
    "fonte": "Gupy",
    "titulo": "Especialista de Dados I | Santa Rita - PB",
@@ -2804,25 +2976,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12859401",
-   "fonte": "Gupy",
-   "titulo": "BI - AUXILIAR ADMINISTRATIVO (TEMPORARIO)",
-   "empresa": "Brasal",
-   "local": "Goiânia, Goiás",
-   "uf": "GO",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-09",
-   "link": "https://brasal.gupy.io/job/eyJqb2JJZCI6MTI4NTk0MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Brasal Incorporações, empresa renomada por suas construções de empreendimentos de alto padrão, está em busca de profissionais qualificados para integrar sua equipe.Não construímos apenas edifícios; criamos espaços que transformam vidas! Somos uma equipe apaixonada, inovadora e comprometida com a qualidade e a sustentabilidade. Se você é um profissional que acredita que cada projeto é uma nova oportunidade de fazer a diferença, queremos você no nosso time!Junte-se a nossa equipe! Candidate-se agora mesmo. Responsabilidades e atribuiçõesAcompanhar processos administrativos;Atualizar relatórios, formulários e planilhas;Controlar documentação e pastas das SPE’s;Controlar notas fiscais, acompanhando prazos;Executar rotinas de apoio aos processos da área;Fazer organização e manutenção das pastas de arquivos;Preencher documentos;Tratar documentos;Executar outras atividades correlatas a critério do superior imediato.Requisitos e qualificaçõesQualificações Essenciais:Ensino Médio Completo;Experiência atuando em Rotina Administrativa;Pacote Office (Excel, Word e PowerPoint);Diferenciais:Certificações ou cursos complementares relacionados à área de atuação;Experiência prévia em construção civil de alto padrão.Informações adicionais🚌 Vale Transporte;💳 Vale Alimentação;❤️ Seguro de Vida;🥼 Assistência Médica e Odontológica;🥳 Folga de Aniversário;📚 Parcerias Educacionais;🥤 Descontos em Produtos (Loja Conceito).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-09T20:43:38+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12851408",
    "fonte": "Gupy",
    "titulo": "Analista de Dados",
@@ -2934,25 +3087,6 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-06T17:29:18+00:00",
    "ultima_vez": "2026-11-20T18:36:48+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12811440",
-   "fonte": "Gupy",
-   "titulo": "Especialista I - Analytics e Estratégia Comercial",
-   "empresa": "Grupo Boticário",
-   "local": "São José dos Pinhais, Paraná",
-   "uf": "PR",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-06",
-   "link": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI4MTE0NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Um dos maiores grupos de beleza do mundo, o Grupo Boticário é uma empresa brasileira presente em mais de 40 países. É dono das marcas O Boticário, Eudora, Quem Disse, Berenice?, Vult, O.U.i, Dr. JONES, TRUSS, e do marketplace Beleza na Web, além de atuar com produtos licenciados como Australian Gold, Bio Oil, Nuxe, e Pampers e sua divisão para o mercado B2B. Essa interação entre diferentes marcas, ativos, plataformas, rede de franqueados, representantes, distribuidores, varejistas, sellers e fornecedores formam o ecossistema de beleza do Grupo Boticário que oferece, ainda, soluções digitais de gestão de negócio para o varejo brasileiro por meio da Mooz.. São mais de 19 mil colaboradores diretos, com mais de 4 mil lojas em 1.780 cidades brasileiras.Vem fazer beleza com a gente!\nResponsabilidades e atribuiçõesConectar a visão de planejamento estratégico à execução comercial de campo, traduzindo dados complexos em alavancas práticas de crescimento e estruturando processos analíticos escaláveis;Atuar como focal de dados e insights junto ao time de Educação, fornecendo suporte analítico e estratégico na elaboração de planos, relatórios executivos e apresentações de alto impacto;Atuar como ponto focal técnico em fóruns semanais com as lideranças de Educação e Comercial, alinhando prioridades analíticas e saneamento de bases operacionais.Construir e otimizar rotinas analíticas utilizando Google Cloud Platform (GCP), scripts de automação e ferramentas de inteligência artificial, substituindo reconciliações manuais por fluxos automatizados.Controlar os fluxos de solicitação e utilização de verbas de franqueados e orçamentos de educadores, gerando visibilidade para as agendas fixas de comitês executivos.Desenvolver estudos analíticos cruzados para subsidiar tomadas de decisão da diretoria comercial e gerentes regionais.Conectar dados de ponta a ponta para mensurar a causalidade e o ROI de iniciativas de campo, comparando desempenho de clientes treinados versus não treinados;Construir materiais estratégicos com técnicas sólidas de storytelling com dados para reuniões de liderança comercial, fechamentos mensais de educação e comitês executivos.\nRequisitos e qualificaçõesFormação superior completa;Experiência prática na estruturação, tratamento e manipulação de volumes de dados no ambiente Google Cloud Platform (GCP) ou BigQuery, com domínio em consultas lógicas complexas e modelagem analítica voltada para negócios.Vivência no desenvolvimento de automações de rotinas operacionais por meio de scripts e ferramentas de inteligência artificial, eliminando controles manuais e garantindo escalabilidade de fluxos.Habilidade de construção de dashboards e gestão visual de acompanhamento de KPIs de negócios, assegurando atualização contínua, governança e clareza para diferentes áreasDomínio de ferramentas de apresentação e visualização de dados (Google Apresentações, Google Sheets, Vizzlo ou similares).Forte disciplina organizacional e analítica para gerenciar múltiplos projetos simultâneos.Informações adicionaisBenefícios que cuidam e se diferenciam: No Grupo Boticário, o cuidado é a nossa base para atingirmos resultados exponenciais. Temos um portfólio com mais de 20 benefícios para cuidar da sua saúde, bem estar e família. Confira abaixo.Saúde:Plano médico e odontológico flexíveisAuxílio medicamentos e vale saúde para familiaresSessões de psicoterapia gratuitas e telemedicina 24hProgramas contínuos de prevenção, cuidado mental e vacinaçãoAlimentação & bem-estarVale Refeição (ou restaurante local) e Vale Alimentação (com vale extra no Natal)Desconto de até 40% nas marcas do nosso ecossistemaGympass/TotalPass para academias e estúdios esportivosAuxílio Home Office para modalidades híbrida e remotaDay off de aniversário para celebrar do seu jeitoPlano de saúde pet, vantagens em convênios e programas de viagem/hospedagemPara sua famíliaLicença parental estendida (180 dias para mães e 120 dias para pais)Suporte para Pais Atípicos e auxílio babá / educação infantilAuxílio material escolar e crédito nutrição infantilOrientação jurídica, psicológica e social dedicadaSeguridade para proteção e tranquilidade financeiraPrevidência Privada e Seguro de VidaApoio ao falecimento de pais e empréstimo consignadoVale Transporte e Estacionamento (conforme o modelo de trabalho)Nota: Os pacotes de benefícios são adaptados de acordo com a elegibilidade de cada cargo e modelo de trabalho.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-06T17:29:18+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
    "ativa": false
   },
   {
@@ -3298,25 +3432,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12794376",
-   "fonte": "Gupy",
-   "titulo": "ADMINISTRADOR DE DADOS - POWERDESIGNER",
-   "empresa": "Certsys",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-04",
-   "link": "https://certsys.gupy.io/job/eyJqb2JJZCI6MTI3OTQzNzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "SOBRE NÓSDesde 2007 trabalhando com inovação, a Certsys se consolidou como uma forte parceira de Transformação Digital, apoiando empresas disruptivas por meio de soluções digitais completas e escaláveis alinhadas às principais tendências e necessidades do mercado. Temos uma cultura poderosa, conectados de ponta a ponta, colaborativos, ágeis e flexíveis para encarar o novo, transparentes em nossas ações e unidos por um grande propósito: Revolucionar negócios e impactar pessoas, resolvendo desafios complexos através da nossa cultura e tecnologia. Além disso, somos certificados pela GPTW pelo segundo ano consecutivo, sendo uma das melhores empresas para se trabalhar no Brasil.A Certsys é uma empresa especializada em Transformação Digital que, desde 2007, apoia organizações por meio de soluções tecnológicas inovadoras e escaláveis. Com uma cultura colaborativa, ágil e transparente, tem como propósito revolucionar negócios e impactar pessoas por meio da tecnologia. Além disso, é reconhecida como uma das melhores empresas para se trabalhar no Brasil, sendo certificada pelo GPTW por dois anos consecutivos.\nResponsabilidades e atribuiçõesMISSÃO DO CARGO:Garantir a estruturação e manutenção dos modelos de dados da organização, transformando necessidades de negócio em soluções aderentes às regras corporativas, padrões de qualidade, governança e segurança da informação, assegurando a consistência e a confiabilidade dos dados para suportar as aplicações e a tomada de decisão.\nPRINCIPAIS RESPONSABILIDADES:Investigar e identificar, junto aos usuários e áreas de negócio, as regras de negócio e as necessidades de informação associadas;\nElaborar e manter modelos de dados conceituais e lógicos, relacionais ou multidimensionais, representando adequadamente as necessidades do negócio;\nUtilizar o SAP PowerDesigner para criação, documentação, manutenção e evolução dos modelos de dados;\nAplicar os padrões corporativos de qualidade de dados, incluindo normalização, padronização e definição de metadados;\nGarantir a consistência dos modelos de dados e sua aderência às regras de negócio;\nSeguir as diretrizes de governança de dados e de segurança da informação para identificação e proteção de dados sensíveis;\nAplicar as normas, padrões e boas práticas estabelecidas para modelagem de dados;\nSeguir o processo corporativo definido para atendimento das demandas de modelagem, revisão e validação dos modelos de dados;\nInteragir com usuários, analistas, desenvolvedores e DBAs para esclarecer regras de negócio e garantir que os modelos representem corretamente as necessidades das aplicações.\nRequisitos e qualificaçõesVOCÊ PRECISA TER:Modelagem de dados conceitual e lógica, relacional e multidimensional;\nConhecimento de técnicas de normalização de dados e definição/manutenção de metadados;\nConhecimento de regras e boas práticas de modelagem de dados;\nConhecimento em levantamento e análise de regras de negócio e necessidades de informação junto às áreas usuárias;\nConhecimento em governança de dados, qualidade de dados e proteção de dados sensíveis;\nConhecimento em PowerDesigner e de ferramentas CASE para modelagem de dados;\nConhecimento em linguagem SQL e bancos de dados relacionais e NoSQL;\nConhecimento dos processos de validação e revisão de modelos de dados.\nVOCÊ SE DESTACA SE TIVER:Conhecimento em práticas ágeis: Manifesto Ágil; Scrum; XP; Kanban\nFORMAÇÃO ACADÊMICA:Graduação na área de TI ou graduação em qualquer área acompanhada de pós-graduação em TI.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12832574",
    "fonte": "Gupy",
    "titulo": "Analista de Dados",
@@ -3371,25 +3486,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-04T20:49:57+00:00",
    "ultima_vez": "2026-11-18T18:51:04+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12831633",
-   "fonte": "Gupy",
-   "titulo": "Ingeniero Power BI Jr.",
-   "empresa": "Stefanini Latam",
-   "local": "Medellín",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-04",
-   "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI4MzE2MzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "¡Se parte de Stefanini!En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.Responsabilidades y atribuciones\nDiseñar, desarrollar y mantener dashboards e informes en Power BI según los requerimientos del negocio.Construir y mantener procesos ETL para la extracción, transformación e integración de datos desde diferentes fuentes.Desarrollar consultas SQL para la extracción, análisis y validación de información.Implementar automatizaciones con Python para optimizar la generación de reportes y procesos recurrentes.Realizar integración de información proveniente de bases de datos, archivos planos y fuentes web.Validar la calidad, consistencia e integridad de los datos utilizados en los reportes.Ejecutar mantenimiento y optimización de procesos de actualización de información.Brindar soporte a requerimientos de información y reportes del negocio.\nRequisitos y calificacionesRequerimientos técnicos: Conocimientos en Power BI para el desarrollo de dashboards e informesmanejo de Python y SQL para la extracción, transformación y procesamiento de datos, experiencia en construcción y mantenimiento de procesos ETL e integración de información desde diferentes fuentes.Manejo de bases de datos Oracle, SQL Server y Amazon Redshift, librerías Pandas, NumPy y SQLAlchemy, herramientas de automatización como Selenium y VBA, y conocimientos en plataformas cloud AWS y Azure. Manejo de herramientas como Git, Docker y DBeaver.Formación: Profesional en Ingeniería de Sistemas o carreras afines.Experiencia en desarrollo de soluciones BI, construcción de tableros Power BI, consultas SQL, procesos ETL y automatización de reportes mediante Python.Enfoque de presentación: Ingeniero Power BI Jr. con experiencia previa y actual en Tigo, conocimientos en integración y procesamiento de datos, automatización con Python y desarrollo de soluciones de inteligencia de negocios.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
    "ativa": false
   },
   {
@@ -4074,215 +4170,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-04T20:49:57+00:00",
    "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12802239",
-   "fonte": "Gupy",
-   "titulo": "ANALISTA DE BUSINESS ANALYTICS",
-   "empresa": "Aramis",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://aramis.gupy.io/job/eyJqb2JJZCI6MTI4MDIyMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Estamos em busca de um(a) Profissional para atuar em ANALYTICS, com base em São Paulo - SP. Essa pessoa será responsável por estruturar análises, bases e indicadores que apoiem decisões da área com dados confiáveis e bem organizados.Responsabilidades e atribuições- Construir, organizar e evoluir bases e indicadores da área\n- Desenvolver análises para apoiar decisões operacionais e estratégicas\n- Garantir consistência, qualidade e documentação dos dados utilizados\n- Trabalhar junto às áreas usuárias para entender necessidades e priorizar entregasRequisitos e qualificações- Experiência com SQL, análise de dados e estruturação de indicadores\n- Conhecimento em ferramentas de relatórios - PowerBI ou Similar\n- Conhecimento de DataBricks para consultas e relatórios\n- Conhecimento de modelagem, qualidade de dados e ferramentas analíticas\n- Capacidade de transformar perguntas de negócio em análises claras\n- Boa comunicação, organização e senso de prioridade\n- Desejável uso de AI para ganho de produtividade diária nas próprias rotinas de trabalhoInformações adicionais- Assistência Médica\n- Assistência Odontológica\n- Vale Refeição/Alimentação\n- Vale Transporte\n- TotalPass\n- Estacionamento\n- Convênio Farmácia\n- Desconto em produtos Aramis\n- Cinemark\n- Terapia (Avatar da Saúde)\n- Paternidade estendida\n- PLR",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12784488",
-   "fonte": "Gupy",
-   "titulo": "Programa Trainee Engenheiro de Dados 2027",
-   "empresa": "Leega Consultoria",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-27",
-   "link": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI3ODQ0ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Leega é uma empresa focada no atendimento eficiente e inovador em seus clientes. Isso não poderia ser diferente com o nosso principal combustível: as pessoas! Nossa cultura é inspiradora e nossos valores estão presentes no dia a dia: ética e transparência, excelência de qualidade, trabalho em equipe, responsabilidade econômica, social e ambiental, relações humanas e credibilidade.Buscamos profissionais inovadores que sejam movidos por desafios e focados em resultados.Se você busca uma empresa dinâmica e parceira e que investe em seus colaboradores através de capacitação constante, a Leega é o lugar para você!>> A LEEGA É PARA TODOS, ficaremos muito felizes em ter você em nosso time. Venha fazer parte da nossa história e da construção do nosso futuro. Cadastre-se agora mesmo em nossas vagas!Responsabilidades e atribuiçõesVocê que tem interesse em aprender e se desenvolver em novas tecnologias na área de Dados, aqui é o lugar perfeito e esse é o momento certo!O Programa Trainee Engenheiro de Dados 2026 é voltado para profissionais em início de carreira com forte interesse em engenharia de dados, que desejam atuar em ambientes de alta complexidade e com grandes volumes de dados. Este programa tem como objetivo preparar talentos para atuarem em projetos estratégicos de dados, promovendo o desenvolvimento técnico e prático em um ambiente colaborativo e inovador. Se torne um Leegado! Vem fazer parte de uma empresa humanizada, onde o foco é “Gente Cuidando de Gente”.Nossas oportunidades são iguais para todos, prezamos pela igualdade e inclusão da diversidade.Nossas aulas serão ministradas por profissionais experts no assunto.Ao final do programa você poderá se tornar um Trainee na área de Engenharia de Dados.Requisitos e qualificaçõesO que você precisa saber para participar deste programa?Formado ou Cursando TI , Engenharia, Estatística e/ou Matemática.Habilidade em Raciocínio Lógico e Lógica de Programação;Bons conhecimentos com SQLRequisitos Comportamentais: Capacidade de articular ideias de forma clara e assertiva, iniciativa para antecipar e resolver problemas, ter visão sistêmica, senso crítico e gostar de trabalhar em equipes multidisciplinares e com prazos curtos.Inglês Intermediário para conversação.Projetos pessoais ou acadêmicos será considerado como diferencialRealizar todas as etapas do processo GupyTer disponibilidade on-line de 12 horas semanais, de segunda a sexta-feira, para participar do treinamento previsto para janeiro de 2027, conforme o cronograma abaixo:1ª fase: de 4 a 8 de janeiro de 2027.2ª fase: de 26 a 29 de janeiro de 2027.Todas as etapas do processo seletivo terão caráter eliminatório.As inscrições serão consideradas até 18/11/2026.Informações adicionaisQualquer problema técnico nas etapas do processo seletivo pelo nosso parceiro Coploy entrar em contato pelo e-mail: recrutamento@leega.com.brTodos os testes deverão ser concluídos até o dia 23/11/26Currículos enviados por email não serão analisados., apenas os cadastrados na vaga.\nModelo de atuação: PRESENCIALInformações adicionais: Na nossa empresa, você encontrará um ambiente colaborativo e um pacote de benefícios que visa o seu crescimento, saúde e qualidade de vida. Confira abaixo os benefícios que oferecemos:🏥 Convênio Médico Porto SeguroCuidado completo para você e sua família, com possibilidade de incluir cônjuge e filhos.🦷 Convênio Odontológico Porto SeguroProteção odontológica para você e seus dependentes.💰 Participação nos Lucros e Resultados (PLR)Reconhecimento pelo seu trabalho e contribuição para o sucesso da empresa.👶 Auxílio CrecheSuporte financeiro para que pais e mães cuidem dos pequenos com tranquilidade.🍽️ Vale Alimentação e Refeição AleloGarantindo refeições práticas e confortáveis no seu dia a dia.📚 Parcerias com Instituições de EnsinoEducação ao seu alcance, com descontos e incentivos em cursos e graduações.🚀 Incentivo para Certificações, inclusive em CloudAvance sua carreira com certificações nas principais tecnologias como: GCP, Azure, AWS entre outras.🎁 Pontos LiveloAcumule pontos e use como preferir, com total liberdade de escolha.🏋️‍♂️ TotalPassIncentivo à saúde com planos de academia com desconto para colaboradores e familiares.﻿🧘‍♂️MindselfIncentivo à melhorar a qualidade de vida através de meditação e o Mindfulness.",
-   "nivel": "trainee",
-   "motivo_nivel": "título/contrato de trainee ou aprendiz",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12625672",
-   "fonte": "Gupy",
-   "titulo": "Pessoa Administradora de Banco de Dados Sênior/Especialista (DBA)",
-   "empresa": "Efí Bank",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-27",
-   "link": "https://sejaefi.gupy.io/job/eyJqb2JJZCI6MTI2MjU2NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Buscamos um perfil de Administrador de Banco de Dados (DBA) Especialista para atuar na sustentação, performance e confiabilidade de um ambiente de dados denso e crítico em nuvem AWS, sob exigências regulatórias de mercado financeiro (PCI, BACEN e Open Banking).A pessoa será responsável por garantir disponibilidade, segurança e otimização de um parque concentrado de bancos de dados relacionais gerenciados (com forte predominância de Amazon Aurora MySQL) e de pipelines de replicação contínua de dados, apoiando os times de engenharia, dados e produto em iniciativas de alta disponibilidade, modernização de engine, hardening de segurança e continuidade operacional.Responsabilidades e atribuições🎯Quais serão suas principais atividades?\nAdministrar, monitorar e otimizar um parque de bancos relacionais gerenciados na AWS, com predominância de Amazon Aurora MySQL 8.0 em escala (dezenas de clusters), além de Aurora PostgreSQL, Amazon DocumentDB e SQL Server;Conduzir upgrades de versão de engine (major/minor) com o menor impacto possível, padronizando versões em um parque que hoje convive com múltiplas releases;Garantir alta disponibilidade e resiliência de zona (Multi-AZ, réplicas de leitura, réplicas cross-cluster) e planos de recuperação (backup/restore, RTO/RPO);Operar AWS DMS como pipeline de produção de replicação contínua (CDC) — não apenas migrações pontuais — mantendo dezenas a centenas de tasks estáveis, incluindo integrações com Amazon Kinesis e data lake;Administrar soluções de cache em memória (Amazon ElastiCache for Redis) em ambiente multi-versão, desenhando resiliência (cluster mode, failover automático, Multi-AZ) e rightsizing;Atuar em performance tuning, análise de planos de execução, indexação e capacity planning com base em métricas reais (CloudWatch, Performance Insights);Conduzir hardening de segurança de dados como projeto: criptografia em repouso e em trânsito, gestão e rotação de segredos (AWS Secrets Manager), revisão de acessos e exposição de rede;Apoiar governança e segregação de dados sob escopo PCI e regulatório BACEN/Open Banking, participando de auditorias, GMUDs e resposta a incidentes de banco;Documentar procedimentos, criar automações (SQL/Shell/Python) e disseminar boas práticas junto aos times, atuando em ambiente com infraestrutura como código (Terraform).Requisitos e qualificações🔍Requisitos:Ensino Superior completo em Ciência da Computação, Engenharia de Software, Sistemas de Informação, Tecnologia da Informação ou áreas correlatas;Experiência sólida como DBA em ambientes de produção de missão crítica e alta densidade;Domínio de Amazon Aurora MySQL em escala, incluindo experiência real com upgrade de engine major com mínimo downtime;Experiência com bancos de dados gerenciados em nuvem AWS (RDS/Aurora); desejável vivência com PostgreSQL, DocumentDB e SQL Server;Experiência com AWS DMS como pipeline de produção (CDC contínuo), não apenas migração pontual;Conhecimento avançado em alta disponibilidade, Multi-AZ, replicação, backup/restore e disaster recovery;Experiência com Amazon ElastiCache for Redis (topologia, cluster mode, failover, Multi-AZ);Vivência com segurança de dados: criptografia (KMS), gestão e rotação de segredos (Secrets Manager) e controle de acessos (least privilege);Experiência atuando em ambiente regulado (PCI, BACEN, Open Banking), entendendo o peso de compliance nas decisões de arquitetura de dados;Domínio de performance tuning e leitura de métricas de capacidade (CloudWatch, Performance Insights);Vivência com automação (SQL/Shell/Python) e infraestrutura como código (Terraform).✨Diferenciais:Experiência com data warehouse (Amazon Redshift), data lake (Glue/Athena) e DynamoDB;Vivência com PostgreSQL, DocumentDB e SQL Server.\n👉Nível da vaga: Sênior ou Especialista\nInformações adicionaisConheça nossos benefícios! 🧡📆 Jornada reduzida de 32h: Temos uma carga horária de 32h semanais, para colaboradores com controle de jornada;🩺Plano de saúde coparticipativo para colaboradores e dependentes;🩺Clude Saúde: atendimento médico e outras soluções de saúde de forma online;🦷Plano odontológico coparticipativo, para colaboradores e dependentes;🍽️ Vale-alimentação e Vale-refeição no Cartão Eva Card de benefícios flexíveis no valor médio de R$ 1.600,00 por mês;🏋🏻Wellhub: Plataforma corporativa de atividade física, com foco na qualidade de vida e bem-estar, que permite acesso a academias e estúdios parceiros para colaboradores e dependentes;🏠Auxílio home-office de R$ 140,00 mensais;🖥️Infraestrutura para trabalho;🎉Day off de aniversário;📚Universidade Corporativa;📚Bolsa de estudos para colaboradores e dependentes, conforme política da empresa;📚Bolsa de idiomas para colaboradores, conforme política da empresa;👶🏻Licença maternidade estendida de 7 meses e licença paternidade estendida de 30 dias, acolhendo também mães e pais adotivos;😊Seguro de vida;🧠Programa de saúde emocional e desconto em atendimento psicológico para colaboradores e dependentes, por meio da plataforma Moodar;🤑Clube",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12777878",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados Jr.",
-   "empresa": "Tecban",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-27",
-   "link": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTI3Nzc4NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Empresa de alta capacidade operacional e tecnológica, forte posicionamento e excelente infraestrutura.Desenhamos soluções que facilitam a vida de milhões de brasileiros, geram eficiência para o ecossistema financeiro e varejo.Já imaginou fazer parte de uma empresa que está presente no dia a dia de todos os brasileiros?\nResponsabilidades e atribuições\n•Realizar análise, exploração e tratamento de dados, apoiando a identificação de informações relevantes para o negócio.•Desenvolver e manter dashboards, relatórios e indicadores (KPIs). •Apoiar consultas, validações e análises de qualidade dos dados.•Atender demandas das áreas de negócio e apoiar a sustentação das soluções de dados.\nRequisitos e qualificações\nFormação Acadêmica:Superior cursando ou concluído na área de TI ou afinsConhecimentos desejáveisSQL | Power BI | Excel | Python | Banco de Dados | Data Warehouse | Qualidade de Dados\nInformações adicionaisDisponibilidade de atuação em modelo hibrido no escritório da Barra Funda / SP",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12784185",
-   "fonte": "Gupy",
-   "titulo": "ANALISTA DE DADOS E INTELIGÊNCIA DE FATURAMENTO JR. | AFIRMATIVA PARA PESSOA COM DEFICIÊNCIA BELO HORIZONTE/MG",
-   "empresa": "Localiza&Co",
-   "local": "Belo Horizonte, Minas Gerais",
-   "uf": "MG",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-27",
-   "link": "https://localiza.gupy.io/job/eyJqb2JJZCI6MTI3ODQxODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "LOCALIZA&COEstar em constante evolução nos trouxe até aqui. Ao lado de talentos e habilidades múltiplas nos conectamos em busca da nossa motivação: construir o futuro da mobilidade sustentável. É por meio da valorização da individualidade de cada um que impulsionamos o nosso movimento para conquistar resultados extraordinários, desenvolver nossas operações e criar soluções para os nossos clientes.Somos apaixonados por nossa história, por nossas ideias e pela capacidade de realizá-las. Sabemos que juntos, todos vamos mais longe.É assim que conectamos a Localiza&Co com o futuro.Analista de Dados e Inteligência de Faturamento JúniorBuscamos um profissional com perfil analítico, atenção a detalhes e interesse em atuar com dados, indicadores e processos de faturamento, apoiando o time de Inteligência de Faturamento na manutenção, atualização e análise de informações estratégicas para o negócio.Principais responsabilidades:Atualizar e manter dashboards e relatórios gerenciais em Salesforce e Power BI.Realizar análises de dados e apoiar na geração de indicadores da área de faturamento.Atualizar indicadores de performance, garantindo a confiabilidade das informações para tomada de decisão.Executar cálculos e conferências relacionados a juros, PESA e demais rotinas de faturamento.Atuar no processamento e carregamento de bases de dados, incluindo cargas de KM_SPOC.Apoiar na liberação de contextos e acessos relacionados aos processos de faturamento no GCP.Monitorar e atualizar painéis de acompanhamento, como indicador de faturamento no prazo e contratos travados.Contribuir com a melhoria contínua de processos, qualidade dos dados e eficiência operacional da área.Identificar oportunidades de otimização de processos por meio da análise de dados e indicadores de desempenho.O que buscamos:Ensino superior completoPerfil analítico e organizado.Facilidade para trabalhar com grande volume de dados.Conhecimento em Excel e Power BI.Conhecimento em bancos de dados e processos de consolidação de informações.Capacidade analítica, pensamento estruturado e habilidade para traduzir dados em recomendações para o negócio.Capacidade de atuar com indicadores, relatórios e análises operacionais.Atenção aos detalhes e comprometimento com a qualidade das informações.Diferenciais:Conhecimento em Salesforce.Experiência com análise de dados e indicadores.Vivência em áreas de faturamento, operações ou inteligência de negócios.Essa é uma oportunidade para atuar diretamente na sustentação dos indicadores e processos da área, contribuindo para a geração de insights e para a eficiência das operações de faturamento.BENEFÍCIOS DESSA POSIÇÃOParticipação nos LucrosVale AlimentaçãoVale RefeiçãoConvênio MédicoConvênio OdontológicoGympassPrevidência PrivadaVale TransporteAllyaAcesso ilimitado a diversos cursos da nossa Universidade LocalizaProgramas internos de treinamento e desenvolvimentoDesconto em compra e aluguel de veículosViva a experiência de ser Localiza&Co e venha construir o futuro da mobilidade conosco!",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12788972",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados | Central Eletiva | Quinta D'Or",
-   "empresa": "Rede D'Or",
-   "local": "Rio de Janeiro, Rio de Janeiro",
-   "uf": "RJ",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-27",
-   "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTI3ODg5NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Se você quer trabalhar com propósito e fazer a diferença na vida das pessoas, seu lugar pode ser aqui.Somos uma rede que acredita no cuidado humanizado, na força do trabalho em equipe e no desenvolvimento contínuo de seus profissionais.Estamos em busca de profissionais para atuar na área/posição de Analista de Dados, contribuindo para um atendimento seguro, humanizado e alinhado às melhores práticas.Aqui, você fará parte de um time comprometido com a qualidade do cuidado e a experiência do paciente, atuando de forma colaborativa e com foco contínuo em excelência.Responsabilidades e atribuições\nConstruir e manter\n dashboards e relatórios gerenciais;Extrair, tratar e\n consolidar dados de diferentes fontes;Validar a qualidade e a\n consistência das informações;Apoiar a definição e a\n documentação de indicadores, metas e regras de cálculo;Identificar desvios,\n tendências e oportunidades de melhoria;Automatizar controles e\n relatórios recorrentes;Elaborar apresentações\n executivas com conclusões e recomendações.\nRequisitos e qualificaçõesDesejável superior completo ou cursando em\n Estatística, Engenharia, Administração, Ciência de Dados, Computação ou\n áreas correlatas.Excel avançado,\n incluindo Power Query e tabelas dinâmicas.Conhecimento de\n indicadores de desempenho e análise de negócios.Desejável Power BI, com\n conhecimento em modelagem de dados e DAX,SQL intermediário para\n extração e tratamento de dados.Informações adicionaisVocê poderá ser direcionado(a) para oportunidades na unidade Hospital Quinta D'OrTrabalhamos com diferentes escalas (5x2 - 08h às 18h), alinhadas à sua disponibilidade;Oferecemos treinamento inicial em horário comercial — é importante ter disponibilidade para essa etapa.Aqui você encontra um pacote de benefícios pensado para o seu bem-estar e desenvolvimento:🏥 Assistência médica (extensivo a dependentes);😁 Assistência odontológica (extensivo a dependentes);🍽️ Vale Refeição ou Refeitório no local (de acordo com a unidade);🎯 Clube de Parcerias Rede D'Or (descontos e vantagens exclusivas);🛡️ Seguro de vida;🤝 Convênios com empresas parceiras;📚 Acesso aos treinamentos da Academia Rede D'Or (desenvolvimento contínuo);💰 Bônus por resultados (conforme atingimento e elegibilidade).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12788831",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados - São Paulo",
-   "empresa": "Allink",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-27",
-   "link": "https://allink.gupy.io/job/eyJqb2JJZCI6MTI3ODg4MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Somos a Allink Neutral ProviderEspecialistas no transporte de carga consolidada LCL, além de serviços complementares na cadeia logística.Parte do grupo Wilson Sons, um dos maiores operadores logísticos no Brasil, com mais de 180 anos de história e membro co-fundadora da WWA (WorldWide Alliance), a maior plataforma de NVOCC'S neutros do mundo. São 6 escritórios, presente nos principais portos do Brasil.Responsabilidades e atribuiçõesEstamos em busca de um(a) Analista de Dados para fazer parte do time de TI em São Paulo.O que esperamos de você:Motivação por desafios e desejo de crescimento profissional.Compromisso com o desenvolvimento contínuo e aprimoramento.Principais responsabilidades:Centralizar regras de negócio e cálculos em uma fonte única de dados;Tratar, manipular e criar novas estruturas de dados, garantindo a constante melhoria e atualização das arquiteturas existentes;Criar e automatizar dashboards e relatórios para acompanhamento de KPIs e performance em parceria com os gestores das áreas;Monitorar rotinas de atualização, logs de carga e versão de dados, garantindo alta disponibilidade e a entrega das informações mais recentes aos usuários;Viabilizar e monitorar a integração de dados vindos de ferramentas.Requisitos e qualificaçõesRequisitos:Experiência sólida em Business Intelligence e análise\nde dados;Domínio da ferramenta Power BI para desenvolvimento\nde dashboards e relatórios, apoiando na tradução das necessidades das áreas em\nindicadores gerenciais;Conhecimento avançado em SQL e modelagem de dados\n(data warehouse);Experiência com processos de ETL e integração de\ndados, utilizando Pentaho e/ou rotinas em Python;Capacidade de entender necessidades do negócio e\ntransformá-las em soluções analíticas;Ensino superior completo em Ciência da Computação,\nSistemas de Informação, Análise de Sistemas, Engenharia de Dados ou áreas\ncorrelatas.Diferenciais:Experiência com Apache Airflow;Vivência em ambientes de nuvem (Azure, AWS ou GCP);Familiaridade com metodologias ágeis;Conhecimento em comércio exterior.\nInformações adicionaisAssistência médicaAssistência odontológica (adesão opcional)Vale refeição e/ou alimentaçãoZenklubSeguro de vidaPrevidência privada (adesão opcional conforme elegibilidade)Total Pass (adesão opcional)Participação nos lucros ou resultados (PLR)Vale-transporte",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12789861",
-   "fonte": "Gupy",
-   "titulo": "Python Data Science | Mid/Senior (Remote)",
-   "empresa": "Compass UOL",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-27",
-   "link": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI3ODk4NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": ".Responsabilidades e atribuiçõesDesenvolver e implementar soluções de Pesquisa Operacional com foco em otimização matemática, especialmente Programação Linear Inteira Mista (MILP);Conduzir estudos de viabilidade técnica e econômica e modelagem de múltiplos cenários operacionais;Realizar análises de estequiometria de reação e cálculos de Valor Presente Líquido (VPL) com base em valor real;Construir, otimizar e integrar modelos em Python, utilizando bibliotecas como Pyomo ou OR-Tools;Garantir a confiabilidade, manutenibilidade e qualidade do código por meio de testes unitários, alta cobertura de testes e boas práticas de versionamento.Requisitos e qualificaçõesSólida bagagem em Pesquisa Operacional: modelagem matemática, otimização de processos, formulação de funções-objetivo, restrições e definição de variáveis de decisão;Experiência comprovada com Programação Linear Inteira Mista (MILP);Vivência em estudos de viabilidade técnica/econômica e simulação/modelagem de cenários;Domínio de Python;Experiência com bibliotecas open source de otimização (Pyomo ou OR-Tools);Experiência na construção de APIs REST com FastAPI;Conhecimento em banco de dados relacional: SQL / PostgreSQL;Prática com controle de versão utilizando Git e GitHub;Experiência com testes unitários e foco em cobertura de testes e qualidade de software.Informações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit maternidade;Licença maternidade e paternidade estendidas; Programa de indicações.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12787022",
-   "fonte": "Gupy",
-   "titulo": "Analista BI Jr",
-   "empresa": "Stefanini Group",
-   "local": "Betim, Minas Gerais",
-   "uf": "MG",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-27",
-   "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI3ODcwMjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "No Grupo Stefanini, acreditamos que o futuro não acontece sozinho: ele é construído por pessoas que têm atitude para transformar ideias em realidade. Há quase 40 anos, conectamos tecnologia, inovação e talento para criar soluções que transformam negócios e impactam pessoas.Somos um dos maiores ecossistemas de tecnologia da América Latina, com mais de 35 mil pessoas em mais de 40 países. Ao longo dessa jornada, evoluímos constantemente — e seguimos acreditando que são as nossas pessoas que fazem essa transformação acontecer. 🌎✨Nosso jeito de ser é guiado por cinco Atitudes Empreendedoras, que fazem parte do nosso DNA e orientam a forma como trabalhamos e construímos o futuro juntos:🎯 Comprometimento com o cliente — entendemos o que realmente importa e buscamos soluções com excelência e propósito.🚀 Liderança pelo exemplo — agimos com ética, coerência e protagonismo, fazendo da nossa atitude um exemplo para quem está ao nosso lado.🤝 Respeito pelas pessoas — valorizamos diferentes perspectivas, cultivamos diálogos abertos e contribuímos para o crescimento uns dos outros.💡 Coragem para inovar — questionamos o convencional, propomos soluções e temos iniciativa para transformar desafios em novas possibilidades.🌱 Humildade para aprender — reconhecemos que nunca partimos do zero, aprendemos uns com os outros e sabemos que grandes conquistas não são construídas sozinhas.Mais do que competências técnicas, buscamos pessoas que se identifiquem com esse jeito de fazer acontecer. Pessoas que tenham vontade de aprender, coragem para inovar, respeito para construir junto e atitude para transformar.Quer conhecer mais sobre o Grupo Stefanini, nossa cultura e as pessoas que fazem parte dessa história?▶️ Assista ao nosso vídeo institucional e venha construir o futuro com a gente!Responsabilidades e atribuições\nBuscamos um(a) profissional analítico(a), organizado(a) e proativo(a), com experiência em Business Intelligence e análise de dados, para atuar na criação de dashboards, desenvolvimento de indicadores e automação de processos. O objetivo é transformar dados em informações estratégicas, contribuindo para a tomada de decisão e a melhoria contínua do negócio.\nRequisitos e qualificações💻 Principais responsabilidadesDesenvolver dashboards e relatórios no Power BI, utilizando DAX e Power Query.Realizar modelagem de dados, incluindo modelos relacionais e Star Schema.Criar e aprimorar KPIs e indicadores de desempenho.Desenvolver processos de extração, transformação e carga de dados (ETL) utilizando Python.Integrar dados provenientes de bancos SQL, APIs e arquivos Excel/CSV.Automatizar rotinas de processamento de dados e atualização de relatórios.Garantir a qualidade, a consistência, a performance e a governança dos dados.✅ Requisitos técnicosConhecimento avançado em Power BI, incluindo DAX, Power Query e modelagem de dados.Experiência com Python para análise e automação de dados, utilizando bibliotecas como Pandas e NumPy.Conhecimento intermediário ou avançado em SQL, incluindo consultas, JOINs e otimização de performance.Experiência com bancos de dados, como SQL Server, PostgreSQL ou similares.Conhecimento em pipelines de dados, processos ETL e boas práticas de Business Intelligence.👤 Perfil desejadoPerfil analítico, organizado e proativo.Boa comunicação e facilidade para interagir com diferentes áreas do negócio.Orientação para resultados, qualidade e cumprimento de prazos.Interesse em melhoria contínua e otimização de processos.📩 Gostou da oportunidade?Se você tem experiência com Power BI, Python e SQL e busca um novo desafio na área de dados, queremos conhecer você!Envie seu currículo para participar do processo seletivo.\nInformações adicionais🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melhores estabelecimentos;🛫 Clube de viagens;🐶 Convênio para pets.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "greenhouse:gympass:8893388002",
-   "fonte": "Greenhouse",
-   "titulo": "Marketing Analytics Engineer",
-   "empresa": "Wellhub (Gympass)",
-   "local": "Brazil (Remote)",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "",
-   "publicada_em": "2026-10-27",
-   "link": "https://job-boards.greenhouse.io/gympass/jobs/8893388002",
-   "descricao": "Your wellbeing, our mission. Join a company shaping a healthier world. \n GET TO KNOW US \n At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re on a mission to make every company a wellness company.\n We believe work should be fulfilling, inspiring, and balanced. Here, you’ll find a team that values wellbeing, collaboration, and different perspectives, where passion and creativity push boundaries to create real impact. Your contributions will help shape a healthier, more balanced world for you and millions of people globally. \n Join us in redefining the future of wellbeing! \n THE OPPORTUNITY \n We are hiring a Marketing Analytics Engineer (AI) to our Marketing team in Brazil !\n The Marketing Analytics Engineer (AI) is an embedded analyst position, a hybrid role combining data engineering, marketing data analysis, and applied AI skills. This individual supports the Marketing Analytics team by building and maintaining the data infrastructure that enables business teams to analyze campaigns and overall marketing performance, while also expanding that infrastructure to power AI-driven analytics tools.\n You will join the Marketing Analytics team, working alongside an experienced Analytics Engineer who will be your closest technical reference. Responsibilities span data modeling, pipeline management, predictive analysis, and the design of machine-readable business context that makes AI agents accurate and trustworthy. This role collaborates closely with teams across the company (including Martech, Global Analytics, Product Development, and Sales Operations) to ensure data-driven insights effectively drive business growth.\n This is a Remote – Brazil position, meaning you can work from anywhere within the country. Please note that this role is only open to candidates in Brazil .\n YOUR IMPACT \n Build and maintain the marketing data layer, developing pipelines that transform raw marketing sources into dimensional models (following Medallion architecture) and delivering clean, report-ready tables for downstream analytics.\n Maintain and extend BI data models (LookML and/or dbt preferred) enriched with metadata, business context, and structured definitions that make them consumable by AI agents and natural language analytics interfaces.\n Build reusable AI skills, tools, and workflows with guidance from senior engineers, empowering analysts and stakeholders to interact with governed data through natural language interfaces.\n Establish AI quality assurance by running structured test cycles defined with the team to validate AI agent output accuracy, identify regressions, and maintain quality standards as models and data evolve.\n Support the development of statistical and predictive models for marketing funnel metrics, and help maintain and operate the attribution models that measure channel and campaign contribution.\n Ensure data reliability, governance, and documentation through continuous monitoring, data validation, adherence to responsible AI standards, and comprehensive version control in GitHub.\n Collaborate closely with cross-functional teams—including Martech, Global Analytics, Product Development, and Sales Operations—to ensure high-impact data-driven insights drive business growth.\n Live the mission: inspire and empower others by genuinely caring for your own wellbeing and your colleagues. Bring wellbeing to the forefront of work, and create a supportive environment where everyone feels comfortable taking care of themselves, taking time off, and finding work-life wellness.\nWHO YOU ARE \n An analytics or data engineer with solid experience in analytics engineering, data engineering, business intelligence, or a closely adjacent technical role.\n A technical problem solver with solid in-depth knowledge of Python and SQL , possessing the ability to write clean, production-grade data pipelines rather than one-off scripts.\n An engineer well-versed in modern data architecture, familiar with data warehousing concepts, ETL/ELT workflows, orchestration tools (dbt, Airflow, or similar), and dimensional modeling.\n A practitioner with hands-on experience in semantic layer tools (Looker/LookML strongly preferred; Tableau, PowerBI, or similar welcome).\n A curious builder with hands-on experience in applied AI, including LLMs and agentic workflows (designing agent context, AI-assisted pipeline development, or LLM-based production tools).\n A clear, collaborative communicator who enjoys working across both technical and non-technical stakeholders and is fluent in English to collaborate within a globally distributed team.\n An analytical thinker with nice-to-have exposure to AI agent context design (glossaries, structured behavioral rules) and marketing analytics domain knowledge (funnels, attribution,",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
-   "ativa": false
-  },
-  {
-   "id": "lever:ciandt:d940a95a-0e03-4598-a694-4aca2688b2f7",
-   "fonte": "Lever",
-   "titulo": "[Job-32448] Master Data Developer (Databricks), Brazil",
-   "empresa": "CI&T",
-   "local": "Brazil",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "Homeoffice",
-   "publicada_em": "2026-10-27",
-   "link": "https://jobs.lever.co/ciandt/d940a95a-0e03-4598-a694-4aca2688b2f7",
-   "descricao": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nAs CI&T grows, we seek a talented, motivated, and experienced Data Developer to join our team and build robust data-driven solutions for our customers. This role is pivotal in designing, developing, and maintaining scalable data infrastructure and pipelines that enable our data initiatives to thrive. \nThe Data Developer will be responsible for implementing and optimizing data architectures, ensuring data quality and reliability, and collaborating closely with analytics and business teams to deliver high-performance data solutions. This position requires strong technical expertise in data engineering, cloud platforms, and modern data stack technologies, combined with the ability to translate business requirements into effective technical solutions.\nResponsibilities:\nData Pipeline Development: Build, optimize, and maintain scalable data pipelines and ETL/ELT processes to support analytics and business intelligence needs.\nData Architecture Implementation: implement data architectures, including data lakes, warehouses, and integration layers that support the organization's data strategy and modernization.\nData Quality & Governance: Implement data quality checks, validation processes, and monitoring systems to ensure data accuracy, consistency, and reliability.\nIntegration & API Development: Develop and maintain integrations between various data sources, third-party tools, and analytics platforms.\nCollaboration: Work closely with Data & Analytics Managers and business stakeholders to understand requirements and deliver technical solutions that enable data-driven decision making.\nPerformance Optimization: Monitor and optimize data pipeline performance, query efficiency, and storage costs to ensure scalable and cost-effective solutions.\nDocumentation: Create and maintain comprehensive technical documentation for data architectures, pipelines, and processes.\nData Security: Implement security best practices and ensure compliance with data privacy regulations across all data systems.\nPowered by AI: Leverage AI tools and automation to enhance data engineering workflows and productivity.\n \nRequirements:\nHands-on Databricks migration with the databricks/migrate tool (notebooks,\njobs, clusters, secrets, ACLs), Unity catalog to Glue Catalog\nNotebook and job migration: notebooks, DAG pipelines, DLT pipelines\nStorage path refactoring: /mnt/ DBFS references to S3-backed locations\nData migration execution: Deltalake format to Iceberg format on S3  (Delta tables, raw files), incremental sync\nStreaming: Auto Loader / DLT checkpoint re-bootstrap, event_id dedup\nValidation: row counts, checksums, sample queries, ETL runtime comparison\nSecrets: recreate secret scopes in AWS Secrets Manager\nAWS services: S3, Glue, Secrets Manager, IAM basics, Athena, LakeFormation and\nEMR\nLanguages: Spark SQL, PySpark, Java, Python and Scala\nAgile pod delivery: daily ticket updates, standups, code review\n \n \nNice to Have:\nDatabricks Certified Consultant (Associate/Professional); DBR to EMR on AWS migration experience\n \n \n \n \n#LI-LO1\n",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-10T17:49:44+00:00",
    "ativa": false
   }
  ]

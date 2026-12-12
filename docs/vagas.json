@@ -1,35 +1,168 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-11T03:26:15+00:00",
+  "atualizado_em": "2026-12-12T03:22:24+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 587,
+    "brutas": 589,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 815,
+    "brutas": 810,
     "empresas_com_erro": []
    },
    "lever": {
     "ok": true,
-    "brutas": 121,
+    "brutas": 106,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1523,
-  "aceitas_hoje": 53,
-  "novas_hoje": 10,
+  "brutas": 1505,
+  "aceitas_hoje": 55,
+  "novas_hoje": 7,
   "descartes": {
-   "nível acima de júnior": 88,
-   "nível estagio desativado": 14,
-   "não é de dados": 898,
-   "antiga": 469,
+   "nível acima de júnior": 90,
+   "não é de dados": 890,
+   "nível estagio desativado": 13,
+   "antiga": 456,
    "local/modalidade": 1
   }
  },
  "vagas": [
+  {
+   "id": "gupy:13024069",
+   "fonte": "Gupy",
+   "titulo": "Analista de Dados",
+   "empresa": "GrupoSC Distribuidora de Medicamentos",
+   "local": "São José dos Pinhais, Paraná",
+   "uf": "PR",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-11",
+   "link": "https://gruposc.gupy.io/job/eyJqb2JJZCI6MTMwMjQwNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos pessoas que nos ajudem a cumprir o nosso propósito de mais saúde para mais pessoas. Se você é um profissional pró ativo, flexível a mudanças e disposto a se comprometer com a busca pela melhoria contínua, junte-se a nós!﻿Todas as nossas vagas estão abertas para pessoas com deficiência (PCD's)Responsabilidades e atribuiçõesDesenvolvimento do banco de dados da logística;Desenvolvimento de ferramentas de ETL;Desenvolvimento de bases integradas;Construção de plataforma de BI;Requisitos e qualificaçõesEnsino Superior Completo em Logística, Administração, Engenharia ou áreas correlatas;Excel Avançado;Conhecimento em Python, Sql e VBA;Já ter atuado com PowerBi, Tableau ou correlatas;Conhecimento em QlikView será um diferencial;Informações adicionaisBenefícios: Parcerias e Convênios (SESC, faculdades, restaurantes, lazer, cultura etc.);Plataforma de Desenvolvimento/ Educacional e Programas de Desenvolvimentos;Plataforma Telemedicina Gratuita (APP Cuidar);Assistência Médica;Assistência Odontológica; Seguro de VidaVale Refeição ou Vale Alimentação;Vale Transporte ou fretado;Horário: 08:24 às 18:00, Seg a SexLocal: Rua da Jaca, SN, Jurema. Atrás da garagem SERVOPA caminhões - São José dos Pinhais, Paraná.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12994702",
+   "fonte": "Gupy",
+   "titulo": "OPERADOR DE PROCESSAMENTOS DE DADOS / GOYTCAZES - CAMPOS DOS GOYTACAZES",
+   "empresa": "Barcelos",
+   "local": "Campos dos Goytacazes, Rio de Janeiro",
+   "uf": "RJ",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-11",
+   "link": "https://barcelos.gupy.io/job/eyJqb2JJZCI6MTI5OTQ3MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos gente que compartilhe dos nossos valores, que zele pela simplicidade, respeito, ética e transparência. Que tenha prazer em servir, com qualidade e sustentabilidade.Valorizamos a diversidade, estimulamos o trabalho em equipe visando o aprendizado e compartilhamento de conhecimento, estimulando o crescimento do grupo, aqui sua opinião é muito bem vinda!Queremos gente que viabilize junto com a gente novas ideias, o pensar diferente, o fazer as pessoas aprenderem e crescerem, queremos gente que goste de se desafiar a novos cenários e que esteja disposto a trabalhar duro conosco para alcançar os objetivos.Se nossa energia faz sentido para você, venha conversar com a gente!Responsabilidades e atribuições Responsável pelas tarefas de desenvolvimento, digitação e emissão de etiquetas, relatórios, e demais processamento de dados de entrada e saída de valores e suas respectivas quantidades; Responsável ainda pelos procedimentos de armazenamento de dados, transmissão de informações para a central de processamento e departamento de contabilidade, utilizando recursos de redes;Cuidar da segurança e garantia das informações, bem como pelo perfeito funcionamento do hardware de do software adotados e ainda pelo ambiente físico; Controlar a qualidade de materiais processados para expedição;Prestar atendimento aos usuários no que se refere à serviços administrativos; Executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional.Requisitos e qualificaçõesEnsino Médio Completo;Desejável experiência mínima de 6 meses.Informações adicionais Atenção; Agilidade; Organização; Comunicação; Conhecimentos do Pacote Office;",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12866231",
+   "fonte": "Gupy",
+   "titulo": "ANALISTA DE INTELIGÊNCIA DE DADOS - CAMPOS DOS GOYTACAZES/RJ",
+   "empresa": "Barcelos",
+   "local": "Campos dos Goytacazes, Rio de Janeiro",
+   "uf": "RJ",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-11",
+   "link": "https://barcelos.gupy.io/job/eyJqb2JJZCI6MTI4NjYyMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos gente que compartilhe dos nossos valores, que zele pela simplicidade, respeito, ética e transparência. Que tenha prazer em servir, com qualidade e sustentabilidade.Valorizamos a diversidade, estimulamos o trabalho em equipe visando o aprendizado e compartilhamento de conhecimento, estimulando o crescimento do grupo, aqui sua opinião é muito bem vinda!Queremos gente que viabilize junto com a gente novas ideias, o pensar diferente, o fazer as pessoas aprenderem e crescerem, queremos gente que goste de se desafiar a novos cenários e que esteja disposto a trabalhar duro conosco para alcançar os objetivos.Se nossa energia faz sentido para você, venha conversar com a gente!Responsabilidades e atribuições\n Modelagem e Engenharia de Dados BásicaMapeamento de fontes: Identificar, extrair e integrar dados de diferentes sistemas, bancos de dados e APIs (processos de ETL/ELT).Estruturação de dados: Modelar e organizar bases de dados para garantir que as informações estejam limpas, confiáveis e otimizadas para consulta. Criação de Dashboards e RelatóriosDesenvolvimento de painéis: Criar dashboards interativos, visuais e de fácil compreensão utilizando ferramentas de BI (como Power BI, Tableau ou Looker Studio).Monitoramento de KPIs: Definir, acompanhar e automatizar as principais métricas de desempenho do negócio para que os gestores vejam os resultados em tempo real. Análise de Negócio e InsightsIdentificação de tendências: Analisar o comportamento dos dados para descobrir padrões, gargalos, oportunidades de melhoria ou anomalias.Geração de recomendações: Traduzir métricas técnicas em relatórios de negócios, sugerindo planos de ação práticos para as áreas solicitantes (como Marketing, Vendas, Operações ou Finanças). Governança e Cultura de DadosGarantia de qualidade: Validar e auditar os dados constantemente para assegurar que as decisões não sejam tomadas com base em informações erradas.Disseminação da cultura data-driven: Treinar e prestar suporte a outras equipes da empresa para que consigam utilizar os painéis e criar autonomia no uso de dados (autoatendimento/self-service BI).\nRequisitos e qualificaçõesRequisitos Técnicos (Hard Skills)Bancos de dados e SQL: Domínio em linguagem SQL (estruturas complexas de consultas, joins e subqueries) para extração e manipulação de grandes volumes de dados.Ferramentas de BI: Experiência prática avançada na criação de painéis e relatórios visuais em ferramentas como Power BI, Tableau, Looker Studio ou Qlik.Linguagens de programação: Conhecimento em Python ou R (focado em bibliotecas de análise de dados como Pandas, NumPy, Matplotlib) é um diferencial muito valorizado.Processos de ETL/ELT: Familiaridade com ferramentas e processos de extração, transformação e carga de dados (como Airflow, Alteryx, dbt ou as próprias ferramentas integradas ao Power BI/Tableau).Excel avançado: Domínio de tabelas dinâmicas, fórmulas lógicas e tratamento de dados manuais quando necessário. Qualificações Teóricas e de NegócioModelagem de dados: Compreensão de conceitos de Data Warehouse, Data Lake, esquemas estrela (star schema) e floco de neve (snowflake).Estatística aplicada: Conhecimento de conceitos estatísticos básicos (média, mediana, desvio padrão, correlação) para validação e análise de tendências.Visão de negócio: Capacidade de entender os objetivos e processos da empresa para traduzir problemas de negócios em soluções de dados. Habilidades Comportamentais (Soft Skills)Comunicação e Storytelling: Habilidade para explicar dados complexos de forma simples e visual (data storytelling) para diretores e equipes sem perfil técnico.Perfil analítico: Capacidade de investigar causas raiz, questionar dados e ser extremamente atento aos detalhes para evitar erros de relatórios.Resolução de problemas: Proatividade para identificar gargalos e propor automações ou melhorias estruturais de forma independente. Formação Acadêmica ComumEnsino superior completo em Ciência da Computação, Engenharia, Estatística, Matemática, Administração de Empresas, Análise de Sistemas ou áreas correlatas.\nInformações adicionais﻿CompetênciasComunicação;Atenção;Agilidade;Comprometimento;Relacionamento Interpessoal;Organização;Concentração;Raciocínio Logico.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13022928",
+   "fonte": "Gupy",
+   "titulo": "Data Engineer",
+   "empresa": "Stefanini Latam",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-11",
+   "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjI5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "¡Sé parte de Stefanini!En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.Requisitos y calificacionesRequisitos:3+ years in data engineering● Teradata reading (mandatory): BTEQ and stored procedures● At least one source platform: PowerCenter, CDI, Perl or SSIS / DTS● AWS Glue / PySpark and advanced SQL● Apache Iceberg and Glue Data Catalog● Data testing: counts, hashes, partition comparison● Amazon MWAA / Airflow: DAGs, sensors, backfill; Control-M reading● Data migration at volume: historical load, daily sync and validation● Git and CI/CD pipelines● Terraform (user level",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13015411",
+   "fonte": "Gupy",
+   "titulo": "Azure Databricks Data Engineer | Mid (Remote)",
+   "empresa": "Air Company",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-11",
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTU0MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuições\nDesenvolver, implementar e manter pipelines de dados escaláveis e confiáveis, garantindo a ingestão, transformação e disponibilização de dados;Construir e otimizar processos ETL/ELT, incluindo a orquestração e automação de cargas de dados;Desenvolver soluções de processamento e transformação de dados utilizando Python, PySpark e SQL;Implementar e evoluir arquiteturas de Data Lake e Data Lakehouse;Aplicar técnicas de modelagem de dados, visando qualidade, consistência e eficiência no consumo das informações;Garantir a performance, confiabilidade e qualidade dos pipelines e processos de engenharia de dados;Aplicar boas práticas de desenvolvimento, versionamento de código, testes e integração e entrega contínua (CI/CD);Atuar na integração de diferentes fontes de dados, contribuindo para a disponibilização de informações para análises e soluções de negócio.\nRequisitos e qualificações\nExperiência com Databricks para desenvolvimento e processamento de soluções de engenharia de dados;Experiência com SQL avançado e Python, incluindo PySpark;Experiência na construção e manutenção de pipelines ETL/ELT e orquestração de cargas de dados;Conhecimento em modelagem de dados dimensional e para arquiteturas Lakehouse;Experiência com Git e boas práticas de engenharia de software, incluindo testes e CI/CD;Conhecimento em tecnologias de processamento distribuído, como Apache Spark;Experiência com ferramentas de orquestração e integração de dados, como Airflow, Kafka e dbt;Conhecimento em bancos de dados relacionais e não relacionais (SQL/NoSQL);Vivência com arquiteturas de Data Lake e Data Lakehouse.Diferenciais: Experiência com SAP Datasphere, Cognite ou Dataiku, Experiência com integração de dados provenientes de sistemas SAP, Vivência com dados industriais ou do setor de energia. Experiência com Power BI como camada de consumo e visualização de dados. Conhecimento em plataformas cloud, como AWS Glue e BigQuery. Certificações em Databricks ou outras plataformas de dados.\nInformações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit maternidade;Licença maternidade e paternidade estendidas; Programa de indicações.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13023104",
+   "fonte": "Gupy",
+   "titulo": "BI Engineer",
+   "empresa": "Stefanini Latam",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-11",
+   "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjMxMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "¡Sé parte de Stefanini!En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.Responsabilidades y atribucionesResponsabilidades:Diseñar, desarrollar y mantener canales de datos y procesos ETL para garantizar el flujo eficiente y confiable de datos desde diversas fuentes a nuestro almacén de datos.Colaborar con científicos de datos, analistas y otras partes interesadas para comprender los requisitos de datos y traducirlos en soluciones técnicas.Realizar modelado de datos y diseño de bases de datos para optimizar el almacenamiento y la recuperación de datos.Implementar procesos de validación y calidad de los datos para garantizar la precisión e integridad de los datos.Supervisar y solucionar problemas de sistemas y canalizaciones de datos para identificar y resolver cualquier problema o cuello de botella.Desarrollar y mantener documentación para procesos, sistemas y mejores prácticas de ingeniería de datos.Manténgase actualizado con las últimas tendencias y tecnologías en ingeniería de datos y recomiende mejoras para mejorar la infraestructura y los sistemas de datos.Requisitos y calificacionesRequisitos:Experiencia comprobada como ingeniero de datos o puesto similar.Fuerte dominio de SQL y experiencia con bases de datos relacionales (por ejemplo, MySQL, PostgreSQL)Dominio de al menos un lenguaje de programación (p. ej., Python, Java, Scala)Experiencia con modelado de datos y principios de diseño de bases de datos.Familiaridad con herramientas y procesos ETL.Conocimiento de plataformas de datos basadas en la nube (por ejemplo, AWS, Azure, Google Cloud)Comprensión de los conceptos y tecnologías de almacenamiento de datos.Excelentes habilidades analíticas y de resolución de problemas.Fuertes habilidades de comunicación y colaboración.Capacidad para trabajar de forma independiente y en un entorno orientado al equipo.Atención al detalle y compromiso de realizar un trabajo de alta calidad.Informaciones adicionalesBI Engineer (1 person, 50 %)● MicroStrategy: schema objects, cubes, documents / dossiers, Redshiftconnection● SSRS: RDL, datasets, parameters; SQL Server● SQL on Amazon Redshift● Report-by-report parity validation● Git and CI/CD pipelines● Terraform (user level",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12863804",
+   "fonte": "Gupy",
+   "titulo": "Pessoa Analista de Dados e Migração de Sistemas PI (Remoto) - 3804",
+   "empresa": "Starian",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-07",
+   "link": "https://starian.gupy.io/job/eyJqb2JJZCI6MTI4NjM4MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Somos um grupo que desenvolve e incorpora soluções SaaS (Software as a Service) como motor de crescimento e habilitador de novas linhas de negócio para as verticais em que atuamos: Indústria da Construção, Inteligência Legal, Eficiência Operacional e Governança e Compliance. Acreditamos que o futuro é construído no agora. Somos AI First e aplicamos inteligência artificial em nossos processos seletivos. Faça parte de equipes que transformam desafios em soluções reais e ajudam a guiar negócios rumo ao futuro. Essa vaga é para atuar no produto Projuris Empresas.Responsabilidades e atribuições\nTratar, validar e transformar dados, garantindo qualidade e consistência nas migrações.\nCriar e evoluir queries SQL, ajustes e rotinas para manipulação e importação de dados.\nConduzir demandas e projetos com autonomia, acompanhando prazos, riscos e próximos passos.\nInvestigar problemas, identificar causas e propor soluções ou melhorias de processo.\nUtilizar Inteligência Artificial no dia a dia para analisar dados, apoiar soluções, automatizar atividades e aumentar a produtividade.\nMentalidade digital, curiosidade por novas tecnologias e interesse em entender como a Inteligência Artificial pode transformar processos, experiências e resultados.Requisitos e qualificações\nConhecimento intermediário em SQL, manipulação de dados e Excel/Planilhas.\nRaciocínio lógico e capacidade analítica para investigar e resolver problemas.\nBoa comunicação para conduzir alinhamentos técnicos e funcionais com clientes.\nOrganização, senso de prioridade e autonomia para lidar com múltiplas demandas.\nExperiência com migração, implantação, onboarding ou integração de sistemas SaaS.Informações adicionaisModelo de trabalho: 100% remoto - em território nacional.Benefícios:Vale-alimentação/Vale-refeição; Plano de saúde e odontológico; Auxílio Home Office;Participação nos Lucros e Resultados; Voucher para Kit Setup;Seguro de vida;Day Off aniversário;GoGood | Conexa;Programa de promoção à saúde e bem-estar;Parcerias e descontos.Um dos nossos pilares é a valorização das pessoas e temos orgulho de dizer que somos uma empresa que apoia a diversidade e inclusão. Sendo assim, consideramos todos os candidatos para as nossas vagas, sem distinção de raça, cor, religião, gênero e identidade de gênero, nacionalidade, deficiência, orientação sexual, ascendência, idade, etc.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:13017026",
    "fonte": "Gupy",
@@ -46,7 +179,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -65,7 +198,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -84,7 +217,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -103,7 +236,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -122,7 +255,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -141,7 +274,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -160,7 +293,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -179,7 +312,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -198,7 +331,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -217,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -236,7 +369,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -255,7 +388,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -274,7 +407,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -293,7 +426,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -312,7 +445,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -331,7 +464,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -350,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -369,7 +502,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -388,7 +521,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -407,7 +540,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -426,7 +559,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -446,7 +579,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
    "ultima_vez": "2026-12-11T03:26:15+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12936680",
@@ -464,7 +597,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -483,7 +616,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -502,7 +635,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -521,7 +654,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -540,7 +673,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -559,7 +692,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -597,7 +730,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -616,7 +749,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -635,7 +768,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -654,7 +787,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -673,7 +806,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -692,7 +825,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -711,7 +844,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -730,7 +863,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -749,7 +882,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -768,7 +901,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -825,7 +958,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -844,7 +977,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -863,7 +996,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -901,7 +1034,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -920,7 +1053,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -939,7 +1072,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -958,7 +1091,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -977,7 +1110,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -996,7 +1129,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -1015,7 +1148,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -1129,7 +1262,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-11T03:26:15+00:00",
+   "ultima_vez": "2026-12-12T03:22:24+00:00",
    "ativa": true
   },
   {
@@ -1168,7 +1301,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
    "ultima_vez": "2026-12-11T03:26:15+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12937557",
@@ -1187,7 +1320,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-28T18:15:13+00:00",
    "ultima_vez": "2026-12-11T03:26:15+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12949147",
@@ -1225,7 +1358,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
    "ultima_vez": "2026-12-11T03:26:15+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12942374",
@@ -1244,7 +1377,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-27T19:28:15+00:00",
    "ultima_vez": "2026-12-11T03:26:15+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12951699",
@@ -3052,25 +3185,6 @@
    "ativa": false
   },
   {
-   "id": "greenhouse:xpinc:8932457002",
-   "fonte": "Greenhouse",
-   "titulo": "Vaga Exclusiva PCD | Analista de People Analytics Jr",
-   "empresa": "XP Inc.",
-   "local": "São Paulo, SP",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "",
-   "publicada_em": "2026-11-06",
-   "link": "https://job-boards.greenhouse.io/xpinc/jobs/8932457002",
-   "descricao": "Sobre nós  ​ \n A XP Inc. é uma das maiores instituições financeiras independente do Brasil, dona das marcas XP, Rico, Clear, XP Educação, InfoMoney, entre outras. Com mais de 4,6 milhões de clientes ativos e um valor superior a R$ 1,1 trilhão de ativos sob custódia, há 25 anos vem transformando o mercado financeiro para melhorar a vida das pessoas. \n Com uma cultura marcante guiada por quatro valores - Sonho Grande, Espírito Empreendedor, Foco no Cliente e Mente Aberta - a XP Inc. está sempre em busca dos melhores talentos que tem ambição de fazer o impossível. \n Quem pode se Inscrever?\n Essa é uma oportunidade para pessoas com deficiência que desejam fazer parte do time da XP Inc.. Caso você não se identifique como parte esse grupo, confira nossas outras oportunidades na página de carreiras (AQUI). \n 🚀 Sobre a Oportunidade \n Atuar na área de Gente com foco em análises avançadas dos processos de Recrutamento e Seleção do time B2C, contribuindo para decisões estratégicas através de modelagem, métricas, automações e inteligência de dados que acelerem a performance do negócio. \n Saiba mais sobre nosso dia a dia n o Instagram e no LinkedIn . \n Confira nossas avaliações no Glassdoor .\n 🔍 O Que Procuramos\n Pré-requisitos Essenciais: \n Vivência com análise de dados e manipulação de grandes volumes de informação;\n Conhecimento de ferramentas como Excel avançado, Power BI, Power Point, Looker Studio ou equivalentes;\n Conhecimento de SQL e noções de Python para tratamento de dados;\n Familiaridade com estruturas de banco de dados, ETL e construção de indicadores;\n Perfil analítico, estruturado, curioso e orientado a solução, com atenção a detalhes;\n Capacidade de traduzir análises técnicas em insights claros para áreas não técnicas.\n Diferenciais: \n Possui experiência com modelagem preditiva, análises de conversão, cohort, segmentação ou eficiência de funil;\n Experiência em áreas de RH;\n Tem experiência com automação de rotinas usando Python, SQL ou ferramentas de workflow;\n Conhecimento em ciência de dados e estudos de problemas de negócio;\n Familiaridade com sistemas ATS, integração de plataformas e conectores de dados.\n 🎯 Desafios e Impacto\n Participar ativamente no processamento, validação e análise de bases de dados relacionadas aos processos de Recrutamento e Seleção do time B2C.\n Apoiar a estruturação de modelos analíticos e dashboards que suportem decisões sobre demanda, eficiência do funil e previsões de contratação;\n Trabalhar na integração de dados entre múltiplos sistemas (ATS, CRM, plataformas de aquisição B2C), propondo melhorias e implementando soluções automatizadas;\n Garantir a qualidade, governança e consistência dos dados utilizados para reportes estratégicos e operacionais;\n Contribuir na criação de análises exploratórias para identificar padrões, gargalos, comportamento de candidatos e otimizações de jornada;\n Construir rotinas de automação e scripts para tratamento e atualização de bases, aumentando eficiência do time;\n Atuar próximo ao time de Gente e às áreas de negócio trazendo insights acionáveis que conectem dados à performance operacional.\n ⏳ Etapas do Processo\n Triagem inicial : Análise do currículo para verificar a adequação às qualificações e requisitos da vaga.\n Testes gerais : Avaliação do alinhamento cultural com o teste de raciocínio lógico da Predictive Index.\n Entrevista com a equipe de Recrutamento : Discussão sobre as expectativas em relação à vaga e aos objetivos profissionais.\n Entrevista com a liderança : Uma conversa para discutir sua visão e como você pode contribuir para a equipe e a empresa.\n Entrevista com colegas de trabalho : Interação com futuros pares para avaliar a sinergia e o trabalho em equipe.\n Oferta : Apresentação da proposta de trabalho, incluindo detalhes sobre remuneração e benefícios.\n Benefícios:   \n Saúde e bem-estar: \n Plano de saúde \n Plano odontológico \n Wellhub (Gympass) \n Zenklub \n Seguro de Vida \n iFood Benefícios (VA e VR flexível) \n Vale Transporte \n New Value (clube de benefícios) \n Licença parental: maternidade de 6 meses e paternidade de 20 dias. \n Auxílio Creche \n Vida Financeira \n Fundos de Investimentos Exclusivos \n Assessoria de Investimentos \n Cartão XP Visa Infinite sem anuidade \n Crédito (consignado, home equity, CCB Imobiliário, etc.) \n Modelo de Trabalho Presencial Flexível \n O nosso modelo de trabalho varia de acordo com a função, podendo ser totalmente presencial para frentes de negócio e mais flexível para outras equipes. \n Seguimos um modelo com mais frequência presencial, mas sempre guiado por flexibilidade e autonomia com a responsabilidade da nossa cultura empreendedora. \n Aqui na XP Inc., valorizamos as interações pessoais e acreditamos no uso do escritório como uma ferramenta para potencializar nossas relações no trabalho. \n * Ao seguir com a inscrição, você declara que leu, compreendeu e concorda com a Política de Privacidade do Grupo XP Inc. e de seus fornecedores e parceiros que apoiam com a realização do processo seletivo.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-07T16:26:35+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12848395",
    "fonte": "Gupy",
    "titulo": "ANALISTA DE DADOS JUNIOR",
@@ -3980,196 +4094,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-04T20:49:57+00:00",
    "ultima_vez": "2026-11-12T18:19:26+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12802294",
-   "fonte": "Gupy",
-   "titulo": "ARQUITETO DE SOLUÇÕES DE DADOS E INTELIGÊNCIA OPERACIONAL",
-   "empresa": "Nexa Vagas",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "PJ",
-   "publicada_em": "2026-10-28",
-   "link": "https://nexatecnologia.gupy.io/job/eyJqb2JJZCI6MTI4MDIyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Oi, tudo bem? Se você é uma pessoa conectada, movida por desafios e entende que relacionamento é a base da transformação digital. Chegou o seu momento de fazer parte de um time de sucesso que valoriza boas relações!Aqui respiramos tecnologia e inovação, venha conosco!💙😉Responsabilidades e atribuiçõesResponsabilidades na frente comercial:Ser o responsável técnico pelas oportunidades de dados e inteligência operacional, do entendimento da demanda até a proposta finalConduzir reuniões de discovery com lideranças de operação, tecnologia e negócio, traduzindo a dor do cliente em casos de uso com ganho mensurável em horas ou reaisMapear as fontes de dado do cliente, como sistemas de automação, sensores, equipamentos de rede, aplicações e sistemas de gestãoDesenhar arquiteturas de coleta, correlação e visualização de dados com a plataforma Splunk, da origem operacional à nuvemConstruir casos de uso de inteligência operacional, como eficiência de equipamento, disponibilidade de ativos, cadeia de suprimento, logística, monitoramento ambiental, disponibilidade de serviços digitais e canais de atendimento, prevenção a fraude, continuidade de operação em saúde e transparência em serviços públicos.Conduzir workshops, demonstrações e provas de valor que sustentem a decisão de compraElaborar propostas técnicas, definindo escopo, premissas e dimensionamento da solução, incluindo volume de dados e modelo de licenciamentoAtuar com os Account Managers na abertura de clientes novos, tendo dados como porta de entradaAvaliar riscos técnicos e viabilidade do escopo proposto, em conjunto com o time de operaçõesGarantir a transição da solução para as equipes de implementação, com documentação e passagem técnicaResponsabilidades na frente interna:Atuar como ponte técnica entre as lideranças da NEXA, o time interno de desenvolvimento, inteligência artificial e dadosApoiar a priorização dos projetos internos de dados e inteligência artificial, estruturando critérios de valor, esforço e riscoAvaliar estimativas de prazo e dimensionar esforço das equipes internas em coerência com o escopoRevisar a arquitetura das soluções internas, garantindo que conversem entre siGarantir que cada projeto interno tenha linha de base definida e ganho medido após a entregaTransformar os projetos internos bem sucedidos em casos de referência para a frente comercialAcompanhar a evolução das tecnologias de dados, observabilidade e inteligência artificial aplicada à operaçãoRequisitos e qualificações\nExperiência em pré-venda técnica, engenharia de soluções ou consultoria em dados, analytics ou observabilidadeVivência com dado de máquina ou de operação, como logs, eventos, telemetria, sensores ou sistemas industriaisExperiência prática com Splunk ou plataforma equivalente de coleta e análise de dados em tempo realConhecimento de arquitetura de dados e de soluções com inteligência artificial, suficiente para avaliar escopo, esforço e viabilidade de projetos de desenvolvimentoPerfil consultivo, com capacidade comprovada de conduzir conversas de negócio e transformar dor em propostaDiferenciaisCertificações SplunkExperiência na priorização e no acompanhamento de portfólio de projetos de dados ou de tecnologiaExperiência com inteligência artificial generativa e agentes aplicados a processos de negócioExperiência aplicando inteligência artificial a dados operacionais, como detecção de anomalia e manutenção preditivaDesejáveisPós-graduação em Ciência de Dados, Engenharia de Dados, Analytics ou GestãoInglês intermediário ou avançado para leitura técnica e relação com fabricanteFormaçãoEnsino superior completo em Ciência da Computação, Engenharia da Computação, Engenharia de Produção, Engenharia de Controle e Automação, Engenharia Elétrica, Sistemas de Informação, Estatística ou áreas afins.\nInformações adicionaisGostou? Então conheça alguns de nossos benefícios:Saúde e Bem-estar: Day off de aniversário, Wellz, uma solução inovadora em Saúde Mental e Emocional, Unit, com bem-estar financeiro. E claro, não podemos esquecer da nossa parceria com a Wellhub.Educação: desconto em instituições de ensino parceiras e Inglês como desenvolvimento.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12801796",
-   "fonte": "Gupy",
-   "titulo": "Analista de Inteligência de Dados - Logística",
-   "empresa": "Motz",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://motz.gupy.io/job/eyJqb2JJZCI6MTI4MDE3OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "🚚 Transforme o transporte com a Motz! Somos uma transportadora digital que conecta embarcadores e caminhoneiros de todo o Brasil, desburocratizando processos e gerando renda por meio da tecnologia. Desde 2020, contamos com a herança de estrutura e segurança da Votorantim Cimentos e já transportamos mais de 19 milhões de toneladas em mais de 700 mil viagens! Especialistas em transporte para construção civil e agronegócio, buscamos pessoas corajosas, inovadoras e comprometidas com a segurança. Valorizamos o sentimento de empreendedorismo, a busca por soluções simples e inovadoras e, acima de tudo, o senso de integridade. Curte um ambiente inovador, acelerado e acolhedor? Vem crescer com a gente! 🚀 #VemPraMotz Responsabilidades e atribuições\nE o seu dia a dia como será? 💼\n· \nDefinir e evoluir indicadores\nda Torre de Controle, estabelecendo conceitos, regras de cálculo, fontes de\ndados e critérios de validação. \n· \nLiderar tecnicamente a\nconstrução, publicação e evolução de painéis e relatórios gerenciais em Power\nBI. \n· \nTraduzir necessidades das\náreas de negócio em requisitos, modelos de dados, indicadores e soluções\nanalíticas. \n· \nPriorizar, em conjunto com a\ngestão, as demandas de painéis, análises e automações com base em impacto,\nurgência, esforço e disponibilidade dos dados. \n· \nEstruturar diagnósticos e\nrecomendações que apoiem decisões relacionadas à produtividade, ao nível de\nserviço e ao desempenho das operações. \n· \nArticular Operações,\nTecnologia, Inteligência e demais áreas para alinhar requisitos, regras de\nnegócio, fontes de dados e responsabilidades. \n· \nMonitorar a qualidade,\nintegridade, disponibilidade e confiabilidade dos dados utilizados,\nidentificando causas de inconsistências e direcionando as correções estruturais\nàs áreas responsáveis.\n· \nEstabelecer padrões para\nconstrução, documentação, validação e manutenção de indicadores, painéis e\nmodelos analíticos. \n· \nDesenvolver automações que\nreduzam atividades manuais, aumentem a produtividade e melhorem a\nconfiabilidade das rotinas. \n· \nAcompanhar a utilização e os\nresultados gerados pelos painéis, análises e automações implantados, avaliando\nsua efetividade, adoção e contribuição para as decisões e a performance\noperacional.\n· \nAtuar como referência técnica\nem Power BI, indicadores e análise de dados, apoiando a resolução de demandas\ncomplexas e a disseminação de boas práticas.\nRequisitos e qualificaçõesO que esperamos de você? 🎓Experiência sólida em Dados, Analytics, BI ou áreas relacionadas, atuando em soluções de média e alta complexidade.Experiência com definição de padrões, revisão técnica e orientação de profissionais, mesmo sem gestão formal.Domínio de Power BI, incluindo modelagem de dados, Power Query, DAX, publicação e gestão de soluções.Conhecimento avançado em SQL e Excel, além de conhecimento em Python para análises e automações.Experiência com modelagem e integração de dados, definição de indicadores e regras de cálculo, validação e apresentação de informações.Capacidade de entender necessidades do negócio, traduzir demandas em requisitos e conduzir soluções de dados da concepção à implantação.Atuação próxima a times de Tecnologia para validação, tratamento e melhoria da qualidade dos dados.Experiência com automações para redução de controles manuais e ganho de produtividade.Facilidade para apresentar análises e recomendações a públicos técnicos e não técnicos.\n⭐ Antes de qualquer coisa saiba que você irá se destacar super bem no nosso time, se:⭐Experiência em logística ou transporte rodoviário de cargas, especialmente com indicadores de giro de frota, carregamento, tempo de trânsito, descarga, nível de serviço e sinistralidade.Conhecimento de bancos de dados, APIs, TMS, ERP e ambientes corporativos de dados.\nInformações adicionais\nVaga para atuar em formato híbrido na região do Paraíso (2x presencial).\nEstamos sempre focados em proporcionar a melhor experiência para os nossos Motzers.Conheça um pouco mais: 🍕 Vale-refeição e alimentação flexíveis (você usa como quiser e não desconta nas suas férias). 🩺 Assistência Médica (para você e seus dependentes). 🦷 Assistência Odontológica (para você e seus dependentes). 🧠 Duas consultas mensais com psicólogo (sem nenhuma cobrança). 🥗 Duas consultas mensais com nutricionista (por conta da Motz). 💊 Desconto em diversas farmácias pelo país. 🏋️‍♀️ Wellhub (para você cuidar da sua saúde e bem-estar). 💪 Momento bem-estar (sessões semanais de ginástica laboral para você manter seu corpo em movimento). 😊 Seguro de Vida.🎁 Remuneração variável, de acordo com seu cargo e atingimento de metas. 🚀 Desconto em universidades (para ir mais longe na sua carreira). 🌍 Parceria em escola de idioma (para você desenvolver e aprimorar uma segunda língua). 🎢 Parceria com Parque de Diversões (curta um dia de alegria com quem você gosta). ✈️ Viaje pagando menos com nossa agência de viagens parceira da Motz. 🚗 Alugue carro com desconto exclusivo.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12800085",
-   "fonte": "Gupy",
-   "titulo": "Atendimento ao Cliente para Coleta de Dados - Mangalô/GO (220h)",
-   "empresa": "Montreal | Tecnologia e Inovação",
-   "local": "Goiânia, Goiás",
-   "uf": "GO",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI4MDAwODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Como Atendimento ao Cliente para Coleta de Dados alocado através da Montreal, você fará parte de uma das melhores empresas de tecnologia para se trabalhar no Brasil!Em 1986, nossa trajetória iniciou com pessoas visionárias que assumiram um compromisso com a tecnologia e sua capacidade de transformar o mundo através dela. Aquele, seria apenas o começo de uma trajetória que levou uma pequena equipe de engenharia apaixonada por inovação a se tornar referência sólida no mercado brasileiro.Responsabilidades e atribuiçõesAtendimento ao público, recepcionando os clientes cidadãos que buscam os serviços de foto digital.Verificação dos dados pessoais do cliente cidadão no início do atendimento.Responsável pela coleta de foto, digitais, assinatura e digitalização de documentos.Orientação sobre as próximas etapas do processo ao cliente.Requisitos e qualificaçõesObrigatório possuir Ensino Médio Completo (será solicitado o diploma e/ou certificado);Possuir noções de informática;Desejável experiência com atendimento ao cliente.Informações adicionaisTipo de contratação: CLT, EfetivoHorário de trabalho: Atuação presencial de segunda à sexta das 08:00 às 17:00 horas e sábado das 08:00 as 13:00.Local de trabalho: \nEndereço: Avenida Mangalô, Quadra 156, Lotes 1-6 s/n - St. Morada do Sol, Goiânia - GO, 74475-115\nVale-refeição ou Alimentação pago por dia trabalhado no cartão Alelo;Vale-transporte desconto de 6% sob o benefício de acordo com a CCT;Plano de Saúde Cooparticipativo;Plano Odontológico;Seguro de Vida;Wellhub;Clube de Vantagens;Auxílio Creche (quando previsto em convenção ou acordo coletivo).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12799968",
-   "fonte": "Gupy",
-   "titulo": "Atendimento ao Cliente para Coleta de Dados - Passeio das Águas/GO (200h)",
-   "empresa": "Montreal | Tecnologia e Inovação",
-   "local": "Goiânia, Goiás",
-   "uf": "GO",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI3OTk5NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Como Atendimento ao Cliente para Coleta de Dados alocado através da Montreal, você fará parte de uma das melhores empresas de tecnologia para se trabalhar no Brasil!Em 1986, nossa trajetória iniciou com pessoas visionárias que assumiram um compromisso com a tecnologia e sua capacidade de transformar o mundo através dela. Aquele, seria apenas o começo de uma trajetória que levou uma pequena equipe de engenharia apaixonada por inovação a se tornar referência sólida no mercado brasileiro.Responsabilidades e atribuiçõesAtendimento ao público, recepcionando os clientes cidadãos que buscam os serviços de foto digital.Verificação dos dados pessoais do cliente cidadão no início do atendimento.Responsável pela coleta de foto, digitais, assinatura e digitalização de documentos.Orientação sobre as próximas etapas do processo ao cliente.Requisitos e qualificaçõesObrigatório possuir Ensino Médio Completo (será solicitado o diploma e/ou certificado);Possuir noções de informática;Desejável experiência com atendimento ao cliente.Informações adicionaisTipo de contratação: CLT, EfetivoHorário de trabalho: Atuação presencial de segunda à sexta das 09:00 às 18:00 horas.Local de trabalho: \nEndereço: Av. Perimetral Norte, 8303 - Fazenda Caveiras, Goiânia - GO, 74573-260\nVale-refeição ou Alimentação pago por dia trabalhado no cartão Alelo;Vale-transporte desconto de 6% sob o benefício de acordo com a CCT;Plano de Saúde Cooparticipativo;Plano Odontológico;Seguro de Vida;Wellhub;Clube de Vantagens;Auxílio Creche (quando previsto em convenção ou acordo coletivo).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12799872",
-   "fonte": "Gupy",
-   "titulo": "Atendimento ao Cliente para Coleta de Dados - Araguaia Shopping/GO (220h)",
-   "empresa": "Montreal | Tecnologia e Inovação",
-   "local": "Goiânia, Goiás",
-   "uf": "GO",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI3OTk4NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Como Atendimento ao Cliente para Coleta de Dados alocado através da Montreal, você fará parte de uma das melhores empresas de tecnologia para se trabalhar no Brasil!Em 1986, nossa trajetória iniciou com pessoas visionárias que assumiram um compromisso com a tecnologia e sua capacidade de transformar o mundo através dela. Aquele, seria apenas o começo de uma trajetória que levou uma pequena equipe de engenharia apaixonada por inovação a se tornar referência sólida no mercado brasileiro.Responsabilidades e atribuiçõesAtendimento ao público, recepcionando os clientes cidadãos que buscam os serviços de foto digital.Verificação dos dados pessoais do cliente cidadão no início do atendimento.Responsável pela coleta de foto, digitais, assinatura e digitalização de documentos.Orientação sobre as próximas etapas do processo ao cliente.Requisitos e qualificaçõesObrigatório possuir Ensino Médio Completo (será solicitado o diploma e/ou certificado);Possuir noções de informática;Desejável experiência com atendimento ao cliente.Informações adicionaisTipo de contratação: CLT, EfetivoHorário de trabalho: Atuação presencial de segunda à sexta das 08:00 às 17:00 horas e sábado das 08:00 as 13:00.Local de trabalho: \nEndereço: R. 44, 399 - St. Central, Goiânia - GO, 74063-010\nVale-refeição ou Alimentação pago por dia trabalhado no cartão Alelo;Vale-transporte desconto de 6% sob o benefício de acordo com a CCT;Plano de Saúde Cooparticipativo;Plano Odontológico;Seguro de Vida;Wellhub;Clube de Vantagens;Auxílio Creche (quando previsto em convenção ou acordo coletivo).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12799791",
-   "fonte": "Gupy",
-   "titulo": "Atendimento ao Cliente para Coleta de Dados - Campinas/GO (220h)",
-   "empresa": "Montreal | Tecnologia e Inovação",
-   "local": "Goiânia, Goiás",
-   "uf": "GO",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI3OTk3OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Como Atendimento ao Cliente para Coleta de Dados alocado através da Montreal, você fará parte de uma das melhores empresas de tecnologia para se trabalhar no Brasil!Em 1986, nossa trajetória iniciou com pessoas visionárias que assumiram um compromisso com a tecnologia e sua capacidade de transformar o mundo através dela. Aquele, seria apenas o começo de uma trajetória que levou uma pequena equipe de engenharia apaixonada por inovação a se tornar referência sólida no mercado brasileiro.Responsabilidades e atribuiçõesAtendimento ao público, recepcionando os clientes cidadãos que buscam os serviços de foto digital.Verificação dos dados pessoais do cliente cidadão no início do atendimento.Responsável pela coleta de foto, digitais, assinatura e digitalização de documentos.Orientação sobre as próximas etapas do processo ao cliente.Requisitos e qualificaçõesObrigatório possuir Ensino Médio Completo (será solicitado o diploma e/ou certificado);Possuir noções de informática;Desejável experiência com atendimento ao cliente.Informações adicionaisTipo de contratação: CLT, EfetivoHorário de trabalho: Atuação presencial de segunda à sexta das 08:00 às 17:00 horas e sábado das 08:00 as 13:00.Local de trabalho: \nAv. Anhanguera, 14404 - Capuava, Goiânia - GO, 74450-010\nVale-refeição ou Alimentação pago por dia trabalhado no cartão Alelo;Vale-transporte desconto de 6% sob o benefício de acordo com a CCT;Plano de Saúde Cooparticipativo;Plano Odontológico;Seguro de Vida;Wellhub;Clube de Vantagens;Auxílio Creche (quando previsto em convenção ou acordo coletivo).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12799719",
-   "fonte": "Gupy",
-   "titulo": "ANALISTA DE DADOS (INOVAÇÃO E MELHORIA)",
-   "empresa": "Tauste Supermercados",
-   "local": "Sorocaba, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://tauste.gupy.io/job/eyJqb2JJZCI6MTI3OTk3MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A nossa gente aqui no Tauste faz toda a DIFERENÇA!Se você gosta de trabalhar em equipe e em ambiente dinâmico e acolhedor que lhe proporcione aprendizado constante, venha trabalhar com a gente #FazendoADiferença.Responsabilidades e atribuiçõesExtrair, organizar, conferir e analisar dados de diferentes áreas da empresa;Apoiar a criação e a atualização de relatórios, indicadores e painéis no Power BI;Preparar análises para identificar desvios, tendências, oportunidades e possíveis causas;Apoiar o mapeamento de processos e a identificação de oportunidades de melhoria, automação e uso de novas tecnologias;Acompanhar projetos e planos de ação: responsáveis, prazos, pendências, riscos e resultados;Preparar pautas, apresentações, atas e relatórios de acompanhamento de reuniões;Manter atualizadas as informações dos projetos e cobrar retornos das áreas envolvidas com organização e comunicação profissional;Apoiar testes e validações de relatórios, processos e soluções propostas;Documentar regras, procedimentos, fluxos e resultados das iniciativas;Tratar dados e informações da empresa com confidencialidade e cuidado.Requisitos e qualificaçõesEnsino superior cursando ou concluído em Administração, Economia, Sistemas de Informação, Ciência de Dados ou áreas relacionadas;Excel em nível avançado, incluindo fórmulas, tabelas dinâmicas e tratamento de dados;Conhecimento de Power BI para atualização e construção de relatórios;Conhecimento básico ou intermediário de SQL para consultas e conferência de dados;Capacidade de organizar informações, identificar inconsistências e comunicar conclusões com clareza;Boa redação e domínio de apresentações em PowerPoint.Informações adicionaisBENEFÍCIOSVale-transporteVale alimentaçãoVale refeiçãoPPR (Programa de Participação nos Resultados)Plano OdontológicoAuxílio educaçãoConvênio com farmáciasDescontos em empresas parceiras",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12797524",
-   "fonte": "Gupy",
-   "titulo": "Engenheiro(a) de Dados Junior (Google Cloud)",
-   "empresa": "Leega Consultoria",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://leega.gupy.io/job/eyJqb2JJZCI6MTI3OTc1MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Leega é uma empresa focada no atendimento eficiente e inovador em seus clientes. Isso não poderia ser diferente com o nosso principal combustível: as pessoas! Nossa cultura é inspiradora e nossos valores estão presentes no dia a dia: ética e transparência, excelência de qualidade, trabalho em equipe, responsabilidade econômica, social e ambiental, relações humanas e credibilidade.Buscamos profissionais inovadores que sejam movidos por desafios e focados em resultados.Se você busca uma empresa dinâmica e parceira e que investe em seus colaboradores através de capacitação constante, a Leega é o lugar para você!>> A LEEGA É PARA TODOS, ficaremos muito felizes em ter você em nosso time. Venha fazer parte da nossa história e da construção do nosso futuro. Cadastre-se agora mesmo em nossas vagas!Responsabilidades e atribuições\nBuscamos um Engenheiro(a) de Dados Junior para atuar de forma presencial em um projeto estratégico de migração de plataforma de dados em uma instituição financeira de grande porte. O projeto é a migração de uma plataforma de dados de grande porte, hoje em Cloudera na AWS, para o Google Cloud, no modo lift and shift: cerca de 13 mil jobs Spark e PySpark, 2,5 PB de dados, streaming com CDC, centenas de modelos de Machine Learning e frameworks proprietários de ingestão e processamento, em 9 meses de migração por ondas mensais, seguidos de 3 meses de pós implantação. Principais responsabilidades Operar os aceleradores da Leega no dia a dia: conversão assistida por IA, regras da fábrica, testes de paridade e evidências. Conduzir a conversão e a implantação de jobs Spark e PySpark, SQL de Hive e Impala e fluxos de streaming no Google Cloud. Garantir a comparação automática entre legado e destino e conduzir o reprocessamento de ondas quando necessário. Resolver casos técnicos complexos e apoiar a adaptação dos frameworks proprietários do cliente.Definir e manter padrões de código, revisão em pares e esteiras de CI/CD (GitLab CI). Traduzir dúvidas de regra de negócio entre especialistas do cliente e os times de engenharia. Apoiar o Gerente de Projetos e o Scrum Master na estimativa, no planejamento das ondas e no acompanhamento do ritmo. \nRequisitos e qualificações\nRequisitos obrigatórios Mínimo de 2 anos de experiência em engenharia de dados.Experiência mínima de 1 anos com Google Cloud (Dataproc, BigQuery, Cloud Storage, Composer). Domínio de Spark e PySpark e de SQL avançado. Experiência com ecossistema Hadoop (Hive, Impala, HDFS), preferencialmente em Cloudera. Experiência em projetos de migração de dados ou de plataformas de dados. Experiência com versionamento e CI/CD (Git, GitLab CI ou similares). Ensino superior completo em Tecnologia, Engenharia ou áreas correlatas. Diferenciais Certificação Google Cloud Professional Data Engineer. Experiência com IA generativa aplicada a conversão ou geração de código. Experiência com Kafka, Flink e CDC. Experiência em instituições financeiras. Experiência com Apache Iceberg. Competências comportamentais Liderança técnica pelo exemplo, com disponibilidade para resolver os casos mais difíceis. Capacidade de organizar e priorizar o trabalho de vários times em paralelo. Comunicação clara entre negócio e engenharia. Senso de qualidade e de dono sobre o que vai para produção. Calma e foco para atuar em janelas de implantação e situações de pressão. INDISPENSÁVEL Conhecimento/Atuação em: Engenharia de dados com Spark no Google Cloud Liderança técnica de times Migração de dados Modelo de atuação 100% PRESENCIAL, em instituição financeira localizada na Av. Paulista - São Paulo. \nInformações adicionaisNa nossa empresa, você encontrará um ambiente colaborativo e um pacote de benefícios que visa o seu crescimento, saúde e qualidade de vida. Confira abaixo os benefícios que oferecemos:🏥 Convênio Médico Porto SeguroCuidado completo para você e sua família, com possibilidade de incluir cônjuge e filhos.🦷 Convênio Odontológico Porto SeguroProteção odontológica para você e seus dependentes.💰 Participação nos Lucros e Resultados (PLR)Reconhecimento pelo seu trabalho e contribuição para o sucesso da empresa.👶 Auxílio CrecheSuporte financeiro para que pais e mães cuidem dos pequenos com tranquilidade.🍽️ Vale Alimentação e Refeição AleloGarantindo refeições práticas e confortáveis no seu dia a dia.💻 Auxílio Home Office Incentivo para que você tenha um espaço de trabalho confortável em casa.📚 Parcerias com Instituições de EnsinoEducação ao seu alcance, com descontos e incentivos em cursos e graduações.🚀 Incentivo para Certificações, inclusive em CloudAvance sua carreira com certificações nas principais tecnologias como: GCP, Azure, AWS entre outras.🎁 Pontos LiveloAcumule pontos e use como preferir, com total liberdade de escolha.🏋️‍♂️ TotalPassIncentivo à saúde com planos de academia com desconto para colaboradores e familiares.﻿🧘‍♂️MindselfIncentivo à melhorar a qualidade de vida através de meditação e o Mindfulness.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12796853",
-   "fonte": "Gupy",
-   "titulo": "Cientista de Dados",
-   "empresa": "Grupo Marista",
-   "local": "Curitiba, Paraná",
-   "uf": "PR",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://pucpr.gupy.io/job/eyJqb2JJZCI6MTI3OTY4NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Diretoria de Negócios da PUCPR \nestá em busca de um profissional que deseje que seu dia a dia de trabalho seja repleto de significado e preenchido pelo propósito de fazer parte de uma missão que impacta positivamente a vida de quem mais precisa, por meio da educação e do cuidado com a saúde.Buscamos uma pessoa para atuar na análise de dados e no aprimoramento das estratégias de crescimento dos nossos produtos educacionais. Será responsável por identificar padrões de comportamento dos usuários, gerar insights para apoiar a retenção e validar estatisticamente os experimentos conduzidos pelos times de Growth. Também atuará de forma colaborativa na priorização do backlog de experimentos, contribuindo para decisões orientadas por dados e para a evolução contínua dos resultados do negócio.Que tal? Essa oportunidade combina com você?⚠️ Este link destina-se exclusivamente ao público externo.Responsabilidades e atribuiçõesAnalisar dados de comportamento do usuário para identificar\npadrões relacionados a retenção, conversão e churn.Validar a significância estatística dos testes A/B\nconduzidos pelo squad.Participar da cadência semanal de repriorização do backlog\nde eventos, junto ao Growth & Data Owner, usando o framework ICE.Propor novas hipóteses de experimentos com base em análises\nexploratórias.Construir modelos preditivos e análises de coorte para\napoiar decisões de produto e marketing.Comunicar insights de forma clara para as áreas de negócio.Requisitos e qualificaçõesO que você precisa ter:Graduação completa em Estatística, Matemática, Ciência da Computação\nou áreas correlatas;Domínio de SQL e Python, incluindo bibliotecas como pandas,\nnumpy e scipy;Conhecimento sólido de estatística aplicada e testes de\nhipótese;Experiência com análise de dados de comportamento de\nusuário.O que seria um diferencial:Experiência prévia em growth analytics;Conhecimento de Amplitude, GA4 ou outras ferramentas de\nproduct analytics;Experiência com modelos preditivos ou machine learning;Vivência em EdTech ou produtos digitais B2C.Informações adicionaisO que vai encontrar por aqui: Plano de Saúde Unimed: Com coparticipação, proporcionando cobertura médica e acesso a uma rede credenciada de qualidadePlano Odontológico OdontoPrev: Cobertura nacional, com desconto das mensalidades na folha de pagamentoIncentivo à Educação: Valorização do desenvolvimento profissional e pessoal dos colaboradores, com incentivos para especialização, extensão, idiomas e pós-graduação na PUCPRVale-refeição com desconto mensal de coparticipaçãoPrograma de Qualidade de VidaPrevidência PrivadaSeguro de VidaVale Transporte Estacionamento GratuitoWellhub (antigo Gympass): acesso a diversas academias com desconto das mensalidades na folha de pagamentoZenklub: Acesso a seções de teleatendimento com especialista em saúde mental, com isenção de duas consultas ao mêsPrograma Conte Comigo: Equipe multidisciplinar disponível para suporte social, orientação jurídica (exceto trabalhista), consultoria financeira e previdenciáriaClube de Vantagens: Parcerias com empresas de diversas áreas, oferecendo descontos especiais em serviços e produtosSalário: Nossa proposta salarial é construída com base em diversos fatores. Caso o valor já esteja definido para a vaga, ele será informado durante o processo seletivo.Horário: Segunda a sexta-feira, das 08h às 17h24Local: PUCPR – Campus CuritibaSe você deseja fazer parte de uma equipe que influencia o mundo de amanhã, queremos te conhecer. Junte-se a nós e #SejaMarista.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12796210",
-   "fonte": "Gupy",
-   "titulo": "Engenheiro de dados",
-   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-   "local": "Belo Horizonte, Minas Gerais",
-   "uf": "MG",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-28",
-   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI3OTYyMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Buscamos um(a) Engenheiro(a) de Dados para atuar em projetos estratégicos de negócios, tecnologia e dados de cliente do setor bancário, contribuindo para a construção, evolução e sustentação de soluções de integração, processamento e disponibilização de dados.O profissional será responsável por desenvolver pipelines de dados eficientes, escaláveis e seguros, garantindo a qualidade, integridade e disponibilidade das informações utilizadas pelas diferentes áreas de negócio.Além do conhecimento técnico, buscamos um profissional com perfil consultivo, boa comunicação e capacidade de interagir diretamente com stakeholders das áreas de negócio, compreendendo suas necessidades e traduzindo-as em soluções tecnológicas.A atuação ocorrerá em um ambiente dinâmico, com grande volume de informações, arquitetura distribuída e utilização de tecnologias modernas, especialmente no ecossistema AWS.\nResponsabilidades e atribuiçõesProjetar, desenvolver, implementar e manter pipelines de dados para extração, transformação, integração e disponibilização de informações.Desenvolver processos de ETL/ELT, garantindo eficiência, escalabilidade, rastreabilidade e qualidade dos dados.Atuar na integração de diferentes fontes de dados, incluindo bancos relacionais, APIs, arquivos estruturados e semiestruturados.Desenvolver scripts e aplicações utilizando Python e SQL, com foco em extração, tratamento, transformação e manipulação de dados.Construir e otimizar soluções de processamento de dados em ambientes cloud, preferencialmente AWS.Participar da definição e evolução de arquiteturas de dados, considerando Data Lakes, Data Warehouses e soluções analíticas.Implementar mecanismos de monitoramento, observabilidade e tratamento de falhas nos pipelines.Aplicar boas práticas de segurança, governança, qualidade e proteção de dados, considerando os requisitos do ambiente financeiro.Identificar oportunidades de automação e melhoria contínua nos processos de engenharia de dados.Realizar levantamento e análise de requisitos diretamente com áreas de negócio, compreendendo processos, necessidades e objetivos.Traduzir requisitos funcionais e necessidades de negócio em especificações técnicas e soluções de dados.Interagir com equipes de desenvolvimento, arquitetura, infraestrutura, segurança e analytics.Documentar soluções, fluxos de dados, regras de transformação e integrações desenvolvidas.Apoiar análises técnicas e funcionais para identificação de inconsistências e oportunidades de melhoria nos dados.\nRequisitos e qualificaçõesExperiência sólida em desenvolvimento utilizando Python para processamento, manipulação e integração de dados.Conhecimento avançado em SQL, incluindo consultas complexas, joins, procedures e otimização de queries.Experiência com bibliotecas Python para tratamento e processamento de dados, como Pandas e PySpark.Experiência com integração de dados por meio de APIs REST, arquivos JSON, CSV e formatos como Parquet.Experiência na construção e manutenção de pipelines ETL/ELT.Conhecimento em modelagem de dados relacional e dimensional.Experiência com bancos de dados relacionais e soluções de armazenamento analítico.Conhecimento de arquiteturas Data Lake e Data Warehouse.Experiência com processamento de grandes volumes de dados.Conhecimento em mecanismos de orquestração e agendamento de pipelines.Familiaridade com conceitos de qualidade, catalogação, linhagem e governança de dados.Experiência no levantamento de requisitos funcionais e técnicos junto a usuários e áreas de negócio.Capacidade de compreender processos de negócio e identificar necessidades relacionadas ao consumo e tratamento de dados.Habilidade para transformar demandas de negócio em soluções técnicas estruturadas.Experiência na documentação de requisitos, regras de negócio e fluxos de integração.Capacidade de conduzir reuniões técnicas e funcionais com diferentes stakeholders.\nDiferenciais técnicosApache Airflow para orquestração de pipelines. PySpark para processamento distribuído e manipulação de grandes volumes de dados. Python aplicado a engenharia e ciência de dados. Pandas e Numpy para manipulação e análise de dados. SQL avançado para consultas, modelagem e otimização. Experiência com AWS Cloud, incluindo: AWS Glue (ETL/ELT) Amazon Redshift (data warehouse) Consultas em dados armazenados no Amazon S3 Experiência com modelagem dimensional (fatos, dimensões, modelo estrela). Vivência com pipelines de dados e boas práticas de governança.DesejáveisExperiência no setor financeiroFamiliaridade com ferramentas de visualização (Power BI, Tableau, Looker). Conhecimento de versionamento (Git) e boas práticas de desenvolvimento. Noções de qualidade e catalogação de dados (Data Quality, Data Catalog).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-11T17:53:31+00:00",
    "ativa": false
   }
  ]

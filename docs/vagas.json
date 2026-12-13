@@ -1,10 +1,10 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-12T03:22:24+00:00",
+  "atualizado_em": "2026-12-13T02:00:06+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 589,
+    "brutas": 584,
     "erros": 0
    },
    "greenhouse": {
@@ -14,18 +14,18 @@
    },
    "lever": {
     "ok": true,
-    "brutas": 106,
+    "brutas": 108,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1505,
-  "aceitas_hoje": 55,
-  "novas_hoje": 7,
+  "brutas": 1502,
+  "aceitas_hoje": 54,
+  "novas_hoje": 0,
   "descartes": {
    "nível acima de júnior": 90,
-   "não é de dados": 890,
+   "não é de dados": 892,
    "nível estagio desativado": 13,
-   "antiga": 456,
+   "antiga": 452,
    "local/modalidade": 1
   }
  },
@@ -46,7 +46,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -65,7 +65,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -84,7 +84,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -103,7 +103,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -122,7 +122,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -141,7 +141,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -160,7 +160,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -179,7 +179,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -198,7 +198,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -217,7 +217,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -236,7 +236,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -255,7 +255,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -274,7 +274,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -293,7 +293,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -312,7 +312,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -331,7 +331,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -350,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -369,7 +369,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -388,7 +388,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -407,7 +407,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -426,7 +426,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -445,7 +445,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -464,7 +464,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -483,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -502,7 +502,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -521,7 +521,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -540,7 +540,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -559,7 +559,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -597,7 +597,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -616,7 +616,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -635,7 +635,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -654,7 +654,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -673,7 +673,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -692,7 +692,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -731,7 +731,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
    "ultima_vez": "2026-12-12T03:22:24+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12987263",
@@ -749,7 +749,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -768,7 +768,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -787,7 +787,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -806,7 +806,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -825,7 +825,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -844,7 +844,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -863,7 +863,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -882,7 +882,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -901,7 +901,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -958,7 +958,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -977,7 +977,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -996,7 +996,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -1034,7 +1034,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -1053,7 +1053,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -1072,7 +1072,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -1091,7 +1091,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -1110,7 +1110,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -1129,7 +1129,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -1148,7 +1148,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -1262,7 +1262,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-12T03:22:24+00:00",
+   "ultima_vez": "2026-12-13T02:00:06+00:00",
    "ativa": true
   },
   {
@@ -2767,25 +2767,6 @@
    "ativa": false
   },
   {
-   "id": "lever:ciandt:b8e80bdb-9cb8-4eb8-b0dc-50802ffc0ffa",
-   "fonte": "Lever",
-   "titulo": "[Job- 32659] Mid-Level Data Analytics (Power BI), Brazil",
-   "empresa": "CI&T",
-   "local": "Brazil",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "Homeoffice",
-   "publicada_em": "2026-11-11",
-   "link": "https://jobs.lever.co/ciandt/b8e80bdb-9cb8-4eb8-b0dc-50802ffc0ffa",
-   "descricao": "Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.\nCom 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy. \nSomos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e inovamos todos os dias.\nImportante: se você reside na Região Metropolitana de Campinas, sua presença nos escritórios da cidade será obrigatória, conforme a política de frequencia vigente.\n\n\nEstamos buscando uma pessoa Data Developer focada em integração e modelagem para construir e evoluir nosso data lake e camadas analíticas. Não é uma posição orientada a “big data”/streaming massivo, e sim a integrações sólidas, pipelines de transformação estáveis e organização de dados de mercado (histórico e distribuição) com boa governança e qualidade.\nResponsabilidades:Projetar, implementar e manter pipelines de dados ponta a ponta (ELT/ETL) com foco em confiabilidade, reprocessamento e custo-eficiência;\nOrquestrar cargas e rotinas usando Airflow (AWS) e funções serverless (AWS Lambda); apoiar deploys em EKS quando necessário;\nModelar dados no Snowflake (camadas bronze/prata/ouro) e desenvolver transformações no dbt (macros, tests, docs).\nConstruir integrações e serviços em Python com FastAPI para expor/consumir dados e automatizar processos.\nConsumir, normalizar e versionar dados de mercado (market data), com ênfase em histórico e distribuição (batch; pouco streaming);\nEscrever SQL de alto desempenho (tuning, particionamento/clustering no Snowflake, e em Postgres);\nUtilizar Pandas para tratamentos pontuais, validações e prototipação de transformações;\nGarantir qualidade (testes no dbt, data checks), observabilidade (logs/metrics/alerts), segurança (acessos, mascaramento) e documentação;\nColaborar com times de negócios, analytics e produtos para definir SLAs, contratos de dados e padrões de governança.\n\nRequisitos para este desafio:Sólida experiência com SQL (otimização de queries, modelagem relacional e analítica);\nExperiência prática com Snowflake (warehousing, roles, tasks, performance, custos) e dbt (models, tests, sources, exposures);\nExperiência construindo pipelines de dados em Airflow (DAGs, sensores, retries, SLA) e AWS Lambda;\nConhecimento de Postgres (ingestão, replicação/CDC básica ou manutenção, rotinas);\nVivência com Python para dados (Pandas) e desenvolvimento de APIs com FastAPI;\nPrática em ELT/ETL orientado a batches, versionamento em Git e CI/CD (deploy seguro de pipelines/modelos dbt);\nNoções de segurança e governança de dados (controle de acesso, linhagem, documentação, dados sensíveis).\nInglês técnico para leitura de documentação.\nDiferenciais:Experiência com EKS/Kubernetes para workloads de dados;\nIntegração de fontes de market data (provedores, formatos, rate limits, histórico, calendário);\nMonitoramento/observabilidade (prometheus/grafana/cloudwatch), data quality além do dbt (Great Expectations, Soda);\nPadrões de contrato de dados (pydantic/JSONSchema), e práticas de data contracts;\nPerformance em Snowflake (micro-particionamento, clustering, warehouses, query profile);\nCustos e FinOps em dados na AWS/Snowflake;\nExperiência com CDC (Debezium, DMS) e mensageria (SQS, SNS; Kafka apenas se necessário).\nStack e ambiente:Data platform: Snowflake, dbt\nOrquestração e Cloud: Airflow (AWS), AWS Lambda, EKS (quando aplicável);\nLinguagens e libs: Python, Pandas, FastAPI;\nBancos: Postgres, Snowflake;\nDev: Git, CI/CD (GitHub Actions/GitLab CI/CodeBuild), IaC (CloudFormation/Terraform é plus);\nObservabilidade: CloudWatch, (Grafana/Prometheus como plus).\n#LI-CB4\n",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-12T18:19:26+00:00",
-   "ultima_vez": "2026-11-12T18:19:26+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12825012",
    "fonte": "Gupy",
    "titulo": "Analista de Dados - TI",
@@ -3109,25 +3090,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12851408",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados",
-   "empresa": "Gradus",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-06",
-   "link": "https://gradus.gupy.io/job/eyJqb2JJZCI6MTI4NTE0MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Gradus é uma consultoria de gestão brasileira de grande prestígio nacional e internacional, com 30 anos de história, reconhecida pela qualidade de seus profissionais e pelo alto impacto que gera em seus clientes através das soluções analíticas que desenvolve. Como exemplo, nos últimos anos, recebemos 3 prêmios internacionais por soluções desenvolvidas por nosso time. Além disso, temos um plano de carreira acelerado e com foco na formação e capacitação de nossos colaboradores, oferecendo acesso a plataformas de aprendizado online, treinamentos presenciais e cursos de MBA patrocinados.Como analista de dados, você terá a oportunidade de desenvolver soluções de machine learning, otimização e simulação para grandes empresas do cenário nacional e internacional.Responsabilidades e atribuiçõesCompetências desejadas:Interesse em aprender com empresas de vários setores, em projetos de consultoriaCapacidade de traduzir problemas de negócio em problemas matemáticosTrabalho em equipe e bom relacionamento interpessoalRaciocínio lógico e capacidade analíticaRequisitos e qualificaçõesHabilidades desejadas:Conhecimento em ferramentas e de modelagem de dados (Python, R, Alteryx, AMPL, AnyLogic, Arena, etc)Conhecimento em ferramentas de ETL e DataViz (Excel, SQL, Tibco, Power BI, etc)Experiência com gestão de indicadores de negóciosExperiência na área de análise/ciência de dadosConsistente habilidade analítica e de resolução de problemasInformações adicionaisRemuneração e benefícios:Salário competitivo, pareado com os de consultoria de gestãoVale refeiçãoBônus anuais por performancePlano de Saúde e OdontológicoTreinamentos e eventos",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-07T16:26:35+00:00",
-   "ultima_vez": "2026-11-12T18:19:26+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12850874",
    "fonte": "Gupy",
    "titulo": "DBA | Administrador de Banco de Dados",
@@ -3239,25 +3201,6 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-06T17:29:18+00:00",
    "ultima_vez": "2026-11-19T18:59:01+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12842141",
-   "fonte": "Gupy",
-   "titulo": "MOTIVA | ASSISTENTE ADMINISTRATIVO FACILITIES (DADOS E INDICADORES)",
-   "empresa": "Motiva",
-   "local": "Jundiaí, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-05",
-   "link": "https://motiva.gupy.io/job/eyJqb2JJZCI6MTI4NDIxNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Quer mover a sua carreira na Motiva? A Motiva é o lugar certo para o seu talento, na qual você pode escolher o caminho que deseja seguir juntamente com uma empresa que promove a melhoria da qualidade de vida das pessoas por meio da mobilidade. Nos comprometemos em construir uma cultura cada vez mais diversa e valorizamos a inclusão de todas as pessoas independente de cor, etnia, religião, idade, identidade de gênero, orientação sexual ou deficiência, promovendo um ambiente inclusivo e com equidade de oportunidades.Responsabilidades e atribuições\nApoiar as rotinas administrativas da área, incluindo: organização de documentos e arquivos, acompanhamento de solicitações e chamados e tendimento a fornecedores e áreas internas.Manter planilhas e controles em Excel, garantindo: informações organizadas e atualizadas, uso de fórmulas, filtros e tabelas dinâmicas e padronização dos controles da área.Elaborar e atualizar relatórios e painéis em Power BI, promovendo: acompanhamento dos indicadores da área e informações claras para a tomada de decisão.Apoiar a automação de tarefas repetitivas com Power Automate.Elaborar documentos e apresentações em Word e PowerPoint.Apoiar o registro e a consulta de informações nos sistemas da empresa.Contribuir com a melhoria contínua dos processos da área, propondo formas de simplificar as rotinas e padronização de documentos e controles. \nRequisitos e qualificações\n✅ Ensino Médio Completo.\n✅ Conhecimento do Pacote Office, com Excel intermediário (fórmulas, filtros e tabelas dinâmicas).\n✅ Vivência em rotinas administrativas. \n✅ Desejável conhecimento emPower BI, Power Automate, SharePoint e SAP. \n✅ Disponibilidade para atuar em Jundiaí/SP.\nInformações adicionaisAo entrar para o nosso time integrado, você fará parte de uma empresa presente em 13 estados do país e que movimenta milhares de pessoas diariamente ao oferecer mobilidade de forma íntegra e que gera impacto positivo na sociedade. Aqui, você encontrará diversos benefícios para apoiar o seu desenvolvimento e dar mais movimento para a sua carreira.Confira os benefícios que oferecemos:🩺 Assistência Médica-Hospitalar;🦷 Assistência Odontológica;🤝 Seguro de Vida;🍝 Vale Refeição ou Alimentação;🚇 Vale Transporte ou Estacionamento no local;☂️Previdência Privada;🫄Licença Estendida: maternidade 180 dias e paternidade 20 dias;👶 Auxílio Creche;💪 Wellhub (Gympass);🎂 Day off aniversário (Folga);📈 PLR (Participação nos lucros ou resultados);⏰ Política de flexibilidade na jornada de trabalho, e muito mais!Quer melhorar a vida das pessoas através da mobilidade e contribuir para chegarmos ainda mais longe? Então, traga o seu talento para a Motiva.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-05T18:00:43+00:00",
-   "ultima_vez": "2026-11-12T18:19:26+00:00",
    "ativa": false
   },
   {
@@ -3980,120 +3923,6 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-04T20:49:57+00:00",
    "ultima_vez": "2026-11-13T17:44:03+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12809531",
-   "fonte": "Gupy",
-   "titulo": "ANALISTA DE AUTOMAÇÃO DE DADOS",
-   "empresa": "ORGANIZACAO EDUCACIONAL FARIAS BRITO LTDA",
-   "local": "Fortaleza, Ceará",
-   "uf": "CE",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-29",
-   "link": "https://fariasbrito.gupy.io/job/eyJqb2JJZCI6MTI4MDk1MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Organização Educacional Farias Brito, com 90 anos de história no setor de educação, está à procura de um profissional para atuar na área de tecnologia, com foco em automação de processos, integração de sistemas e apoio ao desenvolvimento de soluções internas.O profissional contratado fará parte de um time que busca eficiência, inovação e redução de tarefas manuais através do uso de Python, banco de dados, n8n e ferramentas no-code/low-code.Responsabilidades e atribuiçõesDesenvolver e manter scripts e automações em Python;Criar e gerenciar fluxos de automação no n8n;Integrar sistemas internos e externos via APIs e Webhooks;Trabalhar com banco de dados relacionais, realizando consultas, ajustes e análises;Apoiar a criação de soluções usando ferramentas no-code e low-code;Automatizar processos manuais de áreas internas (TI, recursos humanos, administrativo, financeiro, etc.);Documentar processos, fluxos e soluções desenvolvidas;Atuar junto ao time na melhoria contínua de sistemas e processos.Requisitos e qualificaçõesConhecimento intermediário em Python;Experiência com banco de dados (MySQL, PostgreSQL, SQL Server ou similares);Conhecimento prático em n8n ou ferramentas similares de automação;Noções de APIs REST, JSON e integrações;Familiaridade com ferramentas no-code e low-code.Diferenciais:Experiência com Power Automate e Power apps;Conhecimento em Cloud (Azure);Noções de versionamento (Git).Informações adicionaisOferecemos:Plano de saúde;Plano odontológico;Convênio com o Sesc;Incentivo educação;Oportunidade de trabalhar em uma instituição renomada e em constante crescimento;Valorização da inovação e incentivo ao desenvolvimento contínuo.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-12T18:19:26+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12808913",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados - Foco em Ativos e Passivos - Sede Administrativa Rondonópolis/MT",
-   "empresa": "Sicredi",
-   "local": "Rondonópolis, Mato Grosso",
-   "uf": "MT",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-29",
-   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI4MDg5MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Faça parte de uma cooperativa que valoriza a análise de dados, a gestão financeira e a construção de estratégias sustentáveis para o crescimento do negócio. Buscamos um profissional analítico, com visão sistêmica e interesse pelo mercado financeiro para atuar na gestão de ativos, passivos, liquidez e capital da instituição.Responsabilidades e atribuiçõesRealizar análises e estudos relacionados à gestão de liquidez, ativos e passivos da cooperativa;Monitorar indicadores financeiros, rentabilidade, exposição a riscos e exigências de capital;Apoiar a elaboração de projeções, cenários e recomendações para tomada de decisão;Desenvolver e acompanhar relatórios gerenciais e dashboards financeiros;Analisar dados financeiros complexos, identificando riscos, oportunidades e tendências;Acompanhar a evolução de indicadores de liquidez, capital e rentabilidade;Contribuir para o planejamento financeiro de curto, médio e longo prazo;Atuar de forma integrada com áreas como Planejamento Estratégico, Financeiro, Crédito, Captação e Controles Internos;Garantir a qualidade, consistência e confiabilidade dos dados utilizados nas análisesRequisitos e qualificaçõesGraduação completa/andamento em Administração, Economia, Finanças, Ciência de Dados ou áreas afins;Desejável vivência com análise financeira, gestão de riscos, tesouraria ou atividades correlatas;Habilidade em análise e tratamento de dados;Conhecimento em indicadores financeiros, modelos financeiros e regulamentação bancária;Perfil analítico, proativo e com facilidade para atuar de forma colaborativa com diferentes áreasInformações adicionaisNosso pacote de benefícios inclui:💲Remuneração Fixa compatível com o cargo e experiência exigida;💹 Programa de Participação nos Resultados;🍽 Vale Alimentação/Refeição;🩺 Plano de Saúde Unimed para colaborador e cônjuge e filhos;🦷Plano Odontológico para colaborador e cônjuge e filhos;🚌 Vale Transporte;📚 Auxílio Educação conforme política interna;👴 Previdência Privada de até 10% (você contribui com mesmo %);🏋️‍♂️ Apoio à Atividade Física | Wellhub (Gympass);💻 Plataforma de Treinamentos - Sicredi Aprende, com diversos cursos;🥗 Telemedicina | Nutrição | Psicologia | Subsídio Medicamento;🧒 Auxílio Creche/Babá;🔐 Seguro de vida;💚 Benefício Sempre Bem (Apoio e orientação Psicológica, Jurídica e Financeira);👩‍⚕️Zenklub.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-12T18:19:26+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12799752",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados Operacionais - Corporativo",
-   "empresa": "Expresso São Miguel",
-   "local": "Chapecó, Santa Catarina",
-   "uf": "SC",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-29",
-   "link": "https://sejaesm.gupy.io/job/eyJqb2JJZCI6MTI3OTk3NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Analisar e interpretar dados operacionais provenientes de diversas fontes, estruturando critérios com base nas regras de negócio e utilizando ferramentas de Business Intelligence para transformá-los em relatórios e análises que apoiem a tomada de decisões operacionais e estratégicas, contribuindo para o alcance das metas e objetivos organizacionais.Responsabilidades e atribuiçõesDesenvolver painéis analíticos e dashboards básicos por meio de ferramentas de Business Intelligence, consolidando dados de fontes internas e externas para apoiar a tomada de decisão;Desenvolver relatórios e apresentações com a marca da empresa, elaborando e diagramando os conteúdos, aplicando a linguagem e solução visual adequada ao público-alvo e ao objetivo da área demandante, prezando pela imagem da marca e seguindo a Política de Comunicação;Recomendar e apoiar na definição das rotinas da torre de controle, com base em relatórios, indicadores e pontos de controle estratégicos;Atuar em conjunto com lideranças operacionais para entender as necessidades do negócio, orientar análises e propor indicadores que estejam alinhados aos desafios da operação;Realizar análises comparativas e históricas, identificando desvios, causas e oportunidades de melhoria nos processos logísticos e operacionais;Apoiar a padronização de indicadores, metodologias de medição e critérios de desempenho, reforçando a cultura de dados e a gestão à vista;Apoiar na documentação técnica e manuais de uso dos dashboards e indicadores, promovendo autonomia dos usuários;Participar de projetos de melhoria contínua, utilizando evidências analíticas para embasar decisões relacionadas a processos, layout, alocação de recursos ou fluxos de trabalho;Dar suporte às áreas da diretoria na elaboração de comunicados, garantindo os padrões pré-estabelecido e aprovação da área responsável para assegurar o correto fluxo de informação dentro da empresa;Contribuir com treinamentos e suporte aos times de campo e gestores, garantindo entendimento e correta aplicação dos indicadores, relatórios e pontos de controle;Trabalhar em parceria com áreas corporativas e operacionais, atuando como ponto focal de inteligência de dados para o controle e planejamento operacional;Reportar aos líderes diretos e/ou indiretos sobre o andamento dos projetos, processos e planos de ação da área, bem como sobre desafios e necessidades que impactem os resultados e a sustentabilidade do negócio;Disseminar as atualizações das políticas, processos e demais orientações, vindas do corporativo e diretoria da empresa;Manter-se atualizado em relação às tendências de metodologias e inovações tecnológicas de sua área de atuação e das necessidades do setor;Atender e respeitar procedimentos padrões e de segurança do trabalho na empresa e nos estabelecimentos terceiros (clientes);Requisitos e qualificaçõesExperiência em análise de dados, projetos, operações e/ou logística;Superior completo em Administração, logística e/ou áreas afins.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-12T18:19:26+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12776734",
-   "fonte": "Gupy",
-   "titulo": "Engenheiro de Dados PL/SR",
-   "empresa": "Grupo SysMap",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "Autônomo",
-   "publicada_em": "2026-10-29",
-   "link": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI3NzY3MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Você é movido(a) por tecnologia, dados e inovação? 🚀Na Triggo.ai, transformamos desafios complexos em soluções inteligentes. Somos uma empresa brasileira focada em Analytics, IA e transformação digital, ajudando organizações a tomar decisões mais estratégicas e gerar impacto real nos negócios.Trabalhamos com diferentes setores do mercado, sempre combinando tecnologia de ponta, visão de negócio e execução ágil.Se você quer construir soluções que fazem a diferença e crescer junto com um time de alta performance, seu lugar pode ser aqui.👉 Vem para a Triggo.ai e construa o futuro com a gente.Responsabilidades e atribuiçõesAtuar na estruturação e evolução de ambientes de Data Lake, garantindo escalabilidade e governança dos dados;Projetar e construir data warehouses modernos e modulares, preparados para crescimento e alta performance;Desenvolver data schemas e arquiteturas resilientes, seguindo boas práticas de engenharia de dados;Definir e evoluir a arquitetura de dados, garantindo ambientes confiáveis, escaláveis e bem estruturados;Realizar análises exploratórias e apoiar o desenvolvimento de modelos preditivos;Participar da construção de mecanismos e processos de recomendação baseados em dados;Apoiar squads de negócio com dados estruturados, confiáveis e prontos para gerar valor;Colaborar ativamente com o time para resolver problemas complexos e transformar dados em decisões.Requisitos e qualificaçõesExperiência com desenvolvimento de arquitetura ETLs;Conhecimentos em arquiteturas de melhorias de perfomance e operação de dados;Conhecimento prático de gestão e operacional e o relacional;Conhecimento prático de linguagens de programação e algoritmos (Python, Tensorflow);Conhecimentos e experiência desenvolvimento do dado e operacional e integrações e operações de Docker e/ou Kubernetes;Diferencial : Certificações Databricks;Graduação em áreas de TI ou similares.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-12T18:19:26+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12804320",
-   "fonte": "Gupy",
-   "titulo": "Analista de Pricing Jr (Dados) B2B | Vaga afirmativa para pessoas com deficiência - PCD",
-   "empresa": "Vibra Energia",
-   "local": "Rio de Janeiro, Rio de Janeiro",
-   "uf": "RJ",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-29",
-   "link": "https://vibraenergia.gupy.io/job/eyJqb2JJZCI6MTI4MDQzMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Buscamos um(a) Analista de Pricing Jr - PCD com forte perfil analítico e orientação a dados, que irá transformar grandes volumes de informações comerciais e de mercado em análises, indicadores e insights para apoiar a tomada de decisão. Buscamos principalmente uma pessoa com boa capacidade analítica, raciocínio lógico, domínio de dados e interesse em compreender o negócio.Responsabilidades e atribuiçõesAnalisar grandes volumes de dados comerciais, identificando tendências, desvios, oportunidades e insights para o negócio;Construir, acompanhar e analisar indicadores de performance e KPIs, apoiando a tomada de decisão;Desenvolver e evoluir dashboards e relatórios gerenciais, realizando tratamento e exploração de dados;Apoiar iniciativas de automação de processos e rotinas de dados;Trabalhar com dados provenientes de diferentes fontes e ambientes;Realizar análises de performance comercial, volume, margem, custos, market share, positivação e portfólio;Transformar análises técnicas em informações claras e acionáveis para as áreas de negócio.Requisitos e qualificaçõesEnsino Superior completo em Engenharia, Economia, Administração, Estatística, Ciência de Dados, Sistemas de Informação, Ciências Contábeis ou áreas correlatas;Forte capacidade analítica e raciocínio lógico;Desejável conhecimento em Python, Power Automate, Azure e/ou GCP;Desejável conhecimento em Tableau ou Power BI (incluindo construção de dashboards e análise de indicadores);Boa capacidade para trabalhar com bases de dados, indicadores e informações de diferentes fontes;Capacidade de transformar dados em insights e recomendações para o negócio;Boa comunicação e relacionamento interpessoal para interação com diferentes áreas e equipes multidisciplinares;Perfil curioso e interessado em aprender sobre Pricing e dinâmica comercial.Informações adicionaisConheça nossos benefícios...Assistência Médica e OdontológicaPlano de previdência complementarLicença-maternidade de 180 diasLicença-paternidade de 20 dias consecutivosDisponibilização da Plataforma de Bem Estar, com atividades voltadas para o corpo e a menteBenefícios educacionais para filhos, da creche ao ensino médio (reembolso com despesas escolares)E para o desenvolvimento de nossas equipes...Plataforma de Aprendizagem: Trilha dos valores vibra e curadoria renomada com mais de 200 opções de cursos disponíveis para acesso a qualquer tempo.Recrutamento Interno: Divulgação das vagas disponíveis em todo Brasil, incentivando a mobilidade interna.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-12T18:19:26+00:00",
-   "ativa": false
-  },
-  {
-   "id": "lever:ciandt:58dce197-882e-454f-8771-2fcc214542ea",
-   "fonte": "Lever",
-   "titulo": "[Job-32426] Data Architect  (Databricks), Brazil",
-   "empresa": "CI&T",
-   "local": "Brazil",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "Homeoffice",
-   "publicada_em": "2026-10-29",
-   "link": "https://jobs.lever.co/ciandt/58dce197-882e-454f-8771-2fcc214542ea",
-   "descricao": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nWe are looking for a Data Architect with strong AWS expertise to drive the strategy, development, and execution of our enterprise data platforms and analytics products. In this role, you will bridge the gap between business stakeholders, data engineers, and data science teams to transform raw data assets into scalable, high-value data products. You will leverage cloud-native AWS services to manage the product lifecycle from discovery to rollout, ensuring high data quality, governance, and business impact.\nResponsibilities:\nTarget architecture: Defines the target data architecture on AWS for the migration from Databricks, by documenting design decisions, patterns and trade-offs.\nMigration planning: Plans the migration by assessing existing data assets, dependencies and risks, and sequencing the work in manageable stages.\nLakehouse and storage design: Designs table, Delta Lake and storage layouts for the new environment, including the refactoring of storage paths.\nTechnical leadership: Guides three data developers by setting engineering standards, reviewing solutions and removing technical blockers.\nValidation: Defines how migrated data is validated by reconciling it against the source with SQL-based checks.\nData consumption: Ensures analysts and business users can query and visualize migrated data, keeping existing reports and analyses working.\nGovernance and quality: Partners with security and data governance teams to apply access control, privacy, lineage and data quality standards.\nStakeholder communication: Explains technical decisions, risks and progress to client technical and business stakeholders in clear, concise language.\nRequirements:\nHands-on experience with Databricks, including Delta Lake.\nExperience designing and executing data migrations between platforms.\nSolid knowledge of AWS data services and cloud-native data architecture patterns, such as data lake and lakehouse.\nExperience specifically managing data platforms, ETL pipelines, or analytics products.\nAgile & Delivery: Strong experience leading cross-functional squads using Scrum/Kanban, backlog management tools (Jira, Linear), and defining clear user stories.\nData Skills: Proficiency in SQL and data visualization tools, with the ability to query data directly to validate product performance and metrics.\nBusiness Acumen: Demonstrated track record of converting complex technical requirements into actionable business outcomes and executive-ready communications.\nNice to Have:\nDatabricks Certified Consultant (Associate/Professional); DBR to EMR on AWS migration experience\nAWS Certified Data Engineer – Associate or AWS Certified Cloud Practitioner\nCertified Scrum Product Owner (CSPO) or Pragmatic Institute Certification\n \n \n \n#LI-LO1\n\n",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-12T18:19:26+00:00",
    "ativa": false
   }
  ]

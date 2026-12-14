@@ -1,10 +1,10 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-13T02:00:06+00:00",
+  "atualizado_em": "2026-12-14T01:54:22+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 584,
+    "brutas": 571,
     "erros": 0
    },
    "greenhouse": {
@@ -14,18 +14,18 @@
    },
    "lever": {
     "ok": true,
-    "brutas": 108,
+    "brutas": 109,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1502,
+  "brutas": 1490,
   "aceitas_hoje": 54,
   "novas_hoje": 0,
   "descartes": {
-   "nível acima de júnior": 90,
-   "não é de dados": 892,
+   "nível acima de júnior": 87,
+   "não é de dados": 893,
    "nível estagio desativado": 13,
-   "antiga": 452,
+   "antiga": 442,
    "local/modalidade": 1
   }
  },
@@ -46,7 +46,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -65,7 +65,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -84,7 +84,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -103,7 +103,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -122,7 +122,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -141,7 +141,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -160,7 +160,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -179,7 +179,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -198,7 +198,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -217,7 +217,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -236,7 +236,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -255,7 +255,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -274,7 +274,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -293,7 +293,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -312,7 +312,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -331,7 +331,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -350,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -369,7 +369,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -388,7 +388,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -407,7 +407,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -426,7 +426,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -445,7 +445,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -464,7 +464,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -483,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -502,7 +502,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -521,7 +521,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -540,7 +540,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -559,7 +559,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -597,7 +597,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -616,7 +616,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -635,7 +635,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -654,7 +654,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -673,7 +673,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -692,7 +692,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -749,7 +749,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -768,7 +768,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -787,7 +787,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -806,7 +806,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -825,7 +825,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -844,7 +844,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -863,7 +863,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -882,7 +882,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -901,7 +901,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -958,7 +958,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -977,7 +977,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -996,7 +996,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -1034,7 +1034,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -1053,7 +1053,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -1072,7 +1072,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -1091,7 +1091,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -1110,7 +1110,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -1129,7 +1129,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -1148,7 +1148,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -1262,7 +1262,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
-   "ultima_vez": "2026-12-13T02:00:06+00:00",
+   "ultima_vez": "2026-12-14T01:54:22+00:00",
    "ativa": true
   },
   {
@@ -3809,120 +3809,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-04T20:49:57+00:00",
    "ultima_vez": "2026-11-16T20:29:01+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12791611",
-   "fonte": "Gupy",
-   "titulo": "Cientista de Dados (Sustentação de Modelos)",
-   "empresa": "Stefanini Group",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-30",
-   "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI3OTE2MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!Atuação 100% remoto#LI-JS2\nResponsabilidades e atribuiçõesGarantir a sustentação, manutenção e evolução contínua de modelos de Machine Learning e Deep Learning já publicados em produção.Identificar, diagnosticar e solucionar problemas/incidentes técnicos do dia a dia relacionados a desempenho, deriva de dados (data drift) e falhas nos modelos.Aplicar técnicas avançadas de Visão Computacional na análise e tratamento de dados visuais.Escrever e manter códigos limpos, performáticos e bem documentados, garantindo aderência às boas práticas e PEPs do ecossistema Python.Trabalhar em colaboração com os times de infraestrutura e engenharia de dados para manter a estabilidade dos pipelines operacionais.\nRequisitos e qualificações\nFormação Acadêmica: Superior Completo em Ciência da Computação, Análise e Desenvolvimento de Sistemas, Engenharia da Computação, Matemática, Física, Estatística ou áreas correlatas.Experiência Comprovada: Ter atuado em projetos anteriores como Cientista de Dados, participando ativamente do ciclo completo (de ponta a ponta) de construção e publicação de modelos em produção.Domínio Técnico:Conhecimento sólido em Python e controle de versão com Git.Experiência prática em Machine Learning e Deep Learning.Vivência sólida em projetos utilizando Visão Computacional.Conhecimento das principais bibliotecas de ML/DL e aderência às PEPs de Python.\nInformações adicionais🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melhores estabelecimentos;🛫 Clube de viagens;🐶 Convênio para pets.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-13T17:44:03+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12786659",
-   "fonte": "Gupy",
-   "titulo": "OPERADOR PROCESSAMENTO DE DADOS",
-   "empresa": "Barcelos",
-   "local": "São Gonçalo, Rio de Janeiro",
-   "uf": "RJ",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-30",
-   "link": "https://barcelos.gupy.io/job/eyJqb2JJZCI6MTI3ODY2NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "VAGA OPERADOR DE PROCESSAMENTO DE DADOS",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-13T17:44:03+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12811829",
-   "fonte": "Gupy",
-   "titulo": "Analista de Marketing Ops e Dados",
-   "empresa": "Ipê Digital",
-   "local": "Uberlândia, Minas Gerais",
-   "uf": "MG",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-30",
-   "link": "https://ipedigital.gupy.io/job/eyJqb2JJZCI6MTI4MTE4MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Somos a Ipê Digital, uma empresa de tecnologia especializada em soluções para óticas. Nosso propósito é ajudar empreendedores a superar desafios e alcançar o sucesso por meio do conhecimento e da tecnologia.Estamos buscando uma pessoa para estruturar e operar o funil de marketing com base em dados, transformando a jornada do lead em um processo medido, previsível e conectado ao time comercial.Essa pessoa terá um papel importante em entender onde o lead trava, criar caminhos de conversão e entregar oportunidades qualificadas para vendas. Buscamos alguém com visão sistêmica, rigor com métricas e capacidade de transformar dados em decisões.Se você gosta de dados, de processos bem definidos e quer construir a operação de marketing de uma empresa SaaS B2B em crescimento, essa oportunidade pode ser para você! 🚀\nResponsabilidades e atribuiçõesDesenhar e documentar o funil de marketing de ponta a ponta, com estágios e critérios de passagem.Construir, junto com a liderança, a definição de lead qualificado (MQL e SQL) e acompanhar o SLA entre Marketing e Vendas.Criar fluxos de nutrição, segmentação, lead scoring e automações de roteamento, em conjunto com o time de conteúdo.Criar caminhos de conversão por meio de landing pages, e-mail marketing e campanhas por canal.Construir e manter dashboards que substituam análises manuais e apoiem a tomada de decisão.Garantir a qualidade da base de leads: deduplicação, padronização de campos e governança de preenchimento.Diagnosticar onde o funil perde conversão, propor correções e conduzir ciclos de experimentação.\nRequisitos e qualificaçõesExperiência com funil de marketing e análise de dados (leads, MQL, SQL e oportunidades).Domínio de automação de marketing (RD Station ou similar).Conhecimento de Google Tag Manager, UTMs e eventos de conversão.Planilhas avançadas e dashboards em BI (Looker Studio, Power BI ou similar).Visão sistêmica e decisões baseadas em dados.Autonomia, organização e atenção a processos.Boa comunicação para atuar em conjunto com marketing e vendas.Residir em Uberlândia/MG.\nInformações adicionais💳 Vale Alimentação – Cartão Flash🩺 Plano Médico🦷 Plano Odontológico👶 Auxílio Creche🥳 Day Off no mês do aniversário💻 Auxílio Home Office🚌 Reembolso do vale transporte para os dias presenciais🕒 Formato de Trabalho: Híbrido (três dias presenciais e dois remotos)⏰ Horário: Segunda a sexta-feira, das 09h às 18h",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-13T17:44:03+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12809375",
-   "fonte": "Gupy",
-   "titulo": "Data Engineer",
-   "empresa": "BIOSPHERA.NTWK",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "PJ",
-   "publicada_em": "2026-10-30",
-   "link": "https://biosphera.gupy.io/job/eyJqb2JJZCI6MTI4MDkzNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Disponibilizar dados confiáveis, segregados, rastreáveis e economicamente sustentáveis para a plataforma, os agentes e a mensuração de valor.Responsabilidades e atribuições● Construir e operar ingestão, transformação, armazenamento, indexação e serving de dados estruturados e não estruturados.● Definir qualidade, catálogo, linhagem, contratos, retenção, exclusão e ownership de dados.● Garantir segregação por empresa e aplicação de permissões em bases, vetores, arquivos, chunks e logs.● Preparar pipelines para RAG, telemetria, analytics e dashboards de valor.● Monitorar frescor, completude, duplicidade, falhas, custo e performance dos pipelines.● Apoiar integrações e migrações, documentando dependências e regras de negócio.Entregas esperadas● Pipelines e modelos de dados versionados e observáveis.● Catálogo, dicionário, linhagem e regras de qualidade e acesso. ● Bases prontas para RAG, produto e mensuração, com testes de isolamento.Requisitos e qualificações● Experiência em engenharia de dados, SQL, Python, APIs e serviços cloud.● Domínio de modelagem, ETL/ELT, data quality, orquestração e observabilidade.● Conhecimento de dados não estruturados, vetores e padrões de segurança e privacidade.● Capacidade de entender regras de negócio e transformá-las em contratos de dados.Diferenciais● Experiência com RAG, vector databases, streaming ou produtos analíticos.● Conhecimento de LGPD, data governance e FinOps de dados.Indicadores de sucesso● SLA de frescor, disponibilidade e qualidade dos dados.● Incidentes de acesso indevido ou mistura entre tenants igual a zero.● Custo e tempo de processamento por pipeline e por caso de uso.Interfaces principais: Solution Architect, AI Specialists, Integration, Value Analyst, DevOps e donos de dados dos biomas.\nInformações adicionaisBenefícios:● Restaurante Bbistrô (no local - Almoço e café da tarde) e Ticket Flash no valor de R$ 50,00 ao dia para o dia home office● Plano de saúde (SulAmerica) - Categoria Especial 100 (com coparticipação). No caso de inclusão de dependentes (cônjuge e filhos), o desconto é integral;● Plano odontológico – opcional;● Seguro de Vida (SulAmerica)● Total Pass (qualidade de vida e saúde)● Day Off de aniversário;● 13° Nota● Férias remuneradas após 1 ano de contrato",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-13T17:44:03+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12806372",
-   "fonte": "Gupy",
-   "titulo": "BI - ANALISTA DE CUSTOMER SERVICE JR",
-   "empresa": "Brasal",
-   "local": "Goiânia, Goiás",
-   "uf": "GO",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-30",
-   "link": "https://brasal.gupy.io/job/eyJqb2JJZCI6MTI4MDYzNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Brasal Incorporações, empresa renomada por suas construções de empreendimentos de alto padrão, está em busca de profissionais qualificados para integrar sua equipe.Não construímos apenas edifícios; criamos espaços que transformam vidas! Somos uma equipe apaixonada, inovadora e comprometida com a qualidade e a sustentabilidade. Se você é um profissional que acredita que cada projeto é uma nova oportunidade de fazer a diferença, queremos você no nosso time!Junte-se a nossa equipe! Candidate-se agora mesmo. Responsabilidades e atribuiçõesRealizar atendimento aos clientes por meio dos canais presencial, telefone, WhatsApp e e-mail, garantindo uma comunicação cordial, clara e resolutiva.Prestar esclarecimentos sobre produtos, contratos, procedimentos e etapas da jornada do cliente, buscando solucionar as demandas com agilidade e segurança nas informações.Conduzir os processos de cessão de direitos e elaboração de aditivos contratuais para inclusão ou exclusão de proponentes, conforme os procedimentos e as diretrizes estabelecidas pela empresa.Realizar o agendamento e o acompanhamento das visitas às obras e das vistorias das unidades, mantendo os clientes informados sobre as orientações e os procedimentos necessários.Registrar e acompanhar as solicitações dos clientes nos sistemas internos, garantindo a atualização das informações e o histórico dos atendimentos.Acompanhar as demandas sob sua responsabilidade até a conclusão, realizando os encaminhamentos necessários e mantendo o cliente informado sobre o andamento.\nRequisitos e qualificaçõesQualificações Essenciais\nEnsino superior completo em Administração, Gestão Comercial, Comunicação ou áreas correlatas.Experiência prévia com atendimento ao cliente, preferencialmente em canais presenciais e digitais.Boa comunicação verbal e escrita, com capacidade de transmitir informações de forma clara, cordial e objetiva.Organização e atenção aos detalhes para controle de documentos, registros e acompanhamento de solicitações.Conhecimento básico do Pacote Office, especialmente Excel, Word e Outlook.Facilidade para utilizar sistemas informatizados e aprender novos processos e ferramentas.Perfil proativo, com iniciativa para buscar informações, solucionar problemas e acompanhar as demandas sob sua responsabilidade.Capacidade de trabalhar em equipe e de lidar com diferentes perfis de clientes, mantendo postura profissional diante de situações desafiadoras.\nDiferenciais:Certificações ou cursos complementares relacionados à área de atuação;Familiaridade com sistemas de gestão de relacionamento com o cliente (CRM);Experiência prévia em construção civil de alto padrão.Informações adicionais🚌 Vale Transporte;💳 Vale Alimentação;❤️ Seguro de Vida;🏥 Plano de Saúde;🥼 Assistência Médica e Odontológica;🥳 Folga de Aniversário;\n🏋️ Wellhub;\n📚 Parcerias Educacionais;🥤 Descontos em Produtos (Loja Conceito).",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-13T17:44:03+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12817316",
-   "fonte": "Gupy",
-   "titulo": "Analista de Remuneração Variável e People Analytics Júnior",
-   "empresa": "Grupo Sinosserra",
-   "local": "Porto Alegre, Rio Grande do Sul",
-   "uf": "RS",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-10-30",
-   "link": "https://gruposinosserra.gupy.io/job/eyJqb2JJZCI6MTI4MTczMTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Estamos em busca de um(a) Analista de Remuneração Júnior\npara atuar no suporte e desenvolvimento de processos relacionados à remuneração\nvariável.\nSe você possui perfil analítico, afinidade com números,\nexperiência com ferramentas de BI e gosta de transformar dados em informações\nque apoiem a tomada de decisão, essa oportunidade pode ser para você.\nResponsabilidades e atribuiçõesApoiar a execução e\nacompanhamento dos programas de remuneração variável da empresa;Realizar análises de indicadores,\nmetas e resultados para apuração de incentivos e comissões;Desenvolver e atualizar\ndashboards e relatórios gerenciais em ferramentas de BI;Extrair, consolidar e tratar\nbases de dados provenientes de diferentes sistemas;Apoiar estudos salariais,\npesquisas de mercado e análises de remuneração interna;Contribuir para a construção de\nindicadores e métricas relacionadas à remuneração e performance;Identificar oportunidades de\nmelhoria nos processos e controles da área;Garantir a confiabilidade e\nconsistência dos dados utilizados nas análises.\nRequisitos e qualificações\nObrigatórios:\nEnsino superior completo ou em\nandamento em Administração, Ciências Contábeis, Economia,\nEstatística, Engenharia, Sistemas de Informação ou áreas correlatas;Experiência prévia com análise de\ndados e construção de relatórios;Conhecimento intermediário ou\navançado em Excel;Experiência com ferramentas de\nBusiness Intelligence (Power BI ou similares);Habilidade para análise crítica,\ninterpretação de indicadores e organização de informações.\nDiferenciais:\nExperiência anterior em\nremuneração, remuneração variável ou People Analytics;Conhecimento em modelagem de\ndados e banco de dados;Vivência com pesquisas salariais\ne estrutura de cargos e salários;\nInformações adicionaisCompetências que buscamos:Raciocínio lógico e analítico;Atenção aos detalhes;Organização e planejamento;Proatividade;Boa comunicação para apresentação\nde resultados;Facilidade para trabalhar com\ngrande volume de informações;Discrição e confidencialidade no\ntratamento dos dados.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-13T17:44:03+00:00",
    "ativa": false
   }
  ]

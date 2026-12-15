@@ -1,35 +1,206 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-14T01:54:22+00:00",
+  "atualizado_em": "2026-12-15T07:39:42+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 571,
+    "brutas": 564,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 810,
+    "brutas": 815,
     "empresas_com_erro": []
    },
    "lever": {
     "ok": true,
-    "brutas": 109,
+    "brutas": 104,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1490,
-  "aceitas_hoje": 54,
-  "novas_hoje": 0,
+  "brutas": 1483,
+  "aceitas_hoje": 58,
+  "novas_hoje": 9,
   "descartes": {
-   "nível acima de júnior": 87,
-   "não é de dados": 893,
-   "nível estagio desativado": 13,
-   "antiga": 442,
+   "nível acima de júnior": 92,
+   "nível estagio desativado": 14,
+   "não é de dados": 896,
+   "antiga": 422,
    "local/modalidade": 1
   }
  },
  "vagas": [
+  {
+   "id": "gupy:13026139",
+   "fonte": "Gupy",
+   "titulo": "Consultor de Dados de RH - People Analytics & HRIS",
+   "empresa": "Jobcenter do Brasil",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "outsource",
+   "publicada_em": "2026-12-14",
+   "link": "https://jobcenterbrasil.gupy.io/job/eyJqb2JJZCI6MTMwMjYxMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Somos a Jobcenter do Brasil, comprovadamente a melhor fornecedora de temporários e terceirizados do país. Estamos contratando uma pessoa Consultor de Dados de RH - People Analytics & HRIS, para atuar em um de nossos clientes, uma empresa multinacional do segmento de mineração e metalurgia.Responsabilidades e atribuições• Objetivo: Sustentar a operação dos sistemas e dos dados de RH durante o período de transição. O foco é garantir a integridade dos cadastros, o funcionamento das integrações e a disponibilidade dos relatórios e indicadores de pessoas. Com isso, o titular poderá se dedicar integralmente ao projeto de transição, sem risco de descontinuidade para a operação de RH, para os gestores e para os colaboradores.\n• 1. Integrações entre sistemas:- Monitorar diariamente a execução das integrações entre SuccessFactors (Employee Central – EC) e SAP HR, e com os sistemas satélites (Gupy, ponto e Apollus).- Identificar falhas, erros e divergências de dados entre os sistemas, analisar a causa raiz e tratar as pendências dentro dos prazos acordados.- Acompanhar o reprocessamento de registros e validar o resultado após as correções.- Registrar os erros recorrentes e propor ajustes que evitem a reincidência.\n• \n2. Cadastros e estrutura no EC:- Executar cargas em massa e atualizações de dados, seguindo os critérios de validação e os fluxos de aprovação.- Realizar rotinas periódicas de verificação da qualidade dos dados, corrigindo duplicidades, campos incompletos e inconsistências cadastrais.- Garantir que as alterações de estrutura e de cadastro estejam refletidas de forma consistente entre EC e SAP HR.\n• \n3. Acessos e perfis:- Administrar acessos e perfis de usuários no EC e no Portal DHO: concessão, alteração e revogação.- Revisar periodicamente os perfis e as permissões, para garantir aderência às políticas de segurança da informação e à confidencialidade dos dados de pessoas.- Orientar os usuários sobre o uso adequado dos acessos.\n• \n4. Suporte operacional:- Dar suporte operacional à Admissão Digital, acompanhando o fluxo, tratando pendências e destravando casos com erro.- Atender os usuários de RH nos sistemas, resolvendo dúvidas, solicitações e incidentes de primeiro nível.- Atuar como ponto de contato para as áreas de Administração de Pessoal, Recrutamento e demais áreas usuárias.\n• \n5. Relatórios, dashboards e indicadores- Manter dashboards e relatórios recorrentes de RH (headcount, turnover, absenteísmo e quadro de pessoal), garantindo a atualização nos prazos definidos.- Assegurar a qualidade, a consistência e a rastreabilidade dos dados, com conferência entre as fontes antes de cada divulgação.- Atender demandas pontuais de dados e relatórios das áreas de RH e dos gestores.- Documentar as regras de cálculo e as definições dos indicadores.\n• \n6. Interface com TI e CoE:- Fazer a interface com TI e com o CoE na abertura e no acompanhamento de incidentes e ajustes sistêmicos, com descrição clara do problema, do impacto e da prioridade.- Acompanhar os chamados até o encerramento e comunicar os status às áreas impactadas.- Escalar situações críticas que ameacem a continuidade da operação.\n• \n7. Testes e homologações:- Apoiar testes e homologações de mudanças nos sistemas de RH, elaborando e executando cenários de teste.- Registrar evidências, apontar desvios e validar as correções antes da entrada em produção.- Comunicar aos usuários o impacto das mudanças aprovadas.\n• \n8. Continuidade e transição- Documentar rotinas, procedimentos e fluxos operacionais, para assegurar a continuidade e a transferência de conhecimento ao titular da posição.- Alinhar prioridades e status com o titular do cargo e com a liderança, informando riscos e pendências.- Atuar de acordo com as diretrizes de SSMA (Saúde, Segurança e Meio Ambiente) e com o Código de Conduta da empresa.Requisitos e qualificações• Experiência com gestão de sistemas de dados de RH.\n• Experiência com SAP Success Factors.\n• Excel Avançado (Macro e VBA não é necessário).• Experiência com sustentação (diferencial).\n• Experiência com SAP HCM (diferencial).\n• Conhecimento em Power BI, Power APPS, Databricks e Power Automate (diferencial).\n• Conhecimento em Inglês e Espanhol (diferencial).• Ensino superior completo.\nInformações adicionaisVale TransporteVale RefeiçãoAssistência MédicaAssistência OdontológicaSeguro de VidaHorário de Trabalho: seg a qui das 08:00 às 18:00 e sex das 08:00 às 15:30Local de Trabalho: Berrini - SP | Modelo Híbrido (3x2)Contrato terceirizado pela CLT.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13027420",
+   "fonte": "Gupy",
+   "titulo": "Data Engineer (Databricks) | Mid/SR (Remote)",
+   "empresa": "Air Company",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-14",
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMjc0MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuiçõesConstruir e manter pipelines de dados escaláveis e confiáveis, utilizando tecnologias de processamento distribuído para garantir a ingestão, transformação e disponibilização de dados com qualidade e performance;Desenvolver soluções de engenharia de dados utilizando principalmentePython, Databricks e SQL;Trabalhar com ferramentas como Apache Spark, Airflow, Kafka e dbt, além de bancos de dados relacionais e não relacionais (PostgreSQL, MongoDB e Cassandra);Atuar em ambientes cloud, com foco em Databricks, além de outras plataformas, como AWS Glue e BigQuery;Implementar e evoluir arquiteturas de Data Lake e Data Lakehouse, garantindo eficiência, escalabilidade e boas práticas de engenharia de dados.\nRequisitos e qualificações\nExperiência sólida comPython, Databricks e SQL;Experiência no desenvolvimento e manutenção de pipelines de dados escaláveis e confiáveis;Conhecimento em processos de ingestão, transformação e disponibilização de dados (ETL/ELT);Experiência com processamento distribuído de dados utilizando Apache Spark/PySpark;Conhecimento em arquiteturas de Data Lake e Data Lakehouse;Experiência com plataformas cloud e bancos de dados relacionais e não relacionais (SQL/NoSQL);Conhecimento em boas práticas de engenharia de dados, garantindo qualidade, performance e escalabilidade.Conhecimentos complementares:Experiência com Apache Airflow, Kafka e dbt;Conhecimento em AWS Glue e BigQuery;Experiência com PostgreSQL, MongoDB e Cassandra.\nInformações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit maternidade;Licença maternidade e paternidade estendidas; Programa de indicações.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13031309",
+   "fonte": "Gupy",
+   "titulo": "Analista de BI",
+   "empresa": "Conexões Profissionais",
+   "local": "Salvador, Bahia",
+   "uf": "BA",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-14",
+   "link": "https://carreiras360.gupy.io/job/eyJqb2JJZCI6MTMwMzEzMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Se você gosta de desafios, é apaixonado(a) por dados e planejamento, venha trabalhar conosco.Responsabilidades e atribuiçõesPrincipais responsabilidades\n Apoiar\n a extração, organização e estruturação de bases de dados de campanhas e\n plataformas de mídia.\n Acompanhar\n e analisar indicadores de performance de campanhas publicitárias (mídia\n online e offline).\n Desenvolver\n e atualizar dashboards e relatórios de acompanhamento de campanhas.\n Realizar\n cruzamentos de dados para identificar tendências, oportunidades e pontos\n de atenção nos resultados.\n Apoiar\n a análise de indicadores de mídia, tráfego, engajamento e conversão.\n Contribuir\n para a elaboração de análises e apresentações de resultados para clientes.\n Auxiliar\n na identificação de inconsistências e validação das informações recebidas\n das plataformas e veículos de comunicação.\n Trabalhar\n em parceria com as equipes de Mídia, Planejamento e Atendimento para\n compreender os objetivos das campanhas e transformar dados em informações\n relevantes.\nDiferenciais\n Conhecimento\n básico em SQL.\n Familiaridade\n com Google Analytics 4 (GA4).\n Conhecimento\n de plataformas de mídia digital, como Google Ads, Meta Ads e TikTok Ads.\n Noções\n de métricas de mídia, como CPM, CPC, CTR, CPA, alcance, impressões e\n conversões.\n Interesse\n pelo mercado publicitário, comunicação e marketing digital.\nRequisitos e qualificaçõesRequisitos\n Ensino\n superior completo ou em andamento em Marketing, Publicidade e Propaganda,\n Administração, Estatística, Ciência de Dados, Sistemas de Informação ou\n áreas correlatas.\n Conhecimento\n em Excel ou Google Sheets.\n Conhecimento\n em ferramentas de visualização de dados, como Power BI e Looker Studio.\n Conhecimento\n básico em análise de indicadores de marketing e mídia digital.\n Familiaridade\n com organização, tratamento e análise de bases de dados.\n Raciocínio\n lógico, organização e atenção aos detalhes.\nPerfil desejado\n Perfil\n analítico e investigativo.\n Facilidade\n para trabalhar com números e identificar padrões.\n Organização\n e comprometimento com prazos e entregas.\n Proatividade\n e vontade de aprender.\n Boa\n comunicação e facilidade para trabalhar em equipe.\n Interesse\n em transformar dados em informações que contribuam para decisões\n estratégicas.\nInformações adicionaisBenefícios oferecidos:Alelo Alimentação e/ou Refeição: Para maior flexibilidade e conveniência no dia a dia.Vale Transporte: Garantindo facilidade no deslocamento.Assistência Médica e Odontológica: Cuidado completo para sua saúde e bem-estar.Seguro de Vida: Segurança e tranquilidade para você e sua família.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13031363",
+   "fonte": "Gupy",
+   "titulo": "Analista de BI.",
+   "empresa": "Conexões Profissionais",
+   "local": "Brasília, Distrito Federal",
+   "uf": "DF",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-14",
+   "link": "https://carreiras360.gupy.io/job/eyJqb2JJZCI6MTMwMzEzNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos um(a) Business Intelligence, analítico, organizado e com vontade de crescer em um ambiente dinâmico e inovador.Se você gosta de desafios, é apaixonado(a) por dados e planejamento, venha trabalhar conosco!Responsabilidades e atribuiçõesResponsabilidades da Vaga:As principais atividades incluem:Pesquisas de nomenclaturas para ser utilizado pelo atendimento e a criação;Pesquisas de background de influenciadores/ famosos para campanhas;Levantamento de dados para insumos e geração de insights para a equipe de planejamento;Relatórios sob demanda do cliente;Relatórios de acompanhamento de produto;Relatórios de repercussão;Pós VendaExperiências Diferenciais:(Desenvolvimento possível com apoio do gestor e da ferramenta Zygon):Tagueamento de páginas para acompanhamento de dados.Parametrização de links para campanhas.Criação e manutenção de dashboards de monitoramento.Requisitos e qualificaçõesRequisitos e QualificaçõesHabilidades Essenciais:Capacidade analítica para realizar pesquisas detalhadas e organizar informações relevantes.Habilidade em coleta, tratamento e análise de dados, com foco na geração de insights estratégicos.Proatividade para criar relatórios personalizados e acompanhar resultados de campanhas e produtos.Comunicação clara e objetiva para traduzir informações em materiais de fácil entendimento para a equipe e clientes.Organização e atenção aos detalhes, especialmente em tarefas que envolvam levantamento de dados e pós-venda.Ferramentas Desejadas:Conhecimento básico ou interesse em ferramentas de análise de dados e visualização, como Excel ou Google Sheets.Familiaridade com plataformas de criação de relatórios ou dashboards (como Power BI ou Google Data Studio) será um diferencial.Experiência com ferramentas de parametrização de links e tagueamento de páginas, ou interesse em desenvolver essas competências.Experiências Diferenciais:Tagueamento de páginas para monitoramento de dados.Parametrização de links para rastreamento de campanhas digitais.Criação e manutenção de dashboards para visualização de métricas e acompanhamento de campanhas.Formação e Cursos Desejáveis:Graduação completa em Comunicação e afins.Cursos voltados para análise de dados, como introdução ao Power BI, Google Data Studio ou fundamentos de Google Analytics, são valorizados.Informações adicionaisBenefícios oferecidos:Alelo Alimentação e/ou Refeição: Para maior flexibilidade e conveniência no dia a dia.Vale Transporte: Garantindo facilidade no deslocamento.Assistência Médica e Odontológica: Cuidado completo para sua saúde e bem-estar.Seguro de Vida: Segurança e tranquilidade para você e sua família.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13026898",
+   "fonte": "Gupy",
+   "titulo": "Assistente Suporte TI - Power BI",
+   "empresa": "Vivo Vita",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-14",
+   "link": "https://vivovita.gupy.io/job/eyJqb2JJZCI6MTMwMjY4OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Na Vivo Vita somos especialistas em tecnologia, infraestrutura de rede e cibersegurança e temos um propósito claro: impulsionar a transformação digital com inteligência, segurança e inovação.Aqui transformamos estratégia em impacto. Criamos soluções que otimizam processos, fortalecem a resiliência das operações e constroem ambientes digitais mais seguros.Acreditamos que o futuro é feito por pessoas. Por isso buscamos talentos que queiram aprender, evoluir e cocriar conosco em um ambiente colaborativo, flexível e conectado.Valorizamos criatividade, protagonismo e a vontade de transformar desafios em resultados reais.Estamos comprometidos em oferecer tecnologia de ponta, desenvolvimento constante e experiências que ampliam o potencial de cada pessoa.Venha fazer parte de um time que inova, inspira e transforma o amanhã.Responsabilidades e atribuições\nApoiar a equipe de Tecnologia da Informação nas rotinas de suporte aos usuários e na organização das demandas da área, garantindo agilidade, qualidade no atendimento e continuidade das operações. Atuar também na criação e manutenção de relatórios e painéis em Power BI, contribuindo para a disponibilização de informações confiáveis para a gestão e para a tomada de decisão.\nRealizar a criação, atualização e manutenção de relatórios e painéis em Power BI, assegurando consistência e confiabilidade das informações apresentadas.Apoiar a coleta, organização e tratamento de dados provenientes de diferentes fontes para construção de indicadores e análises gerenciais.Interagir com usuários e áreas internas para entendimento das necessidades e suporte às solicitações relacionadas aos Dash Power BI.Criação e manutenção de dashboards e relatórios em Power BI.Tratamento, validação e organização de dados para análises gerenciais.Utilização de Excel para apoio à consolidação e análise de informações.Requisitos e qualificaçõesEnsino médio completo, com curso técnico ou superior em andamento em Tecnologia da Informação, Sistemas de Informação, Ciência da Computação ou áreas correlatas.Conhecimento prático em Power BI para criação de relatórios e painéis gerenciais.Domínio básico de Excel e boa capacidade de organização e análise de dados.Conhecimento básico de ambientes Windows, pacote Office e suporte a usuários.Boa comunicação verbal e escrita para atendimento e registro de informações.Informações adicionaisBenefícios de um Vitalent: Vale refeição (Pluxee Benefícios);Assistência Médica e Assistência Odontológica (extensível aos dependentes);Auxílio creche;Seguro de vida;Previdência Privada;Dayoff ( 1 dia de folga dentro do mês de aniversário);Participação de Lucros; Oferta colaborador exclusiva da Vivo (50% desconto fatura em seu nome), com desconto especial em linha fixa, banda larga e TV;Descontos em universidades, cursos e extensão;Parcerias com Sesc e Senai;Programas de Bem-estar.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13027659",
+   "fonte": "Gupy",
+   "titulo": "Analista de Marketing - (Growth & Analytics)",
+   "empresa": "Nasajon",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-14",
+   "link": "https://nasajon.gupy.io/job/eyJqb2JJZCI6MTMwMjc2NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "A Nasajon é uma empresa de tecnologia com mais de 40 anos de história, especializada no desenvolvimento de soluções de gestão empresarial. Nosso propósito é conectar tecnologia e pessoas para simplificar a gestão dos negócios.Valorizamos pessoas que unem conhecimento técnico, colaboração e vontade de fazer a diferença. Afinal, acreditamos que somos feitos de Boa Gente Boa!Buscamos uma pessoa analítica e orientada a resultados para atuar na conexão entre dados, tecnologia e canais de aquisição, contribuindo para o crescimento da Nasajon.Essa pessoa terá como principais desafios aprimorar a mensuração do funil de aquisição, desenvolver iniciativas de SEO e evoluir as ferramentas e integrações de Marketing, atuando de forma colaborativa com as áreas de Marketing, SDR, Vendas, RevOps e agências parceiras.\nResponsabilidades e atribuiçõesAnalisar o funil de aquisição, desde a geração de leads até oportunidades e negócios ganhos, identificando gargalos e oportunidades de melhoria.Aprimorar o rastreamento de origens, campanhas e conversões, em parceria com a área de RevOps.Apoiar iniciativas de SEO, incluindo pesquisa de palavras-chave, análise de concorrentes e identificação de melhorias técnicas no site.Atuar na integração de ferramentas de Marketing, CRM e análise de dados.Acompanhar a performance dos canais de aquisição e recomendar ajustes de investimento em conjunto com a agência parceira.Elaborar análises e apresentar recomendações à liderança.Compartilhar análises, aprendizados e boas práticas com o time de Growth.\nRequisitos e qualificaçõesExperiência profissional em Marketing, Growth ou Analytics, com atuação em análise de dados e aquisição digital.Conhecimento prático em Google Analytics 4 (GA4).Conhecimento em Google Tag Manager.Conhecimento em Google Search Console.Experiência com análise de indicadores de desempenho, como taxa de conversão, CPL, custo por SQL e CAC.Capacidade analítica para interpretar dados e transformá-los em recomendações claras e acionávelDiferencial:Experiência com SEO, dashboards, CRM e automação de Marketing.Vivência com HubSpot.Experiência com negócios B2B e ciclos de venda consultivos.Conhecimento em Looker Studio, Power BI, Semrush ou ferramentas similares.Familiaridade com SQL, APIs, webhooks e ferramentas de integração, como n8n.\nInformações adicionaisPor que fazer parte da Nasajon?Na Nasajon, acreditamos que bons resultados são construídos por pessoas que unem conhecimento técnico, colaboração e empatia.Somos uma empresa de tecnologia com mais de 40 anos de história, desenvolvendo soluções que facilitam a gestão de empresas e escritórios contábeis em todo o Brasil.Nosso jeito de ser é representado pelo conceito Boa Gente Boa: valorizamos pessoas que fazem a diferença não apenas pelo que sabem fazer, mas também pela forma como trabalham e se relacionam.Venha fazer parte do nosso time! Sobre os benefícios:VR/VA (CAJU);Plano de saúde Amil;Hospital digital Vitta;Plano odontológico;Gympass (WELLHUB);Sesc (descontos em viagens e hotéis);Seguro de vida;Entre outros benefícios.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ativa": true
+  },
+  {
+   "id": "lever:ciandt:4c58d1b2-06e9-4adb-8826-c2c0168925d3",
+   "fonte": "Lever",
+   "titulo": "[Job-32915] Mid Level  Data Engineer, Brazil",
+   "empresa": "CI&T",
+   "local": "Brazil",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "Homeoffice",
+   "publicada_em": "2026-12-14",
+   "link": "https://jobs.lever.co/ciandt/4c58d1b2-06e9-4adb-8826-c2c0168925d3",
+   "descricao": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nAt CI&T, we help large enterprises transform the potential of technology into real business impact through innovation, AI-powered solutions, and digital transformation.\nWe are looking for a Mid-Level Data Engineer to join our team and contribute to the design, development, and implementation of scalable data engineering solutions.\nIn this role, you will work on building and optimizing data pipelines, ensuring data quality, performance, security, and governance. You will also collaborate with cross-functional teams and contribute to technical and architectural decisions, progressively taking ownership of data engineering initiatives.\nWhat you will do\nDesign, build, optimize, and maintain scalable data pipelines and ETL/ELT processes to support analytics and Business Intelligence solutions.\nImplement and maintain data architectures, including Data Lakes, Data Warehouses, and data integration layers.\nDevelop data quality checks, validation processes, and monitoring solutions to ensure data reliability and consistency.\nBuild and maintain integrations across multiple data sources, tools, and analytics platforms.\nMonitor and optimize pipeline performance, query efficiency, and storage costs.\nCreate and maintain technical documentation covering data architectures, pipelines, and engineering processes.\nApply best practices for data security, governance, and compliance with privacy regulations.\nCollaborate with the team in defining and implementing scalable data architectures.\nManage data lifecycle processes, including data retention, purging, version control, and anonymization.\nLeverage AI tools and automation to improve data engineering workflows and development efficiency.\nWhat we expect from you\nProfessional experience in Data Engineering or a related field.\nExperience working with at least one major cloud platform: AWS, Azure, or GCP.\nHands-on experience with Databricks or Snowflake.\nExperience developing and maintaining data pipelines and ETL/ELT processes.\nKnowledge of Data Warehousing solutions such as BigQuery, Snowflake, Amazon Redshift, or similar platforms.\nStrong SQL skills and experience with at least one programming language, such as Python, Scala, or Java.\nKnowledge of data modeling, database design, and data integration principles.\nUnderstanding of data quality, governance, and performance optimization practices.\nIntermediate English proficiency (B2 level or higher).\nNice to have\nExperience with modern data stack technologies such as dbt, Apache Airflow, Fivetran, or Stitch.\nKnowledge of data streaming technologies such as Kafka, Google Pub/Sub, or Amazon Kinesis.\nExperience with Docker and container orchestration tools such as Kubernetes.\nFamiliarity with AI/ML pipelines and MLOps practices.\nExperience with Infrastructure as Code (IaC) tools such as Terraform or AWS CloudFormation.\nWhy CI&T?\nJoin a collaborative environment where you can work with talented professionals, contribute to challenging projects, and continue developing your technical skills while building innovative data solutions.\nReady to take the next step in your Data Engineering career? Apply now and join us!\n \n \n#LI-LL1\n",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12994546",
+   "fonte": "Gupy",
+   "titulo": "Analista de Dados | Cresol CSC [Presencial]",
+   "empresa": "Cresol Oficial",
+   "local": "Francisco Beltrão, Paraná",
+   "uf": "PR",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-09",
+   "link": "https://cresolcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5OTQ1NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Venha fazer a diferença com a gente! 🧡Estamos em busca de um(a) Analista de Dados para fortalecer ainda mais o nosso time!Se você acredita no poder do trabalho em equipe, na construção de um ambiente colaborativo e no impacto positivo que pode gerar na comunidade, essa oportunidade é para você!Aqui na Cresol, crescimento é sobre desenvolver talentos, fortalecer conexões e criar um ambiente onde cada pessoa se sinta valorizada. Se você está pronto(a) para esse desafio e quer fazer parte de algo grandioso, vem para a Cresol e embarque na onda laranja! 🧡✨ Juntos, vamos mais longe! 🚀Responsabilidades e atribuiçõesProver o desenvolvimento e a manutenção de painéis interativos, análises self-service e modelos de dados intuitivos, garantindo que as informações sejam facilmente compreendidas e acessíveis por diferentes públicos da empresa;Atuar como parceiro estratégico das áreas de negócio, fornecendo suporte consultivo para a identificação de oportunidades e o desenvolvimento de estudos aprofundados baseados em dados, com o objetivo de impulsionar a tomada de decisões estratégicas e operacionais;Requisitos e qualificaçõesVivência em extração e análise de dados;Experiência com ferramenta de BI, preferencialmente plataforma QlikSense;Conhecimento em banco de dados modelo dimensional (estrela);Trabalho em equipe, comprometimento, buscando sempre qualidade e eficiência operacional;Busca constante para aprimorar conhecimento;Facilidade de comunicação com áreas de negócios e equipe;Informações adicionaisConfira nossos benefícios:Para o seu crescimento e futuro 🚀Adicional por Tempo de Serviço – Reconhecemos sua dedicação e carreira conoscoAuxílio Pós-Graduação – Investimos no seu conhecimento com um incentivo especial para sua Pós-Graduação.Descontos Educacionais – Possuímos parcerias exclusivas com universidades para Graduação, Pós-Graduação e MBA.Universidade Corporativa Cresol – Aprendizado contínuo para impulsionar sua carreira.Para celebrar os momentos especiais 🎉🥂Day Off de Aniversário – No mês do seu aniversário, além de um presente especial, você tem direito a um dia de folga para você comemorar como quiser!Bônus Papai e Mamãe – A chegada de um filho é um momento único. Por isso, você recebe um incentivo especial para celebrar essa nova fase da sua vida.Kit do Bebê – O cuidado da Cresol já começa desde o nascimento, com um presente especial para acolher quem está chegando na sua família.para seu bebê.Auxílio Casamento – Um apoio financeiro para você celebrar esse novo capítulo da sua história de vida.Auxílio Natal – Um presente para tornar sua ceia ainda mais especial ao lado de quem ama.Para o seu bem-estar e qualidade de vida 🧘🏋️🧠Plano de Saúde – Sua saúde em primeiro lugar, a mensalidade é 100% custeada pela Cresol.Plano Odontológico - Sua saúde também começa pelo sorriso: E o melhor, a mensalidade é 100% custeada pela Cresol, sem custo para realizar os procedimentos contidos no plano. Incentivo à Atividade Física –Acesso a iniciativas como a academias, yoga, meditação e outras práticas voltadas para seu bem-estar.Ginástica Laboral –Momentos de alongamentos e exercícios durante a rotina no trabalho, promovendo mais disposição e cuidado com o seu Bem Estar.Incentivo à Doação de Sangue – Valorizamos atitudes que salvam vidas, reforçamos a cooperação com um benefício financeiro para quem doa sangue.Cresol Acolhe – Cuidado com a sua saúde emocional por meio de sessões de terapia onlines gratuitas para você e até dois dependentes (Cônjuge, filhos e pais). Para sua segurança e estabilidade 🌱💲Seguro de Vida – Proteção extra, incluindo cobertura para doenças graves.Cresol Longevidade – Incentivo à construção de reserva financeira, pensando em um futuro mais seguro.Previdência Privada – Incentivo à construção de reserva financeira, pensando em um futuro mais seguro.Reconhecimentos ao longo da jornada 🏆Prêmio de Reconhecimento – Valorizamos quem faz a diferença e contribui para nossa história.PPR (Programa de Participação nos Resultados) – Com planejamento, o seu desempenho se transforma em Aqui, temos um planejamento e o seu esforço gera reconhecimento e recompensa.Para você e sua família 👨‍👩‍👧 👶🐶Vale Alimentação e/ou Refeição – Para tornar seu dia a dia mais prático.Auxílio Creche – Apoio para a educação e cuidado dos seus filhos até 7 anos.Auxílio Material Escolar – Um incentivo para a educação dos seus filhos de até 11 anos e 11 meses.Vale Transporte – Facilitamos sua locomoção com transporte público coletivo.Férias Flexíveis – Possibilidade de dividir as férias em até três períodos, para melhor organização pessoal.Licença Pet – Adotou um pet? Você ganha 2 dias de folga para curtir esse novo membro da família.Licença Maternidade Estendida – Além dos 120 dias previstos em lei, você pode escolher entre mais 30 dias integrais ou 60 dias por meio período.Licença Paternidade Estendida – Mais tempo para viver esse momento especial, com 5 dias adicionais além dos previstos em lei.Auxílio acolhimento especial: Benefício de",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12987688",
+   "fonte": "Gupy",
+   "titulo": "PROFESSOR I  A - BANCO DE DADOS E BIG DATA - VIA CORPVS  - ESTÁCIO AO VIVO",
+   "empresa": "Estácio",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "Docente",
+   "publicada_em": "2026-12-07",
+   "link": "https://vempraestacio.gupy.io/job/eyJqb2JJZCI6MTI5ODc2ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "AQUI SUA CARREIRA COMEÇA GRANDE.\nVENHA SER UM PROFESSOR I A NA ESTÁCIOTemos um projeto grandioso e que requer um time com disposição para pensar de forma original, disruptiva, e com objetivo de resolver as grandes questões de hoje na educação: acesso, tecnologia, customização e o sucesso dos nossos alunos.Somos uma companhia cheia de energia, que já nasceu gigante e com resultados extraordinários.Venha fazer parte desse time!VENHA TRANSFORMAR VIDAS. INCLUSIVE A SUA.Responsabilidades e atribuiçõesOs principais desafios como PROFESSOR I A são:Ministrar aulas online ao vivo com didática, organização e foco na experiência do aluno;Utilizar adequadamente o material didático institucional e estimular o uso das referências bibliográficas da disciplina, promovendo aprendizado crítico e reflexivo;Planejar e conduzir atividades acadêmicas alinhadas ao plano de ensino e aos objetivos pedagógicos da disciplina;Realizar mediação pedagógica e incentivar a participação e o engajamento dos alunos durante as aulas;Cumprir os prazos estabelecidos no calendário acadêmico e atender às demandas solicitadas pela coordenação do curso;Registrar frequência, conteúdos ministrados, avaliações e demais informações acadêmicas no sistema institucional (SIA), dentro dos prazos definidos;Participar de reuniões pedagógicas, treinamentos e ações institucionais quando necessário;Zelar pela qualidade acadêmica, pela ética profissional e pelo bom relacionamento com alunos, coordenação e equipe institucional;Fazer uso eficiente das ferramentas digitais utilizadas pela instituição, especialmente Microsoft Teams e sistemas acadêmicos.\nRequisitos e qualificaçõesBuscamos profissionais com:Titulação: ESPECIALIZAÇÃO;Mandatório Bacharelado/Especialização: EM CURSOS DE GRADUAÇÃO DE EDUCAÇÃO;Conhecimento e/ou experiência em FUNDAMENTOS E POLÍTICA;Capacidade de comunicação, relacionamento com o aluno, adaptação e flexibilidade;Atualização e domínio de conhecimentos teóricos e práticos referentes ao tema;Domínio da ferramenta Microsoft Teams e facilidade com ferramentas digitais educacionais;Disponibilidade para atuação no período noturno, conforme carga horária contratada;Estrutura adequada para atuação remota (internet estável, computador e ambiente apropriado para aulas online).É indispensável que o candidato tenha currículo Lattes atualizado, este é um dos critérios de eliminação.DiferenciaisExperiência prévia com ensino híbrido ou EAD;Pós-graduação stricto sensu;Conhecimento em metodologias ativas e aprendizagem colaborativa.\nInformações adicionais🎓Acreditamos na excelência do nosso ensino e, por isso, valorizamos os egressos das nossas instituições em nossos processos seletivos.🔵 Compromisso com a inclusão: todas as nossas vagas também são destinadas a pessoas com deficiência, reforçando o quanto valorizamos a diversidadeDIVERSIDADE: Valorizamos a diversidade e as informações adicionais prestadas nos campos de diversidade são muito importantes para nós, por isso pedimos para que não deixe de responder.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:13024069",
    "fonte": "Gupy",
@@ -46,7 +217,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -65,7 +236,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -84,7 +255,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -103,7 +274,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -118,11 +289,11 @@
    "contrato": "CLT",
    "publicada_em": "2026-12-11",
    "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTU0MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuições\nDesenvolver, implementar e manter pipelines de dados escaláveis e confiáveis, garantindo a ingestão, transformação e disponibilização de dados;Construir e otimizar processos ETL/ELT, incluindo a orquestração e automação de cargas de dados;Desenvolver soluções de processamento e transformação de dados utilizando Python, PySpark e SQL;Implementar e evoluir arquiteturas de Data Lake e Data Lakehouse;Aplicar técnicas de modelagem de dados, visando qualidade, consistência e eficiência no consumo das informações;Garantir a performance, confiabilidade e qualidade dos pipelines e processos de engenharia de dados;Aplicar boas práticas de desenvolvimento, versionamento de código, testes e integração e entrega contínua (CI/CD);Atuar na integração de diferentes fontes de dados, contribuindo para a disponibilização de informações para análises e soluções de negócio.\nRequisitos e qualificações\nExperiência com Databricks para desenvolvimento e processamento de soluções de engenharia de dados;Experiência com SQL avançado e Python, incluindo PySpark;Experiência na construção e manutenção de pipelines ETL/ELT e orquestração de cargas de dados;Conhecimento em modelagem de dados dimensional e para arquiteturas Lakehouse;Experiência com Git e boas práticas de engenharia de software, incluindo testes e CI/CD;Conhecimento em tecnologias de processamento distribuído, como Apache Spark;Experiência com ferramentas de orquestração e integração de dados, como Airflow, Kafka e dbt;Conhecimento em bancos de dados relacionais e não relacionais (SQL/NoSQL);Vivência com arquiteturas de Data Lake e Data Lakehouse.Diferenciais: Experiência com SAP Datasphere, Cognite ou Dataiku, Experiência com integração de dados provenientes de sistemas SAP, Vivência com dados industriais ou do setor de energia. Experiência com Power BI como camada de consumo e visualização de dados. Conhecimento em plataformas cloud, como AWS Glue e BigQuery. Certificações em Databricks ou outras plataformas de dados.\nInformações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit maternidade;Licença maternidade e paternidade estendidas; Programa de indicações.",
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuições\nDesenvolver, implementar e manter pipelines de dados escaláveis e confiáveis, garantindo a ingestão, transformação e disponibilização de dados;Construir e otimizar processos ETL/ELT, incluindo a orquestração e automação de cargas de dados;Desenvolver soluções de processamento e transformação de dados utilizando Python, PySpark e SQL;Implementar e evoluir arquiteturas de Data Lake e Data Lakehouse;Aplicar técnicas de modelagem de dados, visando qualidade, consistência e eficiência no consumo das informações;Garantir a performance, confiabilidade e qualidade dos pipelines e processos de engenharia de dados;Aplicar boas práticas de desenvolvimento, versionamento de código, testes e integração e entrega contínua (CI/CD);Atuar na integração de diferentes fontes de dados, contribuindo para a disponibilização de informações para análises e soluções de negócio.\nRequisitos e qualificaçõesFormação superior concluída em áreas de TI, Ciência de Dados, Engenharia, Matemática, Estatística, Física ou Química; ou graduação em qualquer área com pós-graduação concluída em TI ou Ciência de Dados/IA;Experiência com Databricks para desenvolvimento e processamento de soluções de engenharia de dados;Experiência com SQL avançado e Python, incluindo PySpark;Experiência na construção e manutenção de pipelines ETL/ELT e orquestração de cargas de dados;Conhecimento em modelagem de dados dimensional e para arquiteturas Lakehouse;Experiência com Git e boas práticas de engenharia de software, incluindo testes e CI/CD;Conhecimento em tecnologias de processamento distribuído, como Apache Spark;Experiência com ferramentas de orquestração e integração de dados, como Airflow, Kafka e dbt;Conhecimento em bancos de dados relacionais e não relacionais (SQL/NoSQL);Vivência com arquiteturas de Data Lake e Data Lakehouse.Diferenciais: Experiência com SAP Datasphere, Cognite ou Dataiku, Experiência com integração de dados provenientes de sistemas SAP, Vivência com dados industriais ou do setor de energia. Experiência com Power BI como camada de consumo e visualização de dados. Conhecimento em plataformas cloud, como AWS Glue e BigQuery. Certificações em Databricks ou outras plataformas de dados.\nInformações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit maternidade;Licença maternidade e paternidade estendidas; Programa de indicações.",
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -141,7 +312,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -161,7 +332,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
    "ultima_vez": "2026-12-14T01:54:22+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13017026",
@@ -179,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -198,7 +369,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -217,7 +388,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -236,7 +407,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -255,7 +426,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -274,7 +445,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -293,7 +464,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -312,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -331,7 +502,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -350,7 +521,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -369,7 +540,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -388,7 +559,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -407,7 +578,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -426,7 +597,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -445,7 +616,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -464,7 +635,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -483,7 +654,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -502,7 +673,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -521,7 +692,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -540,7 +711,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -559,7 +730,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -597,7 +768,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -616,7 +787,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -635,7 +806,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -655,7 +826,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
    "ultima_vez": "2026-12-14T01:54:22+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12952052",
@@ -673,7 +844,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -692,7 +863,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -749,7 +920,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -768,7 +939,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -787,7 +958,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -807,7 +978,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
    "ultima_vez": "2026-12-14T01:54:22+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12948251",
@@ -825,7 +996,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -844,7 +1015,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -863,7 +1034,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -882,7 +1053,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -901,7 +1072,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -958,7 +1129,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -977,7 +1148,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -996,7 +1167,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -1034,7 +1205,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -1053,7 +1224,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -1073,7 +1244,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
    "ultima_vez": "2026-12-14T01:54:22+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12931673",
@@ -1091,7 +1262,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -1110,7 +1281,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -1129,7 +1300,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -1148,7 +1319,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
-   "ultima_vez": "2026-12-14T01:54:22+00:00",
+   "ultima_vez": "2026-12-15T07:39:42+00:00",
    "ativa": true
   },
   {
@@ -1263,7 +1434,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-30T23:23:52+00:00",
    "ultima_vez": "2026-12-14T01:54:22+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "lever:ciandt:d1dc0a9d-6fd5-4ab1-b8cd-1f0d24376c20",

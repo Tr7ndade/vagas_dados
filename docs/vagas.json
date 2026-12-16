@@ -1,15 +1,15 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-15T07:39:42+00:00",
+  "atualizado_em": "2026-12-16T04:44:52+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 564,
+    "brutas": 562,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 815,
+    "brutas": 822,
     "empresas_com_erro": []
    },
    "lever": {
@@ -18,18 +18,265 @@
     "empresas_com_erro": []
    }
   },
-  "brutas": 1483,
-  "aceitas_hoje": 58,
-  "novas_hoje": 9,
+  "brutas": 1488,
+  "aceitas_hoje": 64,
+  "novas_hoje": 13,
   "descartes": {
-   "nível acima de júnior": 92,
+   "nível acima de júnior": 96,
    "nível estagio desativado": 14,
-   "não é de dados": 896,
-   "antiga": 422,
+   "não é de dados": 905,
+   "antiga": 408,
    "local/modalidade": 1
   }
  },
  "vagas": [
+  {
+   "id": "gupy:13037932",
+   "fonte": "Gupy",
+   "titulo": "Analista Técnico de Produto - Engenharia de Dados: EGI",
+   "empresa": "EDAG Group",
+   "local": "Resende, Rio de Janeiro",
+   "uf": "RJ",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://edag.gupy.io/job/eyJqb2JJZCI6MTMwMzc5MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Somos especialistas no desenvolvimento de veículos, plantas de produção e otimização de processos de manufatura. Quando se trata de desenvolvimento automobilístico, compreendemos a mobilidade como uma abordagem integral e temos paixão pelo o que fazemos. That´s us!Isso nos tornou o que somos hoje: especialistas independentes em engenharia, reconhecidos pela indústria automobilística.Você compartilha do nosso entusiasmo pelo futuro digital e móvel? Quer atuar como Analista Técnico de Produto e fazer parte do time EDAG?Para esta oportunidade você precisa ter conhecimentos em desenvolvimento e revisão de ilustração técnica para a indústria automotiva.Tem esses skills? Então veja a seguir mais detalhes e candidate-se para fazer parte desse time incrível!Acreditamos na força da diversidade para gerar inovação e atingir resultados incríveis. Por isso não fazemos distinção de raça, religião, gênero, nacionalidade, deficiência, orientação sexual, idade ou qualquer outra. Você é tudo o que importa!Responsabilidades e atribuições•Análise técnica e revisão de plano descritivo de montagem;•Ilustração técnica via CAD; •Criação e modificação de vistas explodidas para manual de montagem;•Análise de dados e qualidade da informação; •Interface com a engenharia; •Controle de qualidade com KPI´s; •Preparação de vistas para a área; •Desenvolvimento de relatórios; •Alimentar os sistemas internos com informações do processo.Requisitos e qualificaçõesGraduação completa ou em curso em Engenharia Mecânica/ Produção/ Elétrica, Administração e Sistemas de Informação;Experiência em projetos e desenvolvimento de engenharia automotiva;Conhecimento em Power BI será um diferencial;Habilidades de comunicação, negociação, dinamismo e trabalho em equipe;Inglês Avançado (desejável);Disponibilidade para trabalho presencial em Resende/RJ.Informações adicionais• Para nós, a sua saúde e a da sua família são prioridade! Oferecemos Assistência Médica com coparticipação para você e seu grupo familiar primário (filhos e cônjuge).• E do seu sorriso, nós também cuidamos! Assistência Odontológica para você e seus dependentes.• Já falamos que saúde é prioridade, certo?! Nosso Convênio Farmácia reforça este compromisso. Queremos assegurar que nossos colaboradores tenham acesso completo aos medicamentos necessários com os melhores descontos na compra dos produtos.• Nos preocupamos também com seu bem-estar e queremos que você se sinta saudável tanto no trabalho quanto fora dele. Oferecemos o uso do Wellhub para manter uma rotina de exercícios flexível e diversificada.• O seu Aniversário é um dia muito especial e queremos proporcionar a você um tempo extra para aproveitá-lo ao máximo. O Day-off de aniversário é o nosso jeito de te parabenizar e de mostrar o quanto valorizamos você!• A pausa para alimentação é seu direito e você precisa deste momento para cuidar de você! Para isso, oferecemos vale-refeição ou vale-alimentação (você escolhe!). Agora, se você trabalha dentro de um dos nossos clientes, terá acesso ao restaurante interno local da planta e ao vale alimentação.• Entendemos e priorizamos a importância do equilíbrio entre trabalho e vida pessoal. O Convênio SESC incentiva a prática de atividades que tragam satisfação e enriquecimento pessoal. A adesão é gratuita e extensível aos seus dependentes.• Para a garantia da sua segurança e de sua família, temos o Seguro de Vida.• Para facilitar a sua mobilidade, dispomos de Vale Transporte ou Fretado (apenas para pessoas alocadas dentro dos nossos clientes). O crédito é realizado diretamente no cartão da operadora de transporte.• Para contribuir com seu desenvolvimento pessoal e profissional, temos parcerias com diversas escolas de idiomas e instituições de ensino que disponibilizam descontos exclusivos aos nossos colaboradores.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12856859",
+   "fonte": "Gupy",
+   "titulo": "Analista Planejamento Desenvolvimento Produto JR - Foco em Dados",
+   "empresa": "Honda",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://honda.gupy.io/job/eyJqb2JJZCI6MTI4NTY4NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Dedicamo-nos a oferecer soluções de mobilidade que proporcionem experiências únicas por meio de nossos produtos e serviços.E isso só é possível porque temos uma equipe incrível, com brilho nos olhos e vontade de realizar!É assim que fazemos acontecer! Inspirados pelo Poder dos Sonhos e movidos pelas crenças fundamentais da nossa Filosofia: #respeitoaoindivíduo, #iniciativa, #igualdade e #confiança, temos contribuído para tornar a Honda uma empresa única, inovadora e desejada pela sociedade.A Honda valoriza a Diversidade e Inclusão e tem um olhar que engloba o respeito e aceitação das pessoas por meio do reconhecimento das diferenças e da singularidade de cada um, podendo referir-se a gênero, raça, etnia, nacionalidade, idade, orientação sexual, deficiência, característica física, crença religiosa, perspectiva política, status social entre outros.“Somos uma empresa focada no ser humano, movida pelo sonho de criar e pelo espírito dos desafios”Soichiro Honda.Se você se identifica conosco e deseja fazer parte deste time, vamos iniciar esta jornada!\nConheça mais sobre a área:A área de Planejamento de Produto atua na construção de análises e estudos que apoiam decisões estratégicas sobre mercado, clientes e portfólio. Buscamos um profissional com forte perfil analítico, curiosidade intelectual e visão de negócio, capaz de transformar dados em informações relevantes para a tomada de decisão. A posição terá participação ativa em pesquisas, construção de estudos de mercado e desenvolvimento de materiais executivos para a liderança, contribuindo diretamente para o planejamento e evolução das estratégias de produto da companhia.\nResponsabilidades e atribuiçõesSeu dia a dia transita por atividades multidisciplinares e desafios tais como:Apoiar estudos de mercado, planejamento de produto e análises estratégicas relacionados ao segmento de motocicletas para suporte à tomada de decisão.Planejar e conduzir pesquisas qualitativas e quantitativas no Brasil e América do Sul, identificando tendências, comportamentos e necessidades dos consumidores.Atualizar bases de dados, consolidar informações e desenvolver análises para suportar estratégias de médio e longo prazo.Elaborar relatórios, indicadores e apresentações executivas para suporte à diretoria e demais stakeholders.Desenvolver análises e cruzamentos de dados utilizando ferramentas estatísticas aplicadas ao negócio.Apoiar a construção de projeções, diagnósticos e recomendações relacionadas ao portfólio de produtos e mercado.Requisitos e qualificações O que buscamos em você:Ensino superior completo em Administração, Engenharia, Economia, Estatística, Matemática ou áreas correlatas.Inglês fluente.Espanhol avançado.Excel, Power BI e PowerPoint avançados.Experiência com planejamento, gestão ou análise de produtos.Informações adicionaisOnde você vai trabalhar?Honda São PauloEstamos próximos ao Shopping Morumbi e das estações Morumbi (CPTM) e Borba Gato (Metro).Vaga no modelo Híbrido (4x1) de trabalho.Nos preocupamos com o seu bem-estar, por isso oferecemos os seguintes benefícios, os quais revalidaremos em sua jornada, pois variam de acordo com a localidade:Carreira e ReconhecimentoProgramas de desenvolvimento de carreira e conexãoDescontos em nossos produtos HondaBônus anualSaúde e Bem-estar Programa de Suporte Psicológico e Bem-estarAuxílio Creche para as mamãesPlano de SaúdePlano OdontológicoWellhub (Gympass)Previdência PrivadaSeguro de VidaJornada e Mobilidade Banco de horas para usufruir sempre que precisarCarga horária de trabalho flexível Benefício flexível para refeiçãoTransfer gratuitoVale Transporte Estacionamento in companyE um pouquinho a mais sobre nós:Presente no Brasil desde 1971, a Moto Honda da Amazônia Ltda. é atualmente a maior fabricante de motos do país, com mais de 27 milhões de unidades produzidas em Manaus (AM). Desde 2001, a empresa produz também motores estacionários e motobombas, além de comercializar a linha de motores e máquinas no país.Em 1992, com a criação da Honda Automóveis do Brasil Ltda., a empresa entrou no mercado automotivo brasileiro. Faz parte do grupo também a Honda Serviços Financeiros, que reúne o Consórcio Nacional Honda, a corretora de Seguro Honda e o Banco Honda que facilitam o acesso dos clientes aos produtos da marca.Durante esses anos a empresa também inaugurou Centros Educacionais de Trânsito, de Treinamento Técnico, de Distribuição de Peças e de Pesquisa & Desenvolvimento, além do seu próprio parque eólico no sul do país.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13035973",
+   "fonte": "Gupy",
+   "titulo": "Analista de Dados Júnior",
+   "empresa": "Grupo Delta Energia",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://deltaenergia.gupy.io/job/eyJqb2JJZCI6MTMwMzU5NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Estamos em busca de uma pessoa para atuar na área de Gestão (Pós-Vendas), contribuindo para a otimização de processos, automação de atividades e melhoria contínua da operação.A área possui diversas oportunidades de evolução, especialmente na padronização de rotinas, utilização de dados e desenvolvimento de soluções tecnológicas que tornem os processos mais eficientes. Nesse contexto, você terá um papel importante na transformação de dados em informações e soluções práticas, permitindo que os gestores de conta tenham mais tempo para se dedicar ao relacionamento e à experiência dos clientes.Buscamos uma pessoa com perfil analítico, proativo e interesse em tecnologia, que goste de identificar oportunidades, resolver problemas e transformar ideias em melhorias para o negócio.\nInclusão de pessoas com deficiênciaEsta oportunidade também é destinada a pessoas com deficiência (PcD). Valorizamos a diversidade e estamos comprometidos em proporcionar um processo seletivo inclusivo e acessível. Caso necessite de algum recurso de acessibilidade durante o processo, informe-nos no momento da candidatura.Responsabilidades e atribuiçõesDesenvolver consultas em SQL para extração, cruzamento, tratamento e análise de dados de diferentes fontes.Desenvolver scripts em Python para manipulação de bases de dados, análises e automação de atividades.Criar, implementar e manter fluxos automatizados utilizando Power Automate, reduzindo atividades manuais e otimizando processos.Desenvolver e aprimorar dashboards, relatórios gerenciais e indicadores de desempenho.Mapear processos e rotinas operacionais, identificando gargalos, oportunidades de melhoria e possibilidades de automação.Propor e implementar melhorias em processos, ferramentas e atividades, acompanhando os resultados e ganhos obtidos.Atuar em parceria com a área de Gestão para compreender demandas e desenvolver soluções alinhadas às necessidades do negócio.Garantir a qualidade, consistência e confiabilidade dos dados utilizados nas análises e relatórios.Documentar processos, consultas e automações desenvolvidas, contribuindo para a organização e continuidade das atividades.Requisitos e qualificaçõesEnsino superior completo ou em andamento em Engenharia, Ciência de Dados, Sistemas de Informação, Administração, Economia ou áreas correlatas.Experiência prévia em atividades relacionadas à análise de dados, automação ou melhoria de processos.Conhecimento em SQL para consultas, extração, cruzamento e manipulação de bases de dados.Conhecimento em Python para tratamento de dados, análises e desenvolvimento de pequenas automações.Conhecimento em Excel e ferramentas de visualização de dados, preferencialmente Power BI.Capacidade analítica para interpretar dados, identificar inconsistências e propor soluções.\nDiferenciais\nConhecimento em Power Automate e desenvolvimento de fluxos automatizados.Conhecimento em HTML para desenvolvimento e aprimoramento de dashboards e relatórios.Experiência com mapeamento, padronização e melhoria contínua de processos.Vivência no setor de energia.Informações adicionais Plano de saúde subsidiado pela empresa (sem coparticipação) Seguro de Vida Vale refeição Vale alimentação Vale transporte Valorização da saúde e bem-estar | Grupo de corrida e/ou ciclismo (EQ Performance);Parceria Wellhub",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12991768",
+   "fonte": "Gupy",
+   "titulo": "Analista de Engenharia de Dados Júnior",
+   "empresa": "Casa dos Ventos",
+   "local": "Fortaleza, Ceará",
+   "uf": "CE",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE3NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos um(a) profissional para atuar em Engenharia de Dados envolvendo desenvolvimento e manutenção de pipelines de dados em ambiente cloud, além da criação e evolução de dashboards e relatórios que apoiem a tomada de decisão do negócio. A posição envolve participação em projetos desafiadores de engenharia e ciência de dados, em um ambiente colaborativo que oferece excelentes oportunidades de aprendizado e crescimento profissional.A posição está disponível para atuação em Fortaleza/CE ou São Paulo/SP.\nResponsabilidades e atribuiçõesEstruturar fluxo, análise e interpretação de dadosEstruturar padrões de arquitetura para processamento de dados (ETL ou ELT)Desenvolvimento de scripts para automação de processos em engenharia e análise de dadosDesenvolver rotinas em data quality: cleansing, aggregation, transformation, augmentation, sorting, formatting...Gerenciar metadados (raw/curated) e gerar documentação para times de negóciosVersionar scripts de pipelines de dadosFazer deploy de containers e máquinas virtuaisOrquestração de fluxos de dados em cloudCriar relacionamento, filtro e agregações de dados no datalake em SQL para consumo em ferramentas de BIOtimização e agendamento de queriesImplementar continuous integration/delivery em rotinas de dados (CI/CD)Requisitos e qualificaçõesNecessário:Formação superior completa em Engenharia, Ciências da Comutação, Ciências de Dados, Estatística ou áreas correlatasProficiência em inglêsLinguagens de programação: Python/SQL Google Cloud Platform (Ou outra nuvem)GIT Pipeline de DadosBanco de dados relacional ou analíticoFerramentas de DataViz (Tableau, PowerBI, Looker ou outros)Desejável:Conhecimentos em probabilidade e estatísticaSpark Airflow (ou outra ferramenta de orquestração)LinuxApache Beam (Dataflow)Containers (Docker)Data Warehouse/Lake (BigQuery/Cloud Storage)Desenvolvimento de API’s Conhecimentos em ferramentas GISFamiliaridade com conceitos de Machine LearningInformações adicionaisVantagens para vocêPacote de benefícios competitivos;Oportunidades de aprendizado e desenvolvimento.Valorizamos a privacidade e a segurança dos dados de todos os candidatos. As informações fornecidas no processo de seleção são coletadas exclusivamente para fins de recrutamento e seleção e serão tratadas de acordo com as normas de proteção de dados pessoais aplicáveis. Adotamos medidas técnicas e organizacionais para garantir que os dados sejam armazenados de segura, acessíveis apenas por pessoas envolvidas no processo seletivo. Os dados não serão compartilhados com terceiros, exceto quando exigido por lei, e serão mantidos apenas pelo tempo necessário para os fins do processo de seleção.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13032814",
+   "fonte": "Gupy",
+   "titulo": "Pessoa Analista de Dados",
+   "empresa": "EnergyBBDO",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://energybbdo.gupy.io/job/eyJqb2JJZCI6MTMwMzI4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Sobre a AlmapBBDOQUEM SOMOS!#1 Agência Global da Década - Cannes Lions. Somos uma potência de criatividade e negócios que se reinventa todos os dias. Acreditamos que a criatividade é protagonista na geração de valor para as marcas, no crescimento dos negócios dos clientes e, não menos importante, na transformação das pessoas. Porque as pessoas são o centro da cultura da agência.Aqui na AlmapBBDO estimulamos um ambiente cada vez mais plural que permita trocas e aprendizados. Convidamos pessoas negras, LGBTQIAPN+, com deficiência, mulheres e vindas de diferentes níveis socioeconômicos, regiões e universidades do país a fazer parte do nosso time. Este é o nosso horizonte definitivo, visto por todas as equipes de nossa agência. E é assim que construímos, dia após dia, um ambiente diverso e uma grande ideia chamada AlmapBBDO.Venha fazer parte do nosso time!Responsabilidades e atribuiçõesAcompanhamento próximo e suporte à operação de mídia;Interação com times do cliente durante a participação de projetos;Apresentação de relatórios e análises para o cliente e demais times da agência;Colaborar com o planejamento estratégico aplicando pensamento crítico abrangente em relação à marca do cliente, suas ações e cenário competitivo, através dos dados disponíveis;Aumentar massa de dados disponíveis atuando em conjunto com equipe de engenharia de dados;Traduzir as necessidades analíticas em especificações de projetos para os especialistas (data solutions, data engineering, martech, social insights, research, etc);Participar das estratégias de canais, audiências e budget;Apresentar aos clientes com suporte dos especialistas (social, research, etc) em uma narrativa clara e compreensível para pessoas leigas (bom storytelling PPT/Keynote);Requisitos e qualificaçõesConhecimento e experiência com Google Analytics e ferramentas de marketing digital: plataformas de mídia, redes sociais, plataformas de audiência;Experiência prévia com implementação e análise de dados com o GA4 (Adobe Analytics será um diferencial);Abordagem propositiva para identificar e resolver problemas relacionados ao tema;Conhecimento intermediário / avançado em ferramentas de visualização de Dados: PowerBI/Looker Studio;Excel Avançado;Conceitos de marketing como jornada, funil de conversão, atribuição;Métricas de mídia on e off, métricas de aquisição e de negócios (desejável);Manipulação de dados não estruturados e semiestruturados;Conceito de dados primários, secundários e de terceiros.Inglês Avançado - ConversaçãoInformações adicionaisSerá um diferencial:Experiência prévia com uso de Metodologias Ágeis, ferramentas de app como firebase, appsflyer;Conhecimento de ferramentas como SQL, Python e R;",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13032773",
+   "fonte": "Gupy",
+   "titulo": "Pessoa Analista de Dados",
+   "empresa": "EnergyBBDO",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://energybbdo.gupy.io/job/eyJqb2JJZCI6MTMwMzI3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Sobre a AlmapBBDOQUEM SOMOS!#1 Agência Global da Década - Cannes Lions. Somos uma potência de criatividade e negócios que se reinventa todos os dias. Acreditamos que a criatividade é protagonista na geração de valor para as marcas, no crescimento dos negócios dos clientes e, não menos importante, na transformação das pessoas. Porque as pessoas são o centro da cultura da agência.Aqui na AlmapBBDO estimulamos um ambiente cada vez mais plural que permita trocas e aprendizados. Convidamos pessoas negras, LGBTQIAPN+, com deficiência, mulheres e vindas de diferentes níveis socioeconômicos, regiões e universidades do país a fazer parte do nosso time. Este é o nosso horizonte definitivo, visto por todas as equipes de nossa agência. E é assim que construímos, dia após dia, um ambiente diverso e uma grande ideia chamada AlmapBBDO.Venha fazer parte do nosso time!Responsabilidades e atribuiçõesAcompanhamento próximo e suporte à operação de mídia;Interação com times do cliente durante a participação de projetos;Apresentação de relatórios e análises para o cliente e demais times da agência;Colaborar com o planejamento estratégico aplicando pensamento crítico abrangente em relação à marca do cliente, suas ações e cenário competitivo, através dos dados disponíveis;Aumentar massa de dados disponíveis atuando em conjunto com equipe de engenharia de dados;Traduzir as necessidades analíticas em especificações de projetos para os especialistas (data solutions, data engineering, martech, social insights, research, etc);Participar das estratégias de canais, audiências e budget;Apresentar aos clientes com suporte dos especialistas (social, research, etc) em uma narrativa clara e compreensível para pessoas leigas (bom storytelling PPT/Keynote);Requisitos e qualificaçõesConhecimento e experiência com Google Analytics e ferramentas de marketing digital: plataformas de mídia, redes sociais, plataformas de audiência;Experiência prévia com implementação e análise de dados com o GA4 (Adobe Analytics será um diferencial);Abordagem propositiva para identificar e resolver problemas relacionados ao tema;Conhecimento intermediário / avançado em ferramentas de visualização de Dados: PowerBI/Looker Studio;Excel Avançado;Conceitos de marketing como jornada, funil de conversão, atribuição;Métricas de mídia on e off, métricas de aquisição e de negócios (desejável);Manipulação de dados não estruturados e semiestruturados;Conceito de dados primários, secundários e de terceiros.Inglês Avançado - ConversaçãoInformações adicionaisSerá um diferencial:Experiência prévia com uso de Metodologias Ágeis, ferramentas de app como firebase, appsflyer;Conhecimento de ferramentas como SQL, Python e R;",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13032720",
+   "fonte": "Gupy",
+   "titulo": "Pessoa Analista de Dados",
+   "empresa": "EnergyBBDO",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://energybbdo.gupy.io/job/eyJqb2JJZCI6MTMwMzI3MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Sobre a AlmapBBDOQUEM SOMOS!#1 Agência Global da Década - Cannes Lions. Somos uma potência de criatividade e negócios que se reinventa todos os dias. Acreditamos que a criatividade é protagonista na geração de valor para as marcas, no crescimento dos negócios dos clientes e, não menos importante, na transformação das pessoas. Porque as pessoas são o centro da cultura da agência.Aqui na AlmapBBDO estimulamos um ambiente cada vez mais plural que permita trocas e aprendizados. Convidamos pessoas negras, LGBTQIAPN+, com deficiência, mulheres e vindas de diferentes níveis socioeconômicos, regiões e universidades do país a fazer parte do nosso time. Este é o nosso horizonte definitivo, visto por todas as equipes de nossa agência. E é assim que construímos, dia após dia, um ambiente diverso e uma grande ideia chamada AlmapBBDO.Venha fazer parte do nosso time!Responsabilidades e atribuiçõesAcompanhamento próximo e suporte à operação de mídia;Interação com times do cliente durante a participação de projetos;Apresentação de relatórios e análises para o cliente e demais times da agência;Colaborar com o planejamento estratégico aplicando pensamento crítico abrangente em relação à marca do cliente, suas ações e cenário competitivo, através dos dados disponíveis;Aumentar massa de dados disponíveis atuando em conjunto com equipe de engenharia de dados;Traduzir as necessidades analíticas em especificações de projetos para os especialistas (data solutions, data engineering, martech, social insights, research, etc);Participar das estratégias de canais, audiências e budget;Apresentar aos clientes com suporte dos especialistas (social, research, etc) em uma narrativa clara e compreensível para pessoas leigas (bom storytelling PPT/Keynote);Requisitos e qualificaçõesConhecimento e experiência com Google Analytics e ferramentas de marketing digital: plataformas de mídia, redes sociais, plataformas de audiência;Experiência prévia com implementação e análise de dados com o GA4 (Adobe Analytics será um diferencial);Abordagem propositiva para identificar e resolver problemas relacionados ao tema;Conhecimento intermediário / avançado em ferramentas de visualização de Dados: PowerBI/Looker Studio;Excel Avançado;Conceitos de marketing como jornada, funil de conversão, atribuição;Métricas de mídia on e off, métricas de aquisição e de negócios (desejável);Manipulação de dados não estruturados e semiestruturados;Conceito de dados primários, secundários e de terceiros.Inglês Avançado - ConversaçãoInformações adicionaisSerá um diferencial:Experiência prévia com uso de Metodologias Ágeis, ferramentas de app como firebase, appsflyer;Conhecimento de ferramentas como SQL, Python e R;",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13032117",
+   "fonte": "Gupy",
+   "titulo": "Analista de Dados",
+   "empresa": "Next Fit",
+   "local": "Criciúma, Santa Catarina",
+   "uf": "SC",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://nextfit.gupy.io/job/eyJqb2JJZCI6MTMwMzIxMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Oportunidade para Analista de Dados (CS Ops) - Next Fit! 🚀Você é uma pessoa analítica, curiosa, gosta de investigar problemas, identificar padrões e encontrar oportunidades de melhoria por meio dos dados?A Next Fit é o maior ecossistema de software para negócios fitness e esportivos do Brasil. Estamos em crescimento acelerado e buscamos um Analista de Dados para integrar nosso time de Customer Success (CS) e contribuir diretamente para a evolução estratégica e operacional da área.Seu desafio será ir além dos números: compreender o comportamento dos nossos indicadores, investigar as causas dos problemas e transformar dados em informações estratégicas que apoiem nossas lideranças na tomada de decisões.\n🎯 Responsabilidades e atribuiçõesDesenvolver e acompanhar dashboards de performance das equipes de Customer Success;Monitorar indicadores de cancelamento (Churn), retenção, expansão e satisfação dos clientes;Transformar dados em informações estratégicas para a tomada de decisão das lideranças;Realizar análises de dados aplicadas à operação de CS, identificando tendências, oportunidades, gargalos e possíveis causas de problemas;Desenvolver análises que permitam identificar oportunidades de melhoria nos resultados e na eficiência operacional;Apoiar a construção de estratégias orientadas por dados;Contribuir para o fortalecimento de uma cultura de tomada de decisão baseada em dados.\n💜 Informações adicionaisAqui na Next Fit, acreditamos que o crescimento da empresa está diretamente conectado ao desenvolvimento das nossas pessoas. Por isso, oferecemos:Benefícios:Vale-alimentação de R$ 800,00;Vale-transporte;Plano de saúde;Wellhub (Gympass);Day Off no aniversário;Dia da Fruta;Plataforma de Cursos (Alura)Sala de jogos.🚀 Por que fazer parte da Next Fit?Somos movidos por grandes desafios, valorizamos pessoas que buscam constantemente se desenvolver e acreditamos que sempre existe uma maneira melhor de fazer as coisas.Aqui, você terá a oportunidade de atuar em desafios reais de negócio, propor soluções, participar de decisões estratégicas e acompanhar o impacto do seu trabalho nos resultados de uma empresa em crescimento acelerado.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12991598",
+   "fonte": "Gupy",
+   "titulo": "Analista de Ciência de Dados Júnior",
+   "empresa": "Casa dos Ventos",
+   "local": "Fortaleza, Ceará",
+   "uf": "CE",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE1OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos um(a) profissional para atuar em Ciência de Dados para integrar nosso time de Data Analytics. A pessoa atuará no desenvolvimento de modelos preditivos, algoritmos de Machine Learning e análises estatísticas avançadas, explorando dados para gerar insights estratégicos para o negócio. A posição envolve participação em projetos desafiadores de ciência e engenharia de dados em ambiente cloud, oferecendo um ambiente dinâmico, com forte oportunidade de aprendizado, desenvolvimento técnico e crescimento profissional.A posição está disponível para atuação em Fortaleza/CE ou São Paulo/SP.Responsabilidades e atribuiçõesDesenvolver e treinar modelos de Machine Learning (supervisionados e não-supervisionados) para resolver desafios de negóciosRealizar Análise Exploratória de Dados (EDA) para identificar tendências, padrões e anomalias em grandes conjuntos de dadosAvaliar, otimizar e monitorar a performance contínua de modelos preditivosTrabalhar em conjunto com a Engenharia de Dados para garantir o consumo adequado de dados estruturados e não-estruturados e criar pipelines de machine learning em cloudFazer o deploy de modelos utilizando containers (Docker), máquinas virtuais e APIs para integração com outros sistemasTraduzir problemas de negócios em soluções de dados e gerar documentação/apresentações com insights claros para os times e stakeholdersRequisitos e qualificaçõesFormação superior completa em Engenharia, Ciências da Comutação, Ciências de Dados, Estatística ou áreas correlatas Proficiência em inglêsLinguagens de programação: Python/SQLConhecimentos em probabilidade e estatísticaGoogle Cloud Platform (Ou outra nuvem)Experiência com:GIT e versionamento de códigoBibliotecas de manipulação de dados e Machine Learning (ex: Pandas, Scikit-Learn, Numpy)Banco de dados relacionalFerramentas de BI (Tableau, Power BI, Looker)Informações adicionaisVantagens para vocêPacote de benefícios competitivos;Oportunidades de aprendizado e desenvolvimento.Valorizamos a privacidade e a segurança dos dados de todos os candidatos. As informações fornecidas no processo de seleção são coletadas exclusivamente para fins de recrutamento e seleção e serão tratadas de acordo com as normas de proteção de dados pessoais aplicáveis. Adotamos medidas técnicas e organizacionais para garantir que os dados sejam armazenados de segura, acessíveis apenas por pessoas envolvidas no processo seletivo. Os dados não serão compartilhados com terceiros, exceto quando exigido por lei, e serão mantidos apenas pelo tempo necessário para os fins do processo de seleção.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13036068",
+   "fonte": "Gupy",
+   "titulo": "IA Data Scientist | Mid (Remote)",
+   "empresa": "Air Company",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMzYwNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuições\nDesenvolver modelos de Machine Learning e soluções de IA para problemas de negócio, desde a exploração dos dados até a produção.Construir soluções com LLMs compatíveis com a API da OpenAI, incluindo RAG, recuperação de informação (Information Retrieval) e embeddings.Colocar modelos em produção utilizando práticas de MLOps, incluindo versionamento, monitoramento e retreinamento.Disponibilizar modelos por meio de APIs, com inferência em lote e online.Avaliar o desempenho dos modelos e comunicar os resultados às áreas de negócio.Trabalhar em conjunto com a engenharia de dados na preparação e disponibilização dos dados utilizados pelos modelos.Atuar em time ágil, junto com Product Owner, Agile Master, engenheiros de dados e analistas de BI.\nRequisitos e qualificaçõesFormação superior concluída em áreas de TI, Ciência de Dados, Engenharia, Matemática, Estatística, Física ou Química; ou graduação em qualquer área com pós-graduação concluída em TI ou Ciência de Dados/IA;Experiência com Python aplicado à Ciência de Dados e Machine Learning;Conhecimento em LLMs, RAG, recuperação de informação (Information Retrieval) e embeddings;Experiência com MLOps, deploy e monitoramento de modelos;Conhecimento em inferência em lote e online;Experiência no desenvolvimento de APIs e versionamento de código com Git.Diferenciais: Certificações em Ciência de Dados, Inteligência Artificial ou plataformas de dados. Experiência com Databricks ou Dataiku. Experiência com séries temporais ou dados industriais. Experiência no setor de energia.Informações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit maternidade;Licença maternidade e paternidade estendidas; Programa de indicações.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12845197",
+   "fonte": "Gupy",
+   "titulo": "Assistente de Data Science",
+   "empresa": "Cortex",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://cortex.gupy.io/job/eyJqb2JJZCI6MTI4NDUxOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "🔎 #Conheça um pouco sobre a área:Bora fazer parte de um time brilhante em uma das maiores empresas de inteligência de dados do Brasil?Temos vaga no time de Data Science da Cortex!\nComo Assistente de Data Science\n, você trabalhará na nossa oferta de inteligência de localização, atuando na construção de modelos de Machine Learning diversos. Nossa carteira conta com empresas grandes como McDonald's, Heineken, O Boticário, Natura, Nestlé, Burguer King, Oxxo, Gol, Cacau Show e centenas de outras empresas.Responsabilidades e atribuições🎯#Desafios que você vai encontrar:Apoiar o desenvolvimento e o treino de modelos de Machine Learning;Preparar e tratar dados, fazer análises exploratórias e visualizações;Ajudar na validação de modelos e hipóteses;Programar em Python e versionar código com Git;Verificar criticamente o que a IA produz antes de usar em modelos e entregas;Documentar análises e apresentar resultados para o time.Requisitos e qualificações✔️ #Conhecimentos importantes para a posição:Formação em andamento (últimos semestres) ou concluída em áreas exatas (computação, engenharia, física, estatística, matemática etc.);Experiência prévia com dados, seja em estágio, iniciação científica ou projetos pessoais;Noções de estatística e dos principais algoritmos de Machine Learning (regressão, árvores, validação cruzada);Conhecimento intermediãrio de Python e SQL;Cuidado com dados sensíveis ao usar ferramentas de IA.⭐ #Diferencial para a posição:Contato prévio com processamento de dados geográficos;Boa comunicação e storytelling;Capacidade de trabalhar de forma independente e em equipe;Vontade de aprender e de receber feedback;Uso frequente de ferramentas de IA generativa no estudo ou no trabalhoInformações adicionais💜 #PraVocê Nossos Beneficios:PraVocê no dia a dia 🌞:Vale Refeição ou Alimentação; Gympass/TotalPass;Auxílio home-office; PraVocê & Família👩‍👩‍👧‍👦:Plano de Saúde e Plano Odontológico; Auxílio creche (até os 6 anos completos da criança):Licença-Maternidade, Paternidade e Adotante Estendidas (#todasasfamíliasimportam); Seguro de Vida;Day Off de Aniversário (Um dia de folga para tirar no dia ou durante o mês do seu aniversário.);Dia da Família (Um dia de folga para mamães e papais tirarem entre os meses de maio e agosto e aproveitar como quiserem.);Pausa Mental (Uma semana corrida de folga em JANEIRO para que descansem e recarreguem as baterias.).PraVocê AINDA MAIS🔝:● Senso de propósito ao fazer parte de um time que está construindo algo que será perene e trará frutos para a sociedade, seja a Cortex em si enquanto \"startup\" em rápido crescimento que gerará cada vez mais empregos, seja o produto Plataforma Cortex, que será usado por cada vez mais usuários no Brasil e exterior. ● Ambiente de trabalho descontraído, jovem, empreendedor e meritocrático, sem espaço para política.. ;-) ● Oportunidade de desenvolvimento de carreira e crescimento numa empresa que não para de crescer.Valorizamos, cultivamos e respeitamos as diferenças, por isso proporcionamos um ambiente aberto e inclusivo.Todas as nossas posições são elegíveis para pessoas com deficiência.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13030366",
+   "fonte": "Gupy",
+   "titulo": "IA Data Scientist | Mid (Remote)",
+   "empresa": "Air Company",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-15",
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMzAzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuições\nDesenvolver modelos de Machine Learning e soluções de IA para problemas de negócio;Construir soluções com LLMs, incluindo RAG, recuperação de informação e embeddings;Implementar práticas de MLOps, contemplando versionamento, monitoramento e retreinamento de modelos;Realizar deploy de modelos e disponibilizá-los por meio de APIs, com inferência em lote e online;Avaliar o desempenho dos modelos e apresentar resultados às áreas de negócio;Atuar em parceria com Engenharia de Dados na preparação e disponibilização dos dados;Colaborar com equipes multidisciplinares em um ambiente de desenvolvimento ágil.\nRequisitos e qualificações\nFormação superior concluída em áreas de TI, Ciência de Dados, Engenharia, Matemática, Estatística, Física ou Química; ou graduação em qualquer área com pós-graduação concluída em TI ou Ciência de Dados/IA;Experiência com Python aplicado à Ciência de Dados e Machine Learning;Conhecimento em LLMs, RAG, recuperação de informação (Information Retrieval) e embeddings;Experiência com MLOps, deploy e monitoramento de modelos;Conhecimento em inferência em lote e online;Experiência no desenvolvimento de APIs e versionamento de código com Git.Diferenciais: Certificações em Ciência de Dados, Inteligência Artificial ou plataformas de dados. Experiência com Databricks ou Dataiku. Experiência com séries temporais ou dados industriais. Experiência no setor de energia.\nInformações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit maternidade;Licença maternidade e paternidade estendidas; Programa de indicações.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12951388",
+   "fonte": "Gupy",
+   "titulo": "PROFESSOR A - DADOS - LONDRINA PR",
+   "empresa": "Cogna Educação",
+   "local": "Londrina, Paraná",
+   "uf": "PR",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-07",
+   "link": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5NTEzODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "A Cogna é a maior e mais completa organização de soluções educacionais do Brasil. Com atuação dos 2 aos 100 anos, reúne negócios de Educação Básica, Ensino Superior e Educação Continuada, combinando conteúdo, tecnologia, dados e conhecimento pedagógico para oferecer experiências de aprendizagem cada vez mais relevantes e personalizadas. Presente em todo o país, a companhia tem como propósito impulsionar pessoas e organizações a construírem uma melhor versão de si por meio da educaçãoCom mais de 26 mil colaboradores, a Cogna reúne pessoas com diferentes trajetórias, experiências e perspectivas para construir uma cultura em que a colaboração fortalece o aprendizado, amplia a inovação e contribui para melhores decisões. É dessa pluralidade que nasce Uma Só Cogna, conectando pessoas, negócios e competências em torno de um propósito comum.Como será seu dia a dia:Você atuará na área acadêmica, preparando e ministrando aulas, aplicando provas, acompanhando o desenvolvimento dos alunos sob sua responsabilidade sempre buscando otimizar o aproveitamento das aulas utilizando todas as metodologias e tecnologias disponíveis no momento.Responsabilidades e atribuiçõesMinistrar disciplinas, elaboração de materiais didáticos, participação de reuniões acadêmicas, uso metodologias ativas e demais atividades acadêmicas relacionadas.Requisitos e qualificações\nTitulação mínima: Mestrado.Experiência profissional na área de Dados, incluindo bancos de dados, modelagem, análise e gerenciamento de informações.Conhecimentos em programação e tecnologias relacionadas à gestão de dados.Disponibilidade mínima de 20 horas semanais.\nInformações adicionaisBolsas de estudo de graduação e pós graduação: nossas unidades de ensino para que você e seus dependentes (cônjuge e filhos). Wellhub (Gympass): para que você possa se movimentar no seu dia a dia. Programa Ninho: Um programa dedicado às nossas famílias que estão aguardando um novo bebê. Valoriza - Programa de Recrutamento Interno: Para impulsionar sua carreira por meio de oportunidades internas.Seguro de Vida: Este beneficio é compulsório, a todos os colaboradores CLT, sem custo, e estão inclusos na apólice de seguro, a partir da sua data de admissão. Aqui, acreditamos no respeito, na diversidade e na busca da inclusão em todas suas frentes. Todos os candidatos qualificados serão considerados independentemente de raça, gênero, identidade, expressão de gênero, orientação sexual, nacionalidade, genética, deficiência ou de qualquer outra base. Nosso propósito é avançar cada vez mais, gerando empregabilidade para talentos diversos. Venha enriquecer nosso time!",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:13026139",
    "fonte": "Gupy",
@@ -46,7 +293,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -65,7 +312,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -84,7 +331,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -103,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -122,7 +369,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -141,7 +388,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -156,11 +403,11 @@
    "contrato": "Homeoffice",
    "publicada_em": "2026-12-14",
    "link": "https://jobs.lever.co/ciandt/4c58d1b2-06e9-4adb-8826-c2c0168925d3",
-   "descricao": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nAt CI&T, we help large enterprises transform the potential of technology into real business impact through innovation, AI-powered solutions, and digital transformation.\nWe are looking for a Mid-Level Data Engineer to join our team and contribute to the design, development, and implementation of scalable data engineering solutions.\nIn this role, you will work on building and optimizing data pipelines, ensuring data quality, performance, security, and governance. You will also collaborate with cross-functional teams and contribute to technical and architectural decisions, progressively taking ownership of data engineering initiatives.\nWhat you will do\nDesign, build, optimize, and maintain scalable data pipelines and ETL/ELT processes to support analytics and Business Intelligence solutions.\nImplement and maintain data architectures, including Data Lakes, Data Warehouses, and data integration layers.\nDevelop data quality checks, validation processes, and monitoring solutions to ensure data reliability and consistency.\nBuild and maintain integrations across multiple data sources, tools, and analytics platforms.\nMonitor and optimize pipeline performance, query efficiency, and storage costs.\nCreate and maintain technical documentation covering data architectures, pipelines, and engineering processes.\nApply best practices for data security, governance, and compliance with privacy regulations.\nCollaborate with the team in defining and implementing scalable data architectures.\nManage data lifecycle processes, including data retention, purging, version control, and anonymization.\nLeverage AI tools and automation to improve data engineering workflows and development efficiency.\nWhat we expect from you\nProfessional experience in Data Engineering or a related field.\nExperience working with at least one major cloud platform: AWS, Azure, or GCP.\nHands-on experience with Databricks or Snowflake.\nExperience developing and maintaining data pipelines and ETL/ELT processes.\nKnowledge of Data Warehousing solutions such as BigQuery, Snowflake, Amazon Redshift, or similar platforms.\nStrong SQL skills and experience with at least one programming language, such as Python, Scala, or Java.\nKnowledge of data modeling, database design, and data integration principles.\nUnderstanding of data quality, governance, and performance optimization practices.\nIntermediate English proficiency (B2 level or higher).\nNice to have\nExperience with modern data stack technologies such as dbt, Apache Airflow, Fivetran, or Stitch.\nKnowledge of data streaming technologies such as Kafka, Google Pub/Sub, or Amazon Kinesis.\nExperience with Docker and container orchestration tools such as Kubernetes.\nFamiliarity with AI/ML pipelines and MLOps practices.\nExperience with Infrastructure as Code (IaC) tools such as Terraform or AWS CloudFormation.\nWhy CI&T?\nJoin a collaborative environment where you can work with talented professionals, contribute to challenging projects, and continue developing your technical skills while building innovative data solutions.\nReady to take the next step in your Data Engineering career? Apply now and join us!\n \n \n#LI-LL1\n",
+   "descricao": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nAt CI&T, we help large enterprises transform the potential of technology into real business impact through innovation, AI-powered solutions, and digital transformation.\nWe are looking for a Mid-Level Data Engineer to join our team and contribute to the design, development, and implementation of scalable data engineering solutions.\nIn this role, you will work on building and optimizing data pipelines, ensuring data quality, performance, security, and governance. You will also collaborate with cross-functional teams and contribute to technical and architectural decisions, progressively taking ownership of data engineering initiatives.\nWhat you will do\nDesign, build, optimize, and maintain scalable data pipelines and ETL/ELT processes to support analytics and Business Intelligence solutions.\nImplement and maintain data architectures, including Data Lakes, Data Warehouses, and data integration layers.\nDevelop data quality checks, validation processes, and monitoring solutions to ensure data reliability and consistency.\nBuild and maintain integrations across multiple data sources, tools, and analytics platforms.\nMonitor and optimize pipeline performance, query efficiency, and storage costs.\nCreate and maintain technical documentation covering data architectures, pipelines, and engineering processes.\nApply best practices for data security, governance, and compliance with privacy regulations.\nCollaborate with the team in defining and implementing scalable data architectures.\nManage data lifecycle processes, including data retention, purging, version control, and anonymization.\nLeverage AI tools and automation to improve data engineering workflows and development efficiency.\nWhat we expect from you\nProfessional experience in Data Engineering or a related field.\nExperience working with at least one major cloud platform: AWS, Azure, or GCP.\nHands-on experience with Databricks or Snowflake.\nExperience developing and maintaining data pipelines and ETL/ELT processes.\nKnowledge of Data Warehousing solutions such as BigQuery, Snowflake, Amazon Redshift, or similar platforms.\nStrong SQL skills and experience with at least one programming language, such as Python, Scala, or Java.\nKnowledge of data modeling, database design, and data integration principles.\nUnderstanding of data quality, governance, and performance optimization practices.\nAdvanced English proficiency (B2 level or higher) is mandatory. \nNice to have\nExperience with modern data stack technologies such as dbt, Apache Airflow, Fivetran, or Stitch.\nKnowledge of data streaming technologies such as Kafka, Google Pub/Sub, or Amazon Kinesis.\nExperience with Docker and container orchestration tools such as Kubernetes.\nFamiliarity with AI/ML pipelines and MLOps practices.\nExperience with Infrastructure as Code (IaC) tools such as Terraform or AWS CloudFormation.\nWhy CI&T?\nJoin a collaborative environment where you can work with talented professionals, contribute to challenging projects, and continue developing your technical skills while building innovative data solutions.\nReady to take the next step in your Data Engineering career? Apply now and join us!\n \n \n#LI-LL1\n",
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -179,7 +426,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -198,7 +445,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -217,7 +464,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -236,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -255,7 +502,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -274,7 +521,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -293,7 +540,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -312,7 +559,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -350,7 +597,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -369,7 +616,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -388,7 +635,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -407,7 +654,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -427,7 +674,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
    "ultima_vez": "2026-12-15T07:39:42+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12963861",
@@ -445,7 +692,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -464,7 +711,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -483,7 +730,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -502,7 +749,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -521,7 +768,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -540,7 +787,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -559,7 +806,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -578,7 +825,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -597,7 +844,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -616,7 +863,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -635,7 +882,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -655,7 +902,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
    "ultima_vez": "2026-12-15T07:39:42+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13003325",
@@ -673,7 +920,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -692,7 +939,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -711,7 +958,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -731,7 +978,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
    "ultima_vez": "2026-12-15T07:39:42+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12973335",
@@ -768,7 +1015,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -787,7 +1034,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -806,7 +1053,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -844,7 +1091,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -863,7 +1110,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -920,7 +1167,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -939,7 +1186,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -958,7 +1205,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -996,7 +1243,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -1015,7 +1262,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -1034,7 +1281,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -1053,7 +1300,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -1072,7 +1319,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -1129,7 +1376,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -1148,7 +1395,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -1167,7 +1414,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -1206,7 +1453,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
    "ultima_vez": "2026-12-15T07:39:42+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12971881",
@@ -1224,7 +1471,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -1262,7 +1509,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-15T07:39:42+00:00",
+   "ultima_vez": "2026-12-16T04:44:52+00:00",
    "ativa": true
   },
   {
@@ -1282,7 +1529,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
    "ultima_vez": "2026-12-15T07:39:42+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12966956",
@@ -1301,7 +1548,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
    "ultima_vez": "2026-12-15T07:39:42+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12961181",
@@ -1320,7 +1567,7 @@
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-02T07:58:45+00:00",
    "ultima_vez": "2026-12-15T07:39:42+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12966722",

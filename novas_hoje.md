@@ -1,15 +1,6 @@
-# 13 vagas novas — 2026-12-16
+# 4 vagas novas — 2026-12-16
 
-- **Analista Técnico de Produto - Engenharia de Dados: EGI** · EDAG Group · Resende, Rio de Janeiro · `nao_informado` — [abrir](https://edag.gupy.io/job/eyJqb2JJZCI6MTMwMzc5MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista Planejamento Desenvolvimento Produto JR - Foco em Dados** · Honda · São Paulo, São Paulo · `junior` — [abrir](https://honda.gupy.io/job/eyJqb2JJZCI6MTI4NTY4NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista de Dados Júnior** · Grupo Delta Energia · São Paulo, São Paulo · `junior` — [abrir](https://deltaenergia.gupy.io/job/eyJqb2JJZCI6MTMwMzU5NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista de Engenharia de Dados Júnior** · Casa dos Ventos · Fortaleza, Ceará · `junior` — [abrir](https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE3NjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Pessoa Analista de Dados** · EnergyBBDO · São Paulo, São Paulo · `nao_informado` — [abrir](https://energybbdo.gupy.io/job/eyJqb2JJZCI6MTMwMzI4MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Pessoa Analista de Dados** · EnergyBBDO · São Paulo, São Paulo · `nao_informado` — [abrir](https://energybbdo.gupy.io/job/eyJqb2JJZCI6MTMwMzI3NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Pessoa Analista de Dados** · EnergyBBDO · São Paulo, São Paulo · `nao_informado` — [abrir](https://energybbdo.gupy.io/job/eyJqb2JJZCI6MTMwMzI3MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista de Dados** · Next Fit · Criciúma, Santa Catarina · `nao_informado` — [abrir](https://nextfit.gupy.io/job/eyJqb2JJZCI6MTMwMzIxMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Analista de Ciência de Dados Júnior** · Casa dos Ventos · Fortaleza, Ceará · `junior` — [abrir](https://casadosventos.gupy.io/job/eyJqb2JJZCI6MTI5OTE1OTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **PROFESSOR A - DADOS - LONDRINA PR** · Cogna Educação · Londrina, Paraná · `nao_informado` — [abrir](https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5NTEzODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **IA Data Scientist | Mid (Remote)** · Air Company · Remoto · `nao_informado` — [abrir](https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMzYwNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Assistente de Data Science** · Cortex · Remoto · `nao_informado` — [abrir](https://cortex.gupy.io/job/eyJqb2JJZCI6MTI4NDUxOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **IA Data Scientist | Mid (Remote)** · Air Company · Remoto · `nao_informado` — [abrir](https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMzAzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Analista de Dados Júnior, Pleno ou Sênior. - Vagas Afirmativas para Pessoas com Deficiência** · Michael Page | Enterprise Solutions · São Paulo, São Paulo · `junior` — [abrir](https://es-michaelpagebr.gupy.io/job/eyJqb2JJZCI6MTMwNDMzMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **ADMINISTRADOR DE DADOS** · Globalweb · Remoto · `nao_informado` — [abrir](https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTMwNDMzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Pessoa Engenheira de Dados** · BIP Brasil · São Paulo, São Paulo · `nao_informado` — [abrir](https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwMzAxOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **AZZAS F&L | Analista de Dados e AI | Banco de Talentos** · AZZAS 2154 FASHION & LIFESTYLE · Rio de Janeiro, Rio de Janeiro · `nao_informado` — [abrir](https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI5NzA3NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)

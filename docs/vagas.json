@@ -1,35 +1,111 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-16T04:44:52+00:00",
+  "atualizado_em": "2026-12-16T19:55:12+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 562,
+    "brutas": 577,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 822,
+    "brutas": 824,
     "empresas_com_erro": []
    },
    "lever": {
     "ok": true,
-    "brutas": 104,
+    "brutas": 100,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1488,
-  "aceitas_hoje": 64,
-  "novas_hoje": 13,
+  "brutas": 1501,
+  "aceitas_hoje": 68,
+  "novas_hoje": 4,
   "descartes": {
-   "nível acima de júnior": 96,
-   "nível estagio desativado": 14,
-   "não é de dados": 905,
-   "antiga": 408,
+   "nível acima de júnior": 108,
+   "nível estagio desativado": 16,
+   "não é de dados": 904,
+   "antiga": 404,
    "local/modalidade": 1
   }
  },
  "vagas": [
+  {
+   "id": "gupy:13043334",
+   "fonte": "Gupy",
+   "titulo": "Analista de Dados Júnior, Pleno ou Sênior. - Vagas Afirmativas para Pessoas com Deficiência",
+   "empresa": "Michael Page | Enterprise Solutions",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-16",
+   "link": "https://es-michaelpagebr.gupy.io/job/eyJqb2JJZCI6MTMwNDMzMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Você quer desempenhar um papel essencial na construção de um futuro melhor, trabalhando em projetos que possuem impacto na sociedade e no meio ambiente?Então junte-se à nossa equipe e venha construir o futuro na Siemens!Falar em Siemens no Brasil é falar em fazer o que importa para a sociedade 👥Empresa líder, com mais de 155 anos de atuação no Brasil, a Siemens combina os mundos real e digital em: tecnologia para automação, digitalização industrial, softwares, sistemas de energia, edifícios e indústrias. Ao longo de sua história, a companhia contribuiu ativamente para a construção e para a modernização da infraestrutura brasileira, com um portfólio de soluções inovadoras que capacita seus clientes a acelerarem sua própria transformação digital e a alcançarem maior sustentabilidade. 🚀Quer fazer parte desse time?Na nossa equipe de Reporting & Analysis, estamos em busca de entusiastas de BI altamente motivados e facilitadores da transformação digital que queiram fazer a diferença!Cada projeto é uma nova oportunidade para você demonstrar suas habilidades e moldar o futuro da empresa. Suas soluções ajudarão clientes em todo o mundo a compreenderem seus dados e tomarem decisões assertivas.Oferecemos a você o conhecimento mais recente, aliado a bastante autonomia para ações e tomadas de decisão independentes. Isso fará de você um agente de mudança confiável, íntegro e com visão de futuro em nossa equipe de consultores — já estamos à sua espera!Responsabilidades e atribuiçõesTransforme o mundo de amanhã conosco!Somos consultores na Global Business Services, com foco em relatórios, análise e visualização de dados.Buscamos inspirar e impulsionar a comunidade de digitalização em toda a Siemens.Por meio dessas tarefas e processos, prestamos consultoria e descobrimos/definimos ideias para relatórios, automação e digitalização.Comunicamo-nos ativamente com colegas, além de clientes internos e externos.Mantemos contato próximo com diversos parceiros internos para promover uma compreensão coletiva da transformação digital, de oportunidades e do compartilhamento de melhores práticas.Também oferecemos treinamentos internos para capacitar colegas de vários departamentos a utilizarem as tecnologias mais recentes.\nRequisitos e qualificaçõesÉ fundamental ter um conhecimento profundo do Power BI da Microsoft e de seus componentes, incluindo DAX e Power Query.Experiência com SQL e/ou Snowflake, demonstrando capacidade de manipular e analisar dados com eficácia.Familiaridade com ETL e automação low-code será considerada um diferencial.Experiência na implementação de processos automatizados e, portanto, na análise de processos, planejamento de projetos e implementação subsequente.Capacidade de desenvolver soluções em conjunto com diferentes parceiros, além de excelentes habilidades de comunicação e apresentação para expor seus resultados.Ser paciente e ágil diante de situações difíceis, mantendo a determinação em momentos de alta pressão.Demonstrar profunda compreensão intercultural e gostar de trabalhar em equipes internacionais e multidisciplinares.Flexibilidade e disponibilidade para viajar, principalmente pela Europa.Certificações profissionais em Gestão de Projetos (PM) ou melhoria de processos são diferenciais (ex.: LSS, Scrum, ITIL, CPM).\nInformações adicionais\nLocal de trabalho e modelo de contratação:• CLT, modelo híbrido (home office em alguns dias da semana!)• Local de trabalho – São Paulo Capital (Anhanguera)Se você se identifica com o que estamos procurando, venha se aplicar!Equipes diversificadas são equipes melhores! Se todos pensarmos da mesma forma, a inovação dificilmente acontece. Por isso, buscamos talentos de diferentes origens, gêneros, idades, raças, orientação sexual e pessoas com deficiência. Na Siemens, as oportunidades são para todos.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13043394",
+   "fonte": "Gupy",
+   "titulo": "ADMINISTRADOR DE DADOS",
+   "empresa": "Globalweb",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "Banco de talentos",
+   "publicada_em": "2026-12-16",
+   "link": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTMwNDMzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Nosso time é formado por excelentes profissionais da área da tecnologia.Colaboração e comprometimento fazem parte do nosso dia-a-dia, quando desenvolvemos novas funcionalidades, construindo um produto robusto e escalável.Fazendo parte de nossa equipe, seu trabalho irá impactar em milhares de usuários, de algumas das maiores empresas do país, que utilizam nossa solução diariamente.Responsabilidades e atribuiçõesRealizar a modelagem dos dados de forma cooperativa, modular as necessidades negocias na forma de modelo de dados, utilizar ferramentas de modelagem lógica e física, utilizar os padrões corporativos de nomenclaturas de atributos, tabelas relacionamentos e associativasRequisitos e qualificaçõesFormação:Graduação em curso de nível superior na área de Tecnologia da Informação, ou conclusão de qualquer curso de nível superior acompanhado de certificado de curso de pós-graduação (especialização, mestrado ou doutorado) na área de Tecnologia da Informação de, no mínimo, 360 horas.Informações adicionaisNossos benefícios:\nPlano de Saúde;Plano Odontológico;Seguro de Vida – Porto SeguroVale Refeição ou Vale Alimentação;Vale Transporte: é concedido ao colaborador, para uso no trajeto residência – trabalho – residência, e será descontado mensalmente o percentual de 6% sob o valor do salário, limitado ao valor do benefício (opcional);Day off: será concedido ao colaborador folga em virtude do dia do aniversário, devendo este ser usufruído na mesma data e/ou no mês do aniversário;Wellhub / Totalpass;Convênio PetLove;Zenklub;Convênios e Parcerias (Instituições de Ensino, Academias, Cursos de Idiomas entre outros);",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13030194",
+   "fonte": "Gupy",
+   "titulo": "Pessoa Engenheira de Dados",
+   "empresa": "BIP Brasil",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-16",
+   "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwMzAxOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Sobre a oportunidadeBuscamos um profissional com forte domínio em programação Python para atuar no desenvolvimento e evolução de soluções tecnológicas em uma instituição financeira de grande porte.O profissional atuará na construção de aplicações, componentes, integrações e automações, com foco em qualidade de código, performance, escalabilidade e eficiência operacional, em um ambiente que utiliza ferramentas avançadas de inteligência artificial para apoiar o ciclo de desenvolvimento de software.\nResponsabilidades e atribuições\nPrincipais responsabilidadesDesenvolver, implementar e evoluir soluções utilizando Python.Construir aplicações, bibliotecas, módulos e componentes reutilizáveis.Desenvolver scripts e rotinas de processamento e automação.Realizar manutenção, refatoração e otimização de códigos existentes.Identificar e solucionar problemas de performance e eficiência das aplicações.Desenvolver integrações entre sistemas e diferentes fontes de dados.Implementar testes automatizados, tratamento de exceções e mecanismos de logging.Participar de revisões de código e discussões técnicas sobre arquitetura e desenvolvimento.Utilizar ferramentas de inteligência artificial para acelerar o desenvolvimento e a qualidade das entregas.Requisitos e qualificações\nRequisitos técnicos obrigatóriosSólida experiência em desenvolvimento e programação Python.Domínio de programação orientada a objetos e programação funcional.Conhecimento aprofundado em estruturas de dados, algoritmos e lógica de programação.Experiência com modularização, abstração e reutilização de código.Conhecimento em boas práticas de engenharia de software, Clean Code e princípios SOLID.Experiência com debugging, tratamento de exceções e otimização de performance.Conhecimento em testes unitários e automatizados.Experiência com versionamento de código utilizando Git.Capacidade de desenvolver soluções de forma autônoma, desde a interpretação dos requisitos até a implementação.Conhecimentos desejáveis e diferenciaisExperiência com Databricks, notebooks, jobs e workflows.Conhecimentos em SQL e bancos de dados relacionais.Experiência com automação de processos e rotinas operacionais.Conhecimento em bibliotecas Python, como Pandas, NumPy, Polars e PySpark.Experiência com desenvolvimento e consumo de APIs REST.Conhecimentos em processamento de grandes volumes de dados.Experiência com ferramentas de desenvolvimento assistido por inteligência artificial, especialmente Windsurf (Devin Desktop) e Devin.Familiaridade com agentes autônomos de desenvolvimento, engenharia de prompts e geração assistida de código.Conhecimentos em cloud, Docker e CI/CD.Experiência em instituições financeiras ou ambientes corporativos de grande porte.Perfil comportamentalPerfil essencialmente técnico e hands-on.Forte capacidade analítica e raciocínio lógico.Autonomia e proatividade na resolução de problemas complexos.Capacidade de aprender e incorporar novas tecnologias.Senso crítico em relação à qualidade das soluções desenvolvidas.Boa comunicação e capacidade de interação com equipes técnicas e de negócio.\nInformações adicionais\nLocalização: São Paulo/SP – Região da Av. Juscelino Kubitschek (JK)Modelo de trabalho: Híbrido – 3 dias presenciais por semanaSegmento: Serviços Financeiros – Banco de grande porte\nInformações adicionaisCONHEÇA NOSSOS BENEFÍCIOSAlguns dos nossos benefícios são flexíveis para que você possa distribuí-los de acordo com suas necessidades, interesses e momento de vida. São eles:All Points (Programa de pontos para passagens áreas e hospedagens);Assistência Médica;Assistência Odontológica;Seguro de vida;Convênio para Pet;Mobilidade (incluindo opção de combustível e Uber, 99);Reembolso Flex (óculos, vacinas, educação, shows e outros);Vale Refeição e/ou Vale Alimentação.Outros benefícios:Birthday off;Gympass;Consultoria financeira e empréstimo facilitado;Clube Alelo com diversos descontos em lojas e farmácias;Licença Maternidade de 180 dias;Licença Paternidade de 30 dias;Auxílio creche no primeiro ano do bebê;Vale Transporte conforme a demanda do projeto ou área;Programa de bônus anual;Comissionamento por indicação de novos clientes.PROGRAMAS DE DESENVOLVIMENTOUm dos pontos fortes de ser Biper é que ousamos em pensar como empreendedores e moldamos nosso futuro com nossa capacidade de pensar minuciosamente e agir com três passos à frente, pavimentando o caminho para o futuro que nossos clientes querem viver.E para isso, precisamos estar constantemente aprendendo e reaprendendo, somos #LifeLongLearning.Na BIP temos programas consolidados a nível Global e nacional para que você tenha uma jornada de desenvolvimento, crescimento e liberdade para você conquistar o que sonha. Aqui você é o protagonista da sua carreira!Vamos juntos nessa? Confere os principais programas que a BIP pode te oferecer para você chegar aonde deseja:Um centro de CAPACITAÇÃO e FORMAÇÃO Global com os conteúdos e cursos mais atualizados do mercado;Flex Time - um momento da sua semana dedicado para o seu",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:12970761",
+   "fonte": "Gupy",
+   "titulo": "AZZAS F&L | Analista de Dados e AI | Banco de Talentos",
+   "empresa": "AZZAS 2154 FASHION & LIFESTYLE",
+   "local": "Rio de Janeiro, Rio de Janeiro",
+   "uf": "RJ",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "Banco de talentos",
+   "publicada_em": "2026-12-16",
+   "link": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI5NzA3NjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "E se a moda do futuro fosse construída por você? 🚀\nNo Azzas 2154 Fashion & Lifestyle, o maior grupo de moda da América Latina, a IA já saiu do slide e entrou na operação. São mais de 30 marcas, como Farm, Animale, Arezzo, Schutz, Reserva e Hering, e cada uma tem problemas reais esperando por quem saiba resolvê-los.\nAqui, nossa área de tecnologia, dados e IA, quem faz isso acontecer é gente que gosta de ir lá, entender o problema e entregar. Este banco de talentos é para você que quer ser essa pessoa.\nResponsabilidades e atribuiçõesO que você vai fazer, quando a oportunidade surgir\nPegar um problema real de uma área de negócio e levá-lo até a solução, de ponta a ponta\nTransformar demandas em soluções técnicas: automação, analytics, modelos, agentes e aplicações\nEscolher e integrar as ferramentas certas, com foco em valor, velocidade e qualidade\nSentar à mesa com lideranças e influenciar decisões e prioridades\nSer referência técnica: compartilhar o que aprende e puxar o time junto\nAcionar o Tech Lead quando o desafio pedir uma decisão de arquitetura\nRequisitos e qualificaçõesMão na massa: o que buscamos\nSQL e programação no seu dia a dia\nUso de ferramentas de IA para desenvolver, como o Claude Code\nExperiência com IA aplicada a contextos reais de negócio\nVivência com dados, modelos, APIs, automações e visualizações\nPensamento crítico para avaliar trade-offs técnicos e o impacto no negócio\nFamiliaridade com GCP e BigQuery é um diferencial\nInformações adicionaisJeito de ser\nResolutivo(a): se algo quebrou, você descobre quem pode ajudar, marca a conversa e destrava, sem ficar esperando\nComunicação clara com as áreas de negócio\nSenso crítico para questionar demandas e redirecionar o esforço para onde há mais valor\nConforto com um ambiente dinâmico e em amadurecimento\nMentalidade colaborativa e de compartilhamento\nNossos benefícios\nPlano de saúde e odontológico, seguro de vida, Wellhub ou TotalPass, cartão flexível Flash, vale transporte, parceria com o SESC, clube de vantagens, day off de aniversário, descontos nas marcas do grupo, trilhas de aprendizagem e participação nos resultados, conforme a política vigente. Os benefícios podem variar de acordo com o cargo e a unidade.\nComo funciona o banco de talentos\nAo se candidatar, seu perfil entra no nosso radar. Quando surgir uma vaga com a sua cara, o time de Gente & Gestão entra em contato com você. O cadastro no banco não garante uma vaga imediata, mas garante que a gente vai lembrar de você.\nSonhar grande para fazer gigante, com gente boa e do bem. 💛",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:13037932",
    "fonte": "Gupy",
@@ -46,7 +122,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -65,7 +141,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -84,7 +160,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -103,7 +179,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -122,7 +198,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -141,7 +217,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -160,7 +236,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -179,7 +255,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -198,7 +274,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -217,7 +293,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -236,7 +312,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -255,7 +331,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -274,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -293,7 +369,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -312,7 +388,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -331,7 +407,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -350,7 +426,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -369,7 +445,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -388,7 +464,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -407,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -426,7 +502,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -445,7 +521,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -464,7 +540,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -483,7 +559,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -502,7 +578,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -521,7 +597,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -540,7 +616,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -559,7 +635,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -597,7 +673,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -616,7 +692,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -635,7 +711,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -654,7 +730,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -692,7 +768,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -711,7 +787,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -730,7 +806,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -749,7 +825,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -768,7 +844,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -787,7 +863,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -806,7 +882,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -825,7 +901,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -844,7 +920,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -863,7 +939,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -882,7 +958,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -920,7 +996,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -939,7 +1015,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -958,7 +1034,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1015,7 +1091,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1034,7 +1110,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1053,7 +1129,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1091,7 +1167,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1110,7 +1186,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1167,7 +1243,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1186,7 +1262,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1205,7 +1281,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1243,7 +1319,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1262,7 +1338,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1281,7 +1357,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1300,7 +1376,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1319,7 +1395,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1376,7 +1452,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1395,7 +1471,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1414,7 +1490,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1471,7 +1547,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {
@@ -1509,7 +1585,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-16T04:44:52+00:00",
+   "ultima_vez": "2026-12-16T19:55:12+00:00",
    "ativa": true
   },
   {

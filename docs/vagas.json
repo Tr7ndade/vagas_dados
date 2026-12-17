@@ -1,35 +1,92 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-16T19:55:12+00:00",
+  "atualizado_em": "2026-12-17T16:33:09+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 577,
+    "brutas": 567,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 824,
+    "brutas": 832,
     "empresas_com_erro": []
    },
    "lever": {
     "ok": true,
-    "brutas": 100,
+    "brutas": 99,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1501,
-  "aceitas_hoje": 68,
-  "novas_hoje": 4,
+  "brutas": 1498,
+  "aceitas_hoje": 62,
+  "novas_hoje": 3,
   "descartes": {
    "nível acima de júnior": 108,
    "nível estagio desativado": 16,
-   "não é de dados": 904,
-   "antiga": 404,
+   "não é de dados": 911,
+   "antiga": 400,
    "local/modalidade": 1
   }
  },
  "vagas": [
+  {
+   "id": "gupy:13044672",
+   "fonte": "Gupy",
+   "titulo": "Arquiteto de Soluções | Dados e Salesforce",
+   "empresa": "Grupo Suno",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "PJ",
+   "publicada_em": "2026-12-16",
+   "link": "https://gruposunojobs.gupy.io/job/eyJqb2JJZCI6MTMwNDQ2NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Na Suno, acreditamos que tecnologia, dados e inovação são pilares fundamentais para transformar o mercado financeiro e potencializar o crescimento dos nossos negócios.Estamos em busca de um Arquiteto de Soluções para integrar nosso time de Inovação e assumir um papel estratégico na evolução do nosso ecossistema tecnológico, com foco em arquitetura de dados, CRM Salesforce, integrações e inteligência artificial.Essa pessoa será responsável por conectar tecnologia e estratégia de negócio, desenhando soluções robustas, escaláveis e inteligentes que promovam eficiência operacional, integração entre sistemas e uma melhor experiência para nossos clientes.Buscamos um profissional com perfil hands-on, visão sistêmica, curiosidade e autonomia, que tenha capacidade de transformar desafios complexos em soluções práticas, questionar modelos existentes e identificar novas oportunidades de inovação.Mais do que implementar tecnologias, queremos alguém que seja protagonista na construção do futuro da Suno, contribuindo para uma organização cada vez mais integrada, eficiente e orientada a dados.Se você é apaixonado por tecnologia, gosta de desafios complexos e quer fazer parte de um ambiente dinâmico, colaborativo e em constante evolução, essa oportunidade é para você!Venha fazer história com a gente! 🚀Responsabilidades e atribuiçõesDefinir e evoluir a arquitetura de soluções, padrões técnicos e roadmap, alinhando decisões de tecnologia à estratégia do negócio.Desenhar a arquitetura de dados, incluindo modelagem, armazenamento, pipelines ETL/ELT e disponibilização de informações para análises e IA.Ser referência técnica na arquitetura e evolução do Salesforce, definindo modelos de dados, fluxos, automações, permissões e integrações.Traduzir necessidades comerciais, de marketing e atendimento em soluções de CRM, avaliando recursos nativos versus customizações.Projetar integrações entre Salesforce, plataformas de dados e sistemas corporativos por meio de APIs, webhooks e mensageria.Garantir qualidade, consistência, segurança, observabilidade e disponibilidade dos dados e integrações, em parceria com as áreas responsáveis.Orientar e apoiar tecnicamente a implementação, testes, documentação e evolução das soluções, reduzindo complexidade e dívida técnica.Avaliar tecnologias e fornecedores considerando custo, viabilidade, performance, escalabilidade e retorno para o negócio.Identificar oportunidades de automação e IA generativa, conduzindo provas de conceito e conectando agentes e modelos a dados e CRM com governança, privacidade e validação humana.Requisitos e qualificaçõesGraduação em Ciência da\nComputação, Engenharia, Sistemas de Informação ou áreas correlatas.Experiência sólida em\narquitetura de soluções e implementação de sistemas complexos, com atuação\ntécnica hands-on.Experiência prática em\narquitetura e evolução do Salesforce, incluindo modelagem, automações,\nsegurança e integrações.Domínio de arquitetura e\nmodelagem de dados, SQL, bancos relacionais e não relacionais e pipelines\nETL/ELT.Experiência com APIs REST,\nmensageria, arquitetura orientada a eventos e plataformas em nuvem (AWS, Azure\nou GCP).Conhecimento em segurança,\ngovernança de dados, LGPD e boas práticas de desenvolvimento e documentação.Conhecimento e aplicação\nprática de IA e automação, com capacidade de avaliar riscos e benefícios.Capacidade de traduzir\nnecessidades de negócio em soluções técnicas e comunicar decisões a diferentes\npúblicos.\nQualificações\ndesejáveis\nCertificações Salesforce\n(Application Architect, System Architect, Data Architect ou Integration\nArchitect).\nExperiência com Sales Cloud,\nService Cloud, Data Cloud ou Agentforce; conhecimento de Apex, SOQL, LWC e\nSalesforce Flow.\nExperiência com Data Warehouse,\nData Lake, Lakehouse, Python e ferramentas de orquestração de dados.\nConhecimento em microsserviços,\nsistemas distribuídos, DevOps, CI/CD e infraestrutura como código.\nExperiência com agentes de IA,\nLLMs, arquitetura RAG e aplicações em ambientes corporativos.\nExperiência no mercado\nfinanceiro, fintechs ou operações comerciais complexas.\nInformações adicionaisO que você pode esperar da gente?Nosso compromisso é cuidar de você! Por isso, disponibilizamos:Plano de saúde e odontológicoSeguro de vida, porque segurança também é qualidade de vidaDesconto no Wellhub (Gympass) ou TotalPass e no ZenklubParcerias institucionais que dão aquela força extra em cursos, serviços e maisBônus anual conforme sua performance afinal, nossa cultura é meritocráticaUm Day Off no seu aniversário, porque seu dia merece ser só seu!Se você se identifica com um ambiente que valoriza inovação, responsabilidade e entrega de verdade, e quer atuar com pessoas que transformam o mercado financeiro e o Brasil, seu lugar é aqui!",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-17T16:33:09+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13044157",
+   "fonte": "Gupy",
+   "titulo": "Consultor(a) de BI – Power BI e Databricks",
+   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "PJ",
+   "publicada_em": "2026-12-16",
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Estamos em busca de um consultor com experiencia de migração de relatórios de Power BI para o Databricks, usando o AI/BI Dashboards (a\nferramenta de dashboards nativa da plataforma) e o Unity Catalog como camada de\ndados governada. Buscamos um(a) profissional para conduzir a migração de ponta\na ponta: levantar o que existe hoje, recriar modelos e indicadores, reconstruir\nos dashboards e garantir que os números batem com os relatórios atuais.\nResponsabilidades e atribuições• \nFazer o inventário dos relatórios, modelos semânticos e\nfontes de dados existentes no Power BI, e definir com o cliente o que migrar,\nconsolidar ou descontinuar.\n• \nTraduzir medidas DAX, colunas calculadas e\ntransformações do Power Query para SQL, tabelas no Unity Catalog e metric\nviews.\n• \nConstruir os dashboards no Databricks AI/BI, usando a\nimportação automática (Genie Code /importBI) quando fizer sentido e ajustando\nmanualmente o que não for convertido.\n• \nRecriar as regras de segurança (RLS e permissões de\nacesso) usando os recursos do Unity Catalog.\n• \nValidar os números entre o relatório antigo e o novo,\ndocumentando e explicando eventuais diferenças.\n• \nApoiar a carga de fontes de dados que ainda não estão\nno Databricks, junto com a equipe de engenharia de dados.\n• \nDocumentar a solução e treinar os usuários-chave do\ncliente na nova ferramenta.Requisitos e qualificaçõesRequisitos obrigatórios\n• \nExperiência sólida com Power BI: modelagem dimensional,\nDAX intermediário/avançado, Power Query e publicação no Power BI Service.\n• \nExperiência prática com Databricks: Databricks SQL, SQL\nWarehouses e Unity Catalog.\n• \nSQL avançado (CTEs, window functions, otimização de\nconsultas).\n• \nVivência em pelo menos um projeto de migração de BI ou\nde dados.\n• \nBoa comunicação com áreas de negócio, inclusive para\nexplicar limitações e negociar escopo.\nDesejáveis\n• \nExperiência com Databricks AI/BI Dashboards e Genie\n(salas de perguntas em linguagem natural).\n• \nConhecimento de metric views ou outras camadas\nsemânticas (dbt Semantic Layer, Cube, etc.).\n• \nPySpark e construção de pipelines (Delta Live Tables /\nLakeflow, Jobs).\n• \nConhecimento de Azure (Data Factory, ADLS, Entra ID).\n• \nCertificação Databricks Data Analyst Associate ou Data\nEngineer Associate; certificação Microsoft PL-300.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-17T16:33:09+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13044249",
+   "fonte": "Gupy",
+   "titulo": "Analista de BI – Gestão e Curadoria de Dashboards",
+   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "PJ",
+   "publicada_em": "2026-12-16",
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Nosso cliente tem uma plataforma\nprópria para criação de dashboards, usada por várias áreas da empresa. Com o\ntempo, os relatórios se multiplicaram e hoje há duplicidades, indicadores\ndivergentes e painéis que ninguém usa. Buscamos um(a) profissional para\norganizar esse acervo, conversar com as áreas para entender o que elas\nrealmente precisam e propor melhorias: manter, ajustar, unificar, descontinuar\nou criar novos relatórios.\nResponsabilidades e atribuições\n• \nMapear os relatórios existentes na plataforma: área\ndona, objetivo, indicadores, fontes de dados, frequência de uso e público.\n• \nIdentificar duplicidades, indicadores com definições\ndiferentes e relatórios sem uso, e propor um plano de racionalização.\n• \nConduzir conversas com as áreas clientes para entender\nas decisões que cada relatório apoia e avaliar se ele ainda faz sentido.\n• \nSugerir novos relatórios ou ajustes nos atuais, com\nfoco em clareza, usabilidade e boas práticas de visualização de dados.\n• \nCriar e manter um catálogo de relatórios e um glossário\nde indicadores (definição, fórmula, fonte e responsável).\n• \nConstruir ou ajustar dashboards na plataforma do\ncliente, aprendendo a ferramenta interna.\n• \nAcompanhar a adoção dos relatórios e coletar feedback\ndos usuários de forma contínua.\nInformações adicionaisRequisitos obrigatórios\n• \nExperiência com Power BI ou outra ferramenta de\nvisualização de dados (Tableau, Looker, Qlik, Metabase, Superset ou similares).\n• \nBoas práticas de visualização: escolha de gráficos,\nhierarquia de informação, layout e foco no usuário.\n• \nSQL intermediário para entender e validar os dados por\ntrás dos relatórios.\n• \nComunicação clara com áreas de negócio: conduzir\nentrevistas, fazer boas perguntas, apresentar propostas e dizer \"não\"\ncom argumentos.\n• \nOrganização e capacidade de documentar.\nDesejáveis\n• \nExperiência com levantamento de requisitos ou atuação\ncomo analista de negócios / product owner de dados.\n• \nExperiência com governança de BI: catálogo de\nrelatórios, glossário de indicadores, definição de responsáveis.\n• \nFacilidade para aprender ferramentas novas ou\nproprietárias.\n• \nNoções de modelagem de dados (fato e dimensão).\nPerfil comportamental\n• \nCurioso(a) sobre o negócio, não só sobre a ferramenta.\n• \nQuestiona com respeito e propõe alternativas.\n• \nAutonomia para conduzir conversas com gestores e\nconsolidar opiniões diferentes.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-17T16:33:09+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:13043334",
    "fonte": "Gupy",
@@ -46,7 +103,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -65,7 +122,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -84,7 +141,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -103,7 +160,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -122,7 +179,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -141,7 +198,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -160,7 +217,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -179,7 +236,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -198,7 +255,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -217,7 +274,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -236,7 +293,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -255,7 +312,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -274,7 +331,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -293,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -312,7 +369,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -331,7 +388,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -350,7 +407,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -369,7 +426,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -388,7 +445,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -407,7 +464,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -426,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -445,7 +502,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -464,7 +521,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -483,7 +540,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -502,7 +559,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -521,7 +578,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -540,7 +597,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -559,7 +616,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -578,7 +635,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -597,7 +654,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -616,7 +673,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -635,7 +692,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -673,7 +730,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -692,7 +749,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -711,7 +768,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -730,7 +787,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -768,7 +825,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -787,7 +844,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -806,7 +863,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -825,7 +882,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -844,7 +901,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -864,7 +921,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
    "ultima_vez": "2026-12-16T19:55:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12956352",
@@ -882,7 +939,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -902,7 +959,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
    "ultima_vez": "2026-12-16T19:55:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13008352",
@@ -920,7 +977,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -939,7 +996,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -958,7 +1015,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -996,7 +1053,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1015,7 +1072,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1034,7 +1091,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1091,7 +1148,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1110,7 +1167,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1129,7 +1186,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1167,7 +1224,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1186,7 +1243,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1243,7 +1300,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1262,7 +1319,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1281,7 +1338,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1319,7 +1376,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1339,7 +1396,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
    "ultima_vez": "2026-12-16T19:55:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12982345",
@@ -1357,7 +1414,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-04T19:03:24+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1376,7 +1433,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
-   "ultima_vez": "2026-12-16T19:55:12+00:00",
+   "ultima_vez": "2026-12-17T16:33:09+00:00",
    "ativa": true
   },
   {
@@ -1396,7 +1453,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
    "ultima_vez": "2026-12-16T19:55:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12907294",
@@ -1453,7 +1510,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
    "ultima_vez": "2026-12-16T19:55:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12955979",
@@ -1472,7 +1529,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
    "ultima_vez": "2026-12-16T19:55:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12613485",
@@ -1491,7 +1548,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
    "ultima_vez": "2026-12-16T19:55:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12972172",
@@ -1548,7 +1605,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
    "ultima_vez": "2026-12-16T19:55:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12976514",
@@ -1586,7 +1643,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-03T12:36:00+00:00",
    "ultima_vez": "2026-12-16T19:55:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12969315",
@@ -3831,25 +3888,6 @@
    "ativa": false
   },
   {
-   "id": "lever:ciandt:54dbb05f-9eae-4747-be01-063fa06e4aa8",
-   "fonte": "Lever",
-   "titulo": "[Job-31837] Master Data Developer - Data Ops, Brazil",
-   "empresa": "CI&T",
-   "local": "Brazil",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "Homeoffice",
-   "publicada_em": "2026-11-05",
-   "link": "https://jobs.lever.co/ciandt/54dbb05f-9eae-4747-be01-063fa06e4aa8",
-   "descricao": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nAbout Us:\nAt CI&T, our rapid growth is fueled by the innovative solutions we create for our global clients. We are seeking a Master DataOps Engineer to own the operational backbone — environments, CI/CD, and monitoring — for a large-scale Finance data platform modernization at a major US mortgage lender, so the platform being built is reliable and cost-governed from day one, not bolted on at the end. \nResponsibilities:\nEnvironment Provisioning & Platform Readiness\nOwn end-to-end environment provisioning and platform readiness across the full data stack — from SQL Server CDC source through Snowflake landing, raw, and curated layers — ahead of and during the build, with a formal readiness checklist delivered before sensitive-data build begins.\nProvision and maintain Snowflake environments (DEV → QA → UAT → Prod) with dedicated, right-sized warehouses per workload class — replication/ingestion, curated-layer transformation, and BI serving — each with auto-suspend, resource monitors, and cost attribution from day one.\nCoordinate Azure infrastructure provisioning: Virtual Networks, NSGs, Private Endpoints, Azure Key Vault, self-hosted Azure DevOps agents, and VM infrastructure for the CDC replication tool — including firewall rules, TLS certificate requests, and DNS resolution for private Snowflake endpoints, all with documented lead times surfaced proactively.\nManage Snowflake RBAC provisioning: dedicated project-specific role hierarchy, clearly separated from broad IT, developer, analyst, and AI roles; positive and negative access tests executed before the environment is handed over to the build team.\nManage the full vendor and service account access lifecycle: named, individual, time-bound, least-privilege access for all delivery personnel; dedicated non-personal service accounts for replication, Snowflake, and BI integrations; credential storage and rotation via Azure Key Vault; revocation with documented evidence at engagement end.\nCI/CD Pipeline Engineering\nBuild and operate the CI/CD pipeline for all data artifacts — transformation logic, metric definitions, replication configurations, Snowflake object DDL, and versioned SQL transformation models — using Azure DevOps Pipelines with YAML-based, version-controlled pipeline definitions.\nEnforce a DEV → QA → UAT → Prod promotion path with branch policies, required reviewers, build validation on PRs, and written approval gates before any production deployment — no silent or automatic production changes.\nIntegrate automated regression, schema validation, row-count checks, and data quality assertions at every promotion stage — not only before go-live.\nExternalize all environment-specific configuration from code; integrate Azure DevOps Variable Groups linked to Azure Key Vault so no credentials are stored as plaintext in pipeline definitions or repository files.\nIntegrate code scanning, dependency scanning, and IaC scanning (e.g., Checkov, Microsoft Defender for DevOps) into CI pipelines; remediate or formally document exceptions for all material findings before promotion to production.\nDesign, document, and rehearse rollback procedures for every promotion stage, including a full mock cutover and rollback rehearsal before the production readiness gate.\nMonitoring, Alerting & Observability\nImplement and own end-to-end pipeline monitoring using Azure Monitor and Log Analytics: replication health, CDC lag alerts, replication agent availability, Snowflake warehouse freshness against agreed SLA targets, schema-change and drift detection events at the landing zone, and semantic-definition change alerts.\nConfigure Azure Monitor Alert Rules routed via Action Groups to the client's approved ITSM tool (e.g., ServiceNow), with named alert owners, defined thresholds, and documented escalation paths — every alert fully operable by the client's DataOps team without vendor involvement post-handoff.\nEnable and maintain Diagnostic Settings on all Azure resources (Key Vault, VMs, NSGs, Storage Accounts) feeding a centralized Log Analytics Workspace with appropriate retention, access control, and audit trails covering authentication, access grants, configuration changes, and deployments.\nImplement Snowflake resource monitors and Azure Cost Management budget alerts for cost anomaly detection; produce periodic FinOps attribution reports by workload class.\nPlatform Cost Governance & FinOps\nOwn platform cost attribution and consumption monitoring across all Snowfla",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-05T18:00:43+00:00",
-   "ultima_vez": "2026-11-16T20:29:01+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12834054",
    "fonte": "Gupy",
    "titulo": "Engenheiro de dados",
@@ -4284,25 +4322,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-04T20:49:57+00:00",
    "ultima_vez": "2026-11-17T19:10:40+00:00",
-   "ativa": false
-  },
-  {
-   "id": "lever:ciandt:1660792c-eb35-4258-b544-61a96b8a0cef",
-   "fonte": "Lever",
-   "titulo": "[Job-32518] Senior/Pleno Data Developer (Databricks/Data Lakehouse ), Brazil",
-   "empresa": "CI&T",
-   "local": "Brazil",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "Homeoffice",
-   "publicada_em": "2026-11-03",
-   "link": "https://jobs.lever.co/ciandt/1660792c-eb35-4258-b544-61a96b8a0cef",
-   "descricao": "Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.\nCom 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy. \nSomos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e inovamos todos os dias.\nImportante: se você reside na Região Metropolitana de Campinas, sua presença nos escritórios da cidade será obrigatória, conforme a política de frequencia vigente.\n\n\nCI&T está fortalecendo a infraestrutura de dados digitais de um cliente de destaque nos setores de Serviços Financeiros e Seguros, como parte de uma iniciativa estratégica de redesenho dos canais digitais do cliente — incluindo aplicativo, web e plataformas de atendimento direto ao cliente. A posição integrará squads que atuam com práticas orientadas a inteligência artificial desde a concepção dos produtos, reforçando a camada de dados que sustenta essas iniciativas.\nA pessoa profissional será responsável pela construção e manutenção de pipelines e infraestrutura de dados com foco em ambientes de analytics digital, atuando em estreita colaboração com especialistas de Martech para garantir robustez na ingestão, transformação e disponibilização de dados para consumo analítico. O papel tem caráter predominantemente técnico e operacional, com forte ênfase em engenharia de dados.\nResponsabilidades:\nGerencia dados da plataforma, assegurando integridade, disponibilidade e consistência ao longo de todo o ciclo de vida dos dados.\nGerencia a tecnologia da plataforma, mantendo a infraestrutura de dados atualizada, estável e alinhada às necessidades do negócio.\nOrquestra processos de extração, transformação e carga (ETL), automatizando fluxos de dados entre sistemas de origem e ambientes analíticos.\nArquiteta soluções de dados orientadas a eventos, definindo estruturas que suportam captura e processamento de dados em tempo real.\nCataloga dados para consumo, documentando fontes, definições e regras de negócio para facilitar o uso por equipes analíticas.\nPromove a qualidade dos dados por meio da implementação de validações, testes e rotinas de monitoramento contínuo.\nPromove a observabilidade da solução, implementando métricas e alertas que permitem identificar falhas e gargalos nos pipelines.\nPromove a otimização de custos da infraestrutura de dados, revisando consumo de recursos e ajustando arquiteturas conforme necessário.\nHabilita e integra dados de domínio, conectando fontes distintas para consolidar uma visão analítica unificada.\nGerencia APIs da solução, garantindo integrações seguras e performáticas entre sistemas.\nEvolui a capacidade do stack de dados, avaliando e implementando melhorias tecnológicas de forma incremental.\nRequisitos para este desafio:\nExperiência sólida em programação back-end para construção de pipelines de dados, com proficiência em Python e/ou Node.js.\nDomínio de SQL para manipulação, modelagem e otimização de dados em larga escala.\nExperiência em arquitetura de soluções de banco de dados NoSQL e data warehouse na nuvem (ex.: BigQuery, Firestore).\nConhecimento sólido em conceitos de computação em nuvem (AWS e/ou Azure), com domínio das soluções de Big Data do Google Cloud Platform (GCP).\nExperiência na orquestração de pipelines de dados e processos de ETL (ex.: dbt, Airflow, Dataform).\nFamiliaridade com frameworks de governança e gestão de dados (ex.: DAMA, CRISP).\nVivência com metodologias ágeis (Scrum, Kanban) em times multidisciplinares.\nDiferenciais:\nCertificações em nuvem (GCP, AWS ou Azure).\nExperiência em ambientes ágeis de produtos digitais (aplicativo, web, atendimento ao cliente).\nVivência prévia no setor de Serviços Financeiros ou Seguros.\n\n\n",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-04T20:49:57+00:00",
-   "ultima_vez": "2026-11-16T20:29:01+00:00",
    "ativa": false
   }
  ]

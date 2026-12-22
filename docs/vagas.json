@@ -1,15 +1,15 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-21T19:49:13+00:00",
+  "atualizado_em": "2026-12-22T17:33:12+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 547,
+    "brutas": 550,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 829,
+    "brutas": 832,
     "empresas_com_erro": []
    },
    "lever": {
@@ -18,18 +18,56 @@
     "empresas_com_erro": []
    }
   },
-  "brutas": 1470,
-  "aceitas_hoje": 63,
-  "novas_hoje": 1,
+  "brutas": 1476,
+  "aceitas_hoje": 57,
+  "novas_hoje": 2,
   "descartes": {
-   "nível acima de júnior": 102,
-   "nível estagio desativado": 11,
-   "não é de dados": 909,
-   "antiga": 384,
+   "nível estagio desativado": 9,
+   "nível acima de júnior": 104,
+   "não é de dados": 912,
+   "antiga": 393,
    "local/modalidade": 1
   }
  },
  "vagas": [
+  {
+   "id": "gupy:13061157",
+   "fonte": "Gupy",
+   "titulo": "Sicredi Grandes Rios e Biomas: Analista de Ciclo de Crédito (Foco em Dados e Inteligência de Negócios) | Colíder - MT",
+   "empresa": "Sicredi",
+   "local": "Colíder, Mato Grosso",
+   "uf": "MT",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-22",
+   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNjExNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Você gosta de transformar dados em informações que fazem a diferença nas decisões de negócio? Então, essa oportunidade pode ser para você!\nBuscamos uma pessoa com perfil analítico, olhar estratégico e interesse em tecnologia para atuar na área de Crédito, contribuindo para a construção de indicadores, análise de dados e desenvolvimento de soluções que apoiem a tomada de decisões;\nAqui, você terá a oportunidade de conectar dados e inteligência de negócios para fortalecer a gestão de riscos, aprimorar processos e contribuir para a sustentabilidade da nossa cooperativa! \n💚Responsabilidades e atribuiçõesColetar, organizar, tratar e analisar dados\n provenientes dos sistemas de crédito e de outras bases de informações;Desenvolver análises quantitativas e\nqualitativas para identificar padrões, tendências e comportamentos da carteira de crédito, \nutilizando ferramentas de Business Intelligence (BI);Identificar fatores associados à inadimplência,\ndeterioração do risco e concentração de crédito;Desenvolver estudos sobre o perfil dos associados,\n comportamento de pagamento, capacidade financeira e exposição ao risco;Garantir consistência, integridade e confiabilidade\n das informações utilizadas nas análises;Elaborar relatórios executivos e apresentações\ngerenciais \nde maneira clara, objetiva e tempestiva;\nIdentificar relações entre critérios de\nconcessão e desempenho posterior das operações;\nProduzir informações que subsidiem ações\npreventivas de gestão de riscos.\nRequisitos e qualificaçõesEnsino superior completo ou em andamento em Ciências Contábeis, Administração, Economia, Matemática, Estatística, Ciência de Dados, Sistema de Informação, Engenharia de Produção ou áreas afins financeiras/administrativas;Possuir experiência de ao menos 2 anos em atividades relacionadas a dossiês para a concessão de crédito será um diferencial;Conhecimento e manuseio de Excel, Power BI, Power Query, SQL, Python. \nHabilidades e Temas de conhecimento desejáveis:\nBusiness Intelligence e análise de dados;\n Gestão de riscos financeiros;\n Análise e concessão de crédito;\n Estatística aplicada aos negócios;\n Automação de processos;\n Governança de dados;Gestão de indicadores e performance.Informações adicionais📄Local: Colíder MT. Necessário morar na localidade;Horário: Seg a Sex - 8h as 17h;Modalidade: Presencial;Informações adicionais\nBenefícios:\n🍽 Vale Alimentação e Vale Refeição (com flexibilidade de % nos cartões VA/VR);🩺 Plano de Saúde para colaborador, com cobertura nacional;🦷 Plano Odontológico;📚 Auxílio Educação (até 50% do valor da mensalidade para graduação) e apoio para realização de Certificações da ANBIMA;💲 Programa de Participação nos Resultados (até 4 salários base);🕛 Adicional por tempo de serviço;👴 Previdência Privada de até 10% do salário;🤑 Apoio à Atividade Física | WELLHUB (antiga Gympass);🥗 Nutrição;👶🏽 Cesta Natalidade;👶 Auxílio creche ou babá para crianças até 6 anos e 11 meses;🧩 Auxílio Filho Especial;🔐 Seguro de vida;🎂 Day Off;👔 Guarda Roupa Corporativo | Uniformes;🔱 Acesso à plataforma de serviços de saúde mental | ZENKLUB;💻 Plataforma para consumo de cursos, treinamentos e workshop | SICREDI APRENDE;📞 Benefício Sempre Bem (Apoio e orientação Psicologia, Jurídica e Financeira).",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13047690",
+   "fonte": "Gupy",
+   "titulo": "Desarrollador Power BI",
+   "empresa": "Stefanini Latam",
+   "local": "Lima",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-21",
+   "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNDc2OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "¡Se parte de Stefanini! En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.Responsabilidades y atribuciones1. Egresado o graduado en ingeniería o Licenciatura en Ciencias de la Computación o carreras afines.2. Entre 1 a 3 años de experiencia en el desarrollo de ETL para DatawaeHouse.3. Experiencia de 1 a 2 años construyendo dashboards en PowerBi o Tableau.4. Conocimientos intermedio en PL SQL.5. Excelente habilidades de comunicación.",
+   "nivel": "junior",
+   "motivo_nivel": "pede só 1 ano(s) de experiência",
+   "primeira_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:13060408",
    "fonte": "Gupy",
@@ -46,7 +84,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-21T19:49:13+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -65,7 +103,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -84,7 +122,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -103,7 +141,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -122,7 +160,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -141,7 +179,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -160,7 +198,7 @@
    "nivel": "trainee",
    "motivo_nivel": "título/contrato de trainee ou aprendiz",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -179,7 +217,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -198,7 +236,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -217,7 +255,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -236,7 +274,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -255,7 +293,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -293,7 +331,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -312,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -331,7 +369,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -350,7 +388,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -369,7 +407,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-17T16:33:09+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -389,7 +427,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-17T16:33:09+00:00",
    "ultima_vez": "2026-12-21T19:49:13+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13044249",
@@ -426,7 +464,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -445,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -464,7 +502,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -483,7 +521,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -521,7 +559,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -540,7 +578,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -559,7 +597,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -578,7 +616,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -597,7 +635,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -616,7 +654,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -635,7 +673,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -654,7 +692,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -673,7 +711,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -692,7 +730,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -711,7 +749,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -731,7 +769,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
    "ultima_vez": "2026-12-21T19:49:13+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13026139",
@@ -749,7 +787,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -768,7 +806,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -825,7 +863,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -844,7 +882,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -863,7 +901,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -902,7 +940,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
    "ultima_vez": "2026-12-21T19:49:13+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13024069",
@@ -920,7 +958,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -939,7 +977,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -958,7 +996,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -977,7 +1015,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1011,11 +1049,11 @@
    "contrato": "CLT",
    "publicada_em": "2026-12-11",
    "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjMxMDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "¡Sé parte de Stefanini!En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.Responsabilidades y atribucionesResponsabilidades:Diseñar, desarrollar y mantener canales de datos y procesos ETL para garantizar el flujo eficiente y confiable de datos desde diversas fuentes a nuestro almacén de datos.Colaborar con científicos de datos, analistas y otras partes interesadas para comprender los requisitos de datos y traducirlos en soluciones técnicas.Realizar modelado de datos y diseño de bases de datos para optimizar el almacenamiento y la recuperación de datos.Implementar procesos de validación y calidad de los datos para garantizar la precisión e integridad de los datos.Supervisar y solucionar problemas de sistemas y canalizaciones de datos para identificar y resolver cualquier problema o cuello de botella.Desarrollar y mantener documentación para procesos, sistemas y mejores prácticas de ingeniería de datos.Manténgase actualizado con las últimas tendencias y tecnologías en ingeniería de datos y recomiende mejoras para mejorar la infraestructura y los sistemas de datos.Requisitos y calificacionesRequisitos:Experiencia comprobada como ingeniero de datos o puesto similar.Fuerte dominio de SQL y experiencia con bases de datos relacionales (por ejemplo, MySQL, PostgreSQL)Dominio de al menos un lenguaje de programación (p. ej., Python, Java, Scala)Experiencia con modelado de datos y principios de diseño de bases de datos.Familiaridad con herramientas y procesos ETL.Conocimiento de plataformas de datos basadas en la nube (por ejemplo, AWS, Azure, Google Cloud)Comprensión de los conceptos y tecnologías de almacenamiento de datos.Excelentes habilidades analíticas y de resolución de problemas.Fuertes habilidades de comunicación y colaboración.Capacidad para trabajar de forma independiente y en un entorno orientado al equipo.Atención al detalle y compromiso de realizar un trabajo de alta calidad.Informaciones adicionalesBI Engineer (1 person, 50 %)● MicroStrategy: schema objects, cubes, documents / dossiers, Redshiftconnection● SSRS: RDL, datasets, parameters; SQL Server● SQL on Amazon Redshift● Report-by-report parity validation● Git and CI/CD pipelines● Terraform (user level",
+   "descricao": "¡Sé parte de Stefanini!En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.Responsabilidades y atribucionesResponsabilidades:Diseñar, desarrollar y mantener canales de datos y procesos ETL para garantizar el flujo eficiente y confiable de datos desde diversas fuentes a nuestro almacén de datos.Colaborar con científicos de datos, analistas y otras partes interesadas para comprender los requisitos de datos y traducirlos en soluciones técnicas.Realizar modelado de datos y diseño de bases de datos para optimizar el almacenamiento y la recuperación de datos.Implementar procesos de validación y calidad de los datos para garantizar la precisión e integridad de los datos.Supervisar y solucionar problemas de sistemas y canalizaciones de datos para identificar y resolver cualquier problema o cuello de botella.Desarrollar y mantener documentación para procesos, sistemas y mejores prácticas de ingeniería de datos.Manténgase actualizado con las últimas tendencias y tecnologías en ingeniería de datos y recomiende mejoras para mejorar la infraestructura y los sistemas de datos.Requisitos y calificacionesRequisitos:Experiencia comprobada como ingeniero de datos o puesto similar.Fuerte dominio de SQL y experiencia con bases de datos relacionales (por ejemplo, MySQL, PostgreSQL)Dominio de al menos un lenguaje de programación (p. ej., Python, Java, Scala)Experiencia con modelado de datos y principios de diseño de bases de datos.Familiaridad con herramientas y procesos ETL.Conocimiento de plataformas de datos basadas en la nube (por ejemplo, AWS, Azure, Google Cloud)Comprensión de los conceptos y tecnologías de almacenamiento de datos.Excelentes habilidades analíticas y de resolución de problemas.Fuertes habilidades de comunicación y colaboración.Capacidad para trabajar de forma independiente y en un entorno orientado al equipo.Atención al detalle y compromiso de realizar un trabajo de alta calidad.Informaciones adicionalesBI Engineer (1 person, full time%)● MicroStrategy: schema objects, cubes, documents / dossiers, Redshiftconnection● SSRS: RDL, datasets, parameters; SQL Server● SQL on Amazon Redshift● Report-by-report parity validation● Git and CI/CD pipelines● Terraform (user level",
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1053,7 +1091,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1072,7 +1110,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1091,7 +1129,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1110,7 +1148,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1167,7 +1205,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1205,7 +1243,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1262,7 +1300,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1300,7 +1338,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1319,7 +1357,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1338,7 +1376,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1376,7 +1414,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1395,7 +1433,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1414,7 +1452,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
-   "ultima_vez": "2026-12-21T19:49:13+00:00",
+   "ultima_vez": "2026-12-22T17:33:12+00:00",
    "ativa": true
   },
   {
@@ -1472,7 +1510,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
    "ultima_vez": "2026-12-21T19:49:13+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12936744",
@@ -1491,7 +1529,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
    "ultima_vez": "2026-12-21T19:49:13+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12896168",
@@ -1510,7 +1548,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
    "ultima_vez": "2026-12-21T19:49:13+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12941056",
@@ -1548,7 +1586,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
    "ultima_vez": "2026-12-21T19:49:13+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "greenhouse:ebanx:8219821003",
@@ -1567,7 +1605,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-07T23:49:08+00:00",
    "ultima_vez": "2026-12-21T19:49:13+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12945349",

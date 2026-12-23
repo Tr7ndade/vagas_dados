@@ -1,10 +1,10 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-22T17:33:12+00:00",
+  "atualizado_em": "2026-12-23T17:15:55+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 550,
+    "brutas": 557,
     "erros": 0
    },
    "greenhouse": {
@@ -14,22 +14,117 @@
    },
    "lever": {
     "ok": true,
-    "brutas": 94,
+    "brutas": 96,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1476,
+  "brutas": 1485,
   "aceitas_hoje": 57,
-  "novas_hoje": 2,
+  "novas_hoje": 5,
   "descartes": {
-   "nível estagio desativado": 9,
-   "nível acima de júnior": 104,
-   "não é de dados": 912,
-   "antiga": 393,
+   "não é de dados": 916,
+   "nível estagio desativado": 10,
+   "nível acima de júnior": 111,
+   "antiga": 390,
    "local/modalidade": 1
   }
  },
  "vagas": [
+  {
+   "id": "gupy:13027097",
+   "fonte": "Gupy",
+   "titulo": "CAS | Analista de Risco de Crédito JR - Foco em Modelagem de Dados",
+   "empresa": "Sicredi",
+   "local": "Porto Alegre, Rio Grande do Sul",
+   "uf": "RS",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-23",
+   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMjcwOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos\numa pessoa com forte capacidade analítica, paixão por modelagem estatística e\ninteresse em resolver desafios complexos relacionados ao risco de crédito!\nNesta\nposição, você será responsável por desenvolver e aprimorar modelos que suportam\ndecisões estratégicas de concessão, precificação e provisão, contribuindo para\na sustentabilidade e o crescimento do negócio com nossos mais de 10 milhões de\nassociados.\nVocê\nfará parte de um time que atua na fronteira entre ciência de dados,\nestatística, regulação e negócio, enfrentando desafios como a evolução da\nResolução CMN 4.966, o desenvolvimento de modelos preditivos e a incorporação\nde novas fontes de dados e metodologias analíticas.\nSe\nvocê busca um ambiente colaborativo, de alto impacto, com espaço para inovação\ne a possibilidade de ver seu trabalho influenciando diretamente os rumos do\nnegócio, queremos conhecer você.\nResponsabilidades e atribuições\n Desenvolver\n e dar manutenção aos modelos de risco de crédito;\n Colaborar\n de forma ativa com as áreas de negócio, garantindo que nossas soluções\n sejam integradas às estratégias de crédito e negócios do Sicredi;\n Monitorar\n performance dos modelos;\n Trabalhar\n com grandes volumes de dados;\n Análise\n de dados para tomar as melhores decisões estratégicas;\n Cultivar\n e disseminar a cultura de riscos entre as cooperativas;\n Comunicação\n e suporte às áreas internas.\nRequisitos e qualificações\n Experiência\n comprovada em modelagem;\n Conhecimento\n avançado em técnicas de modelagem estatística, como regressão, árvores de\n decisão, técnicas de ML, etc.\n Capacidade\n analítica e raciocínio lógico são essenciais;\n Linguagens\n de programação (SAS, R, Python, SQL ou outros);\n Capacidade\n de comunicar de forma clara e objetiva os resultados técnicos para áreas\n não especialistas;\n Prática\n com pacote Office (Word, PowerPoint e, principalmente, Excel);\n Conhecimento em modelagem voltada para IFRS9 será um diferencial.\nInformações adicionaisNo Sicredi você vai ter:14º e 15º salários fixos;Participações nos Resultados (conforme a senioridade);Plano de Saúde e Odontológico sem coparticipação,Programas de bem-estar com Wellhub (antiga Gympass), Nutrição, Psicologia, Laboral, Massagem, Grupo de corrida e academia local;Vale Alimentação e Vale Refeição – com flexibilidade de % nos cartões VA/VR, sem coparticipação;Licença maternidade e paternidade estendida;Auxílio creche ou babá para crianças até 6 anos e 11 meses;Auxílio para filhos com deficiência, sem limite de idade;Seguro de vida,Previdência Privada até 8% do salário;Plataforma de Treinamentos – Sicredi Aprende, com diversos cursos;Carga horária de 40h semanais – Utilizando sistema de banco de horas;Auxílio Teletrabalho (exceto para posições com atuação 100% presenciais).",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13071071",
+   "fonte": "Gupy",
+   "titulo": "Engenheiro de Dados",
+   "empresa": "Alltech do Brasil",
+   "local": "Campinas, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-23",
+   "link": "https://alltechdobrasil.gupy.io/job/eyJqb2JJZCI6MTMwNzEwNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "A Alltech do Brasil faz parte de uma empresa global fundada em 1980 pelo cientista irlandês Dr. Pearse Lyons, dedicada a transformar o setor agroalimentar por meio da união entre ciência, inovação e pessoas apaixonadas pelo que fazem. Com sede próxima a Lexington, Kentucky (EUA), a Alltech é líder mundial em nutrição e saúde animal e vegetal, oferecendo ingredientes especiais, premixes desenvolvidos com base científica, tecnologias inovadoras e soluções naturais que melhoram o desempenho de plantas e animais, promovendo melhor nutrição para todos e menor impacto ambiental. Com mais de 100 pesquisadores em cinco centros de biociência, a empresa trabalha diariamente para redefinir a forma como o mundo produz alimentos.No Brasil, somos o terceiro maior mercado da Alltech e abrigamos a maior fábrica de fermentação de leveduras da companhia, localizada em São Pedro do Ivaí (PR), que produz matéria-prima nutricional para animais e plantas e exporta para mais de 80 países. Nosso impacto vai do pequeno produtor às grandes operações agrícolas, sempre guiados pelo propósito de melhorar a vida por meio da nutrição. Com mais de 5 mil colaboradores no mundo, a Alltech é movida por um forte senso de propósito e compromisso com um futuro sustentável.Se você busca um lugar onde o trabalho tem significado, onde ideias se tornam soluções reais e onde o futuro é construído de forma responsável e inovadora, a Alltech do Brasil é o seu lugar. Venha fazer parte de um time que cultiva ciência, propósito e pessoas.Vamos trabalhar juntos por um Planeta de Abundância™.Responsabilidades e atribuições\nDesenvolver, implementar e otimizar processos de ETL/ELT utilizando Microsoft Fabric, Data Factory e Notebooks;Projetar e implementar soluções de integração, transformação e armazenamento de dados provenientes de diferentes fontes;Recomendar tecnologias, arquiteturas e soluções para evolução das plataformas de dados;Desenvolver e manter estruturas de dados seguindo a arquitetura Medallion (Bronze, Silver e Gold);Automatizar processos de tratamento, limpeza, validação e qualidade de dados;Garantir a conformidade com as políticas internas de governança, segurança e privacidade de dados;Colaborar com equipes de Business Intelligence, Data Science e demais áreas para compreender necessidades e desenvolver soluções;Contribuir para a melhoria contínua dos processos, ferramentas e arquiteturas de dados.\nRequisitos e qualificações\nEnsino superior completo em Ciência da Computação, Ciência de Dados, Engenharia de Software ou áreas correlatas;Experiência mínima de 5 anos em desenvolvimento de soluções para coleta, tratamento, integração e análise de dados;Conhecimento sólido em SQL e bancos de dados relacionais;Experiência em programação, preferencialmente Python ou Java;Conhecimento em estruturas de dados e algoritmos;Experiência com modelagem dimensional de dados;Conhecimento aprofundado em arquitetura Medallion (Bronze, Silver e Gold);Experiência com plataformas de computação em nuvem, como Microsoft Azure ou AWS;Inglês fluente para comunicação oral e escrita em ambiente corporativo internacional;Disponibilidade para atuação presencial em Campinas/SP.\nInformações adicionaisBenefícios - Alltech do Brasil✔ Vale Alimentação✔ Vale Refeição✔ Plano de Saúde✔ Plano Odontológico✔ Auxílio Farmácia✔ Previdência Privada✔ PLR✔ Seguro de Vida✔ Gympass✔ Vale Transporte",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13035864",
+   "fonte": "Gupy",
+   "titulo": "ANALISTA DE DADOS E RELACIONAMENTO FINANCEIRO JÚNIOR | BELO HORIZONTE/MG",
+   "empresa": "Localiza&Co",
+   "local": "Belo Horizonte, Minas Gerais",
+   "uf": "MG",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-22",
+   "link": "https://localiza.gupy.io/job/eyJqb2JJZCI6MTMwMzU4NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "LOCALIZA&COEstar em constante evolução nos trouxe até aqui. Ao lado de talentos e habilidades múltiplas nos conectamos em busca da nossa motivação: construir o futuro da mobilidade sustentável. É por meio da valorização da individualidade de cada um que impulsionamos o nosso movimento para conquistar resultados extraordinários, desenvolver nossas operações e criar soluções para os nossos clientes.Somos apaixonados por nossa história, por nossas ideias e pela capacidade de realizá-las. Sabemos que juntos, todos vamos mais longe.É assim que conectamos a Localiza&Co com o futuro.Responsabilidades e atribuições\n Desenvolver e implementar soluções para\n automatizar processos e otimizar as rotinas operacionais da equipe.\n Criar, estruturar e manter dashboards em\n Power BI, garantindo a atualização e a disponibilidade dos indicadores.\n Realizar consultas e extrações de dados\n utilizando SQL e BigQuery, apoiando a construção de análises e relatórios.\n Desenvolver automações utilizando Python,\n Power Automate e outras ferramentas aplicáveis às necessidades da área.\n Identificar oportunidades de melhoria nos\n processos, propondo soluções que contribuam para aumentar a produtividade\n e reduzir atividades manuais.\n Estruturar indicadores, relatórios e\n apresentações gerenciais para apoiar o acompanhamento dos resultados e a\n tomada de decisão.\n Apoiar a utilização e evolução dos fluxos\n operacionais no Pipefy.\n Explorar aplicações de inteligência\n artificial para desenvolver soluções que simplifiquem atividades e\n aumentem a eficiência operacional.\n Contribuir para a evolução tecnológica da\n área, apoiando iniciativas de melhoria contínua e ampliação da capacidade\n operacional.Requisitos e qualificaçõesEnsino superior completo.Experiência prática na\nconstrução e manutenção de dashboards e indicadores.Vivência com consultas, extração e análise de dados.Conhecimento aplicado em desenvolvimento de automações e otimização de\nprocessos.\nCapacidade de estruturar e executar soluções técnicas com autonomia.\nConhecimentos técnicos\n Power BI para desenvolvimento e publicação\n de dashboards.\n SQL para consultas e manipulação de dados.\n Conhecimento em ferramentas e práticas de\n automação de processos.\n Familiaridade com aplicações de\n inteligência artificial voltadas à produtividade e melhoria operacional.Informações adicionaisBENEFÍCIOS PARA VOCÊ\nDress code: como você é!\nDesconto especial no aluguel\nde carros e compra de veículos seminovos\nGympass\nParticipação nos Lucros e\nResultados (PLR)\nPlano de Saúde\nPlano Odontológico\nPrevidência Privada\nAuxílio Home Office\nRede de benefícios e\ndescontos Allya\nSeguro de Vida\nVale Alimentação\nVale Refeição\nVale Transporte\nE mais: Universidade Localiza (treinamentos\npresenciais/online para seu desenvolvimento); Programa de Apoio a Gestantes;\nPrograma Acolher com orientações psicológicas, financeiras e jurídicas;\nConsultórios médicos para atendimentos emergenciais; Central exclusiva de\natendimento ao colaborador; Serviços internos na sede (Academia, Esmalteria,\nBanco, Copiadora e Lanchonete); Ambientes de trabalho open space, dentre\noutros.\nSe você é uma pessoa com\ndeficiência e está em dúvida se alguma das nossas vagas é pra você, fique\ntranquilo. Você pode se candidatar a qualquer uma delas!\nVenha com a gente construir o\nFuturo da Mobilidade!",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13069499",
+   "fonte": "Gupy",
+   "titulo": "Cientista de Dados",
+   "empresa": "Hitss Brasil",
+   "local": "São Paulo, São Paulo",
+   "uf": "SP",
+   "brasil": true,
+   "modalidade": "hibrido",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-22",
+   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwNjk0OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuições\nColetar, processar e tratar dados de diferentes fontes e formatos;Construir modelos preditivos, estatísticos e de Machine Learning;Criar visualizações e dashboards para interpretação de dados;Realizar análises exploratórias e identificar padrões e tendências;Apoiar áreas de negócio com insights baseados em dados;Garantir qualidade, confiabilidade e governança dos dados utilizados;Automatizar processos de análise e geração de relatórios;Documentar processos, modelos e métricas para replicabilidade;Colaborar com equipes multidisciplinares (TI, Produto, Marketing, Financeiro).\nRequisitos e qualificaçõesRequisitos necessários:Graduação em Estatística, Matemática, Engenharia, Ciência da Computação, TI ou áreas correlatas;Vivência com projetos de modelagem, estatística, Machine Learning e Business Analytics;Experiência em implementação de modelos de predição e análise de grande volume de dados;Pós-graduação, MBA ou especialização em Data Science, Machine Learning, Analytics ou Inteligência Artificial;Conhecimento em:Python, R e SQL avançado;Machine Learning, estatística e modelagem preditiva;Big Data: Spark, Hadoop, Databricks;Ferramentas de visualização: Power BI, Tableau, Matplotlib, Seaborn;Bancos de dados relacionais e não relacionais (SQL Server, PostgreSQL, MongoDB);ETL/ELT e pipelines de dados;Cloud computing: AWS, Azure, GCP;Documentação de modelos, processos e resultados.Requisitos desejáveis:Certificações em Data Science/Machine Learning (ex.: Microsoft, Google, IBM, DataCamp) e Big Data & Analytics (ex.: Databricks, AWS, Azure ML).\nInformações adicionaisQuer conhecer todas as nossas vagas? Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade de gênero e raça/ etnia.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13068818",
+   "fonte": "Gupy",
+   "titulo": "0911-  Analista de Dados (Foco em ML/IA) - Sicredi União MS/TO e Oeste da BA - Campo Grande/MS",
+   "empresa": "Sicredi",
+   "local": "Campo Grande, Mato Grosso do Sul",
+   "uf": "MS",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-22",
+   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNjg4MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Você acredita que seu talento pode render um futuro melhor?Nós acreditamos que sim! Nosso propósito é construir uma sociedade mais próspera! A Sicredi União tem como propósito unir o potencial das pessoas e dos negócios, incluindo mais pessoas no sistema cooperativo financeiro e fortalecendo nosso círculo virtuoso.Uma cooperativa de cultura evolutiva e um ambiente que incentiva o protagonismo e a autonomia com responsabilidade e que preza pela transparência, confiança e integralidade.Quer saber mais sobre a oportunidade?Buscamos um um talento para atuar\n com muita vontade de contribuir, engajado(a) e com atitude proativa, que venha agregar conhecimento e experiência para compor o time de Dados e IA do planejamento estratégico da cooperativa.\nConfira abaixo mais informações sobre a oportunidade.\nResponsabilidades e atribuiçõesDesenvolvimento de soluções de IA e Machine Learning: apoiar na construção, treinamento e implementação de modelos preditivos e de automação;Geração de Relatórios e Insights: preparar e manter relatórios, dashboards e apresentações com insights acionáveis para apoiar a tomada de decisão de negócio;Análise de Dados: coletar, processar e analisar grandes volumes de dados para identificar padrões, tendências e oportunidades de melhoria;Colaboração com outras áreas: atuar junto às equipes de negócio (crédito, planejamento financeiro, agências) garantindo alinhamento pleno das análises com as necessidades reais da cooperativa;Guardião e porta-voz dos dados: utilizar os dados em consonância com a LGPD, promovendo o uso responsável de dados e IA através das ferramentas institucionais;Apoio em análises mais avançadas: aplicar, com suporte do time, métodos estatísticos e de machine learning (clusterização, modelos preditivos, distribuição de probabilidade etc.).Requisitos e qualificaçõesFormação Superior (completa ou em conclusão) em Ciência da Computação, Estatística, Matemática, Engenharias, Análise de Sistemas ou áreas correlatas;Noções básicas de lógica de programação;Conhecimento básico em Python;Noções básicas de SQL e Banco de Dados;Noções básicas de Databricks;Conhecimento em conceitos de Machine Learning (ex.: classificação, clusterização);Ciência das normas que regem a LGPD;Boa comunicação e facilidade para colaborar com áreas de negócio, traduzindo necessidades práticas em soluções de dados.\nDiferenciais\nConhecimento em regras de negócio de crédito/cooperativismo;Familiaridade com ferramentas de IA generativa (ex.: Copilot).\nInformações adicionais\nBenefícios:🏥 🧘‍♂️ Saúde e Bem-Estar Plano de Saúde;Plano Odontológico;Plataforma de Saúde Mental: ZenKlub;Apoio à atividade física: Wellhub;Seguro de Vida.💼 Financeiro e Previdência Previdência Privada (até 10% do salário);Programa de Participação de Resultados (conforme política).🛒 Alimentação e Transporte Vale Alimentação ou Refeição;Vale Transporte.👨‍👩‍👧 Apoio à FamíliaAuxílio creche ou babá para crianças até 6 anos e 11 meses;Auxílio Filho com Deficiência.🎓 Educação e DesenvolvimentoAuxílio Educacional;Plataforma de Treinamentos – Sicredi Aprende com diversos cursos disponíveis.🎉 Reconhecimento e Qualidade de Vida Benefício Sempre Bem: Serviço especializado, confidencial e sigiloso com orientações psicológicas, jurídicas e financeiras, disponível 24h, 7 dias por semana;Voucher aniversário;Programa de reconhecimento por tempo de empresa.⏱️Jornada de Trabalho Carga horária de 40h semanais: utilizando sistema de banco de horas, segunda a sexta-feira 8h às 17h com 1 hora de intervalo.",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:13061157",
    "fonte": "Gupy",
@@ -46,7 +141,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-22T17:33:12+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -65,7 +160,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-22T17:33:12+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -84,7 +179,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-21T19:49:13+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -103,7 +198,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -122,7 +217,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -141,7 +236,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -160,7 +255,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -179,7 +274,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -198,7 +293,7 @@
    "nivel": "trainee",
    "motivo_nivel": "título/contrato de trainee ou aprendiz",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -218,7 +313,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
    "ultima_vez": "2026-12-22T17:33:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13053312",
@@ -236,7 +331,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -255,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -274,7 +369,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -293,7 +388,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -331,7 +426,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -350,7 +445,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -369,7 +464,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -388,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -407,7 +502,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-17T16:33:09+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -464,7 +559,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -483,7 +578,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -502,7 +597,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -521,7 +616,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -559,7 +654,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -578,7 +673,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -597,7 +692,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -616,7 +711,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -635,7 +730,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -654,7 +749,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -673,7 +768,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -692,7 +787,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -711,7 +806,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -730,7 +825,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -749,7 +844,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -787,7 +882,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -806,7 +901,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -863,7 +958,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -882,7 +977,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -901,7 +996,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -958,7 +1053,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -977,7 +1072,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -996,7 +1091,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1015,7 +1110,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1053,7 +1148,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1091,7 +1186,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1110,7 +1205,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1129,7 +1224,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1148,7 +1243,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1205,7 +1300,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1243,7 +1338,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1300,7 +1395,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1338,7 +1433,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1357,7 +1452,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
-   "ultima_vez": "2026-12-22T17:33:12+00:00",
+   "ultima_vez": "2026-12-23T17:15:55+00:00",
    "ativa": true
   },
   {
@@ -1377,7 +1472,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
    "ultima_vez": "2026-12-22T17:33:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13004816",
@@ -1415,7 +1510,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
    "ultima_vez": "2026-12-22T17:33:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12976058",
@@ -1434,7 +1529,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
    "ultima_vez": "2026-12-22T17:33:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12906192",
@@ -1453,7 +1548,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-08T21:56:34+00:00",
    "ultima_vez": "2026-12-22T17:33:12+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12873112",
@@ -3128,25 +3223,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12899440",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados",
-   "empresa": "ioasys",
-   "local": "Araxá, Minas Gerais",
-   "uf": "MG",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-16",
-   "link": "https://ioasys.gupy.io/job/eyJqb2JJZCI6MTI4OTk0NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A ioasys é especialista na criação de soluções digitais para empresas que buscam evoluir de forma consistente. Combinamos estratégia, design, dados e inteligência artificial para transformar desafios complexos em soluções relevantes e escaláveis. Atuamos com centralidade no cliente, metodologias ágeis e abordagem voltada ao usuário para apoiar marcas na construção de experiências, produtos e negócios preparados para o futuro.Para a vaga de Analista de Dados, buscamos um profissional que tenha visão de negócio, experiência com análise de comportamento de usuários baseada em dados, conhecimento em alguma linguagem de programação, métricas digitais e esteja sempre antenado a todas às novidades do mercado.Você estará em uma equipe horizontal e transparente, que não apenas valoriza suas ideias, mas também espera que você faça parte da construção da empresa com a gente.Responsabilidades e atribuições• Colaborar com usuários para criar dashboards e relatórios em ferramentas como Power BI e Tableau, traduzindo dados em insights visuais claros e impactantes;• Realizar análises exploratórias, aplicar métodos estatísticos e construir argumentos com base nos dados para gerar insights relevantes;• Apresentar resultados analíticos de forma clara e persuasiva, utilizando storytelling para engajar e convencer stakeholders;• Identificar e propor novos produtos ou soluções de dados que agreguem valor ao negócio, levantando requisitos e alinhando com as equipes técnicas.Requisitos e qualificações• Graduação completa de preferência em áreas correlatadas a tecnologia;• Experiência com serviços em nuvem, preferencialmente em AWS, GCP ou Azure;• Conhecimento em Databricks e arquitetura de dados como Delta Lake e Data Lake;• Experiência com Power BI, Tableau ou Google Data Studio para criação de dashboards e relatórios;• Experiência com Python para manipulação, análise de dados e automação de processos;• Conhecimento em metodologias ágeis para projetos de dados;• Conhecimento em Linguagem SQL;• Conhecimento com Google Analytics e Google Looker.Informações adicionaisBenefícios que fazem a diferençaQualidade de vida e bem-estar💪 Wellhub para você se manter saudável🧠 Apoio emocional: 2 consultas mensais gratuitas de terapia online no Zenklub🛍️ Descontos especiais: até 35% em produtos Alpa🐕 Licença PET: 2 dias corridos de folga ao adotar um petzinho﻿🐈‍⬛ Guapeco: plano de saúde para seu pet❤️ Seguro de vida com ampla coberturaDesenvolvimento e crescimento💡 Talks e cursos internos ministrados por nossos especialistas📚 Curso de Inglês e Espanhol para impulsionar suas habilidades nos idiomasFlexibilidade e estilo de vida🕗 Horário flexível para equilibrar vida pessoal e profissional👕 No dress code – seja você mesmo(a)!✈️ OnHappy para viagens incríveis🎂 Day Off no seu aniversárioFacilidades para o seu dia a dia🪙 Moeda interna com loja de produtos própriosVem com a gente! Se inscreve aí! :)",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-16T20:29:01+00:00",
-   "ultima_vez": "2026-11-22T17:49:59+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12899511",
    "fonte": "Gupy",
    "titulo": "Cientista de Dados - Afirmativa PCD",
@@ -3638,25 +3714,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-11T17:53:31+00:00",
    "ultima_vez": "2026-11-25T19:56:34+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12714053",
-   "fonte": "Gupy",
-   "titulo": "Analista de TI JR. - Com foco em Dados e Plataformas Digitais",
-   "empresa": "Tupy",
-   "local": "Joinville, Santa Catarina",
-   "uf": "SC",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-11",
-   "link": "https://tupy.gupy.io/job/eyJqb2JJZCI6MTI3MTQwNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Tupy é uma multinacional brasileira com mais de 80 anos de história, presente em mais de 40 países e reconhecida pela tecnologia de ponta aplicada à produção de componentes estruturais em ferro fundido para setores como transporte, infraestrutura, agronegócio e energia. Com operações no Brasil, México e Portugal, a Tupy transforma engenharia, inovação e sustentabilidade em soluções que fazem diferença na vida de milhões de pessoas, levando mobilidade, saneamento, saúde e qualidade de vida para o mundo todo. E tem mais: A MWM, parte do grupo Tupy, é uma empresa que une tradição e inovação na fabricação de motores, geradores de energia, torres de iluminação e sistemas de bombeamento. Com mais de sete décadas de atuação no Brasil e presença em mais de 45 países, ela se destaca por oferecer soluções modernas voltadas à descarbonização no campo e na cidade. A empresa também conta com um amplo portfólio de peças de reposição e é referência em contratos de manufatura. Além disso, possui uma robusta rede de distribuição com mais de 1.300 pontos espalhados pelo Brasil e pelo mundo. 🚀 Se você quer trabalhar em um ambiente colaborativo, inovador, repleto de desafios e oportunidades, o seu próximo passo pode ser aqui com a gente.Venha fazer parte da Tupy!Sua trajetória será construída no coração da inovação, veja nosso endereço: 📍Rua Albano Schmidt - Boa Vista - Joinville.Responsabilidades e atribuiçõesA área de Escritório Digital é responsável por desenvolver e sustentar soluções de dados, analytics, automação e inteligência artificial, promovendo a transformação digital e a geração de valor para o negócio.Buscamos um profissional para atuar no desenvolvimento, sustentação e monitoramento de soluções de Dados e processos digitais, contribuindo para a transformação de dados em informações estratégicas que apoiem a tomada de decisão e a melhoria dos processos de negócio.Responsabilidades e atribuições:\n Apoiar a sustentação das soluções de dados,\n analytics, automação e plataformas digitais utilizadas pela organização.\n Realizar atendimento e suporte aos usuários das\n soluções desenvolvidas pelo Escritório Digital.\n Monitorar a execução de dashboards, integrações,\n automações e demais soluções digitais.\n Apoiar a identificação, análise e resolução de\n incidentes relacionados às plataformas digitais.\n Executar testes e validações em novas\n funcionalidades, aplicações e automações.\n Auxiliar na manutenção e atualização de dashboards,\n relatórios e aplicações corporativas.\n Apoiar a documentação de processos, fluxos e\n soluções desenvolvidas.\n Trabalhar em conjunto com as equipes de Dados,\n Analytics, Automação e Inteligência Artificial na implementação e\n sustentação das soluções.\n Contribuir com sugestões de melhoria e otimização\n dos processos digitais.Requisitos e qualificaçõesFormação superior em andamento ou completa, desejável em Ciência de Dados, Sistemas de Informação, Ciência da Computação, Engenharia, Estatística, Administração ou áreas correlatas.Interesse em dados, analytics, automação e\n transformação digital.Conhecimento básico em ferramentas de análise de dados ou Business Intelligence (QlikSense, PowerBI, Tableau).Conhecimento em básico em SQL.Diferenciais:\n Conhecimento em Qlik Sense ou Power BI.\n Conhecimento em Power Apps, Power Automate ou Power\n Platform.\n Conhecimento em SharePoint Online e Microsoft 365.\n Conhecimento básico em SAP.\n Conhecimento em SQL e bancos de dados relacionais.\n Conhecimento em Python ou linguagens de automação.\n Experiência acadêmica ou profissional em projetos\n de dados, analytics ou automação.\n Experiência em ambientes industriais.Conhecimento em modelagem de dados relacional e dimensional.\nInformações adicionaisTemos benefícios para cuidar do seu bem estar e do seu futuro:💰 Remuneração e Incentivos:💰 Remuneração Variável (PRT)🏆 Presença Premiada💳 Cartão Multibenefícios Tupy: Utilização nos estabelecimentos conveniados com a empresa.📈 Planejamento Financeiro e Bem-estar:📈 Previdência Privada🛡️ Seguro de Vida em Grupo🏥 Assistência Médica😁 Assistência Odontológica🍽️ Restaurante na Empresa🎓 Educação e Desenvolvimento:🎓 Parceria SESI/SENAI🏋️‍♂️⚽ Lazer e Qualidade de Vida🏋️‍♂️⚽ Associação Atlética Tupy – Incentivo ao Esporte e Lazer (Academia, Lutas, Quadras esportivas e eventos; Restaurantes e lanchonetes; Espaços de lazer para funcionários e família; Consumo autorizado por uso do convênio (crachá).💙 Queremos que todas as pessoas se sintam em um ambiente colaborativo e estamos trabalhando para tornar a nossa empresa um ambiente favorável a todos, pois valorizamos a força que a diversidade traz à nossa equipe e estamos comprometidos com a inclusão em todos os aspectos.A TUPY não cobra nenhum valor em nenhuma etapa do processo seletivo. Em caso de dúvidas ou informações adicionais, consulte sempre nossos canais oficiais.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-22T17:49:59+00:00",
    "ativa": false
   },
   {

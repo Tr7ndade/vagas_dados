@@ -1,35 +1,130 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-23T17:15:55+00:00",
+  "atualizado_em": "2026-12-24T17:16:03+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 557,
+    "brutas": 556,
     "erros": 0
    },
    "greenhouse": {
     "ok": true,
-    "brutas": 832,
+    "brutas": 824,
     "empresas_com_erro": []
    },
    "lever": {
     "ok": true,
-    "brutas": 96,
+    "brutas": 94,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1485,
+  "brutas": 1474,
   "aceitas_hoje": 57,
   "novas_hoje": 5,
   "descartes": {
-   "não é de dados": 916,
-   "nível estagio desativado": 10,
    "nível acima de júnior": 111,
+   "não é de dados": 905,
+   "nível estagio desativado": 10,
    "antiga": 390,
    "local/modalidade": 1
   }
  },
  "vagas": [
+  {
+   "id": "gupy:13074989",
+   "fonte": "Gupy",
+   "titulo": "Atendimento ao Cliente para Coleta de Dados - Garavelo/GO (200h) Temporário",
+   "empresa": "Montreal | Tecnologia e Inovação",
+   "local": "Aparecida de Goiânia, Goiás",
+   "uf": "GO",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "Temporário",
+   "publicada_em": "2026-12-24",
+   "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNzQ5ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Como Atendimento ao Cliente para Coleta de Dados alocado através da Montreal, você fará parte de uma das melhores empresas de tecnologia para se trabalhar no Brasil!Em 1986, nossa trajetória iniciou com pessoas visionárias que assumiram um compromisso com a tecnologia e sua capacidade de transformar o mundo através dela. Aquele, seria apenas o começo de uma trajetória que levou uma pequena equipe de engenharia apaixonada por inovação a se tornar referência sólida no mercado brasileiro.Responsabilidades e atribuiçõesAtendimento ao público, recepcionando os clientes cidadãos que buscam os serviços de foto digital.Verificação dos dados pessoais do cliente cidadão no início do atendimento.Responsável pela coleta de foto, digitais, assinatura e digitalização de documentos.Orientação sobre as próximas etapas do processo ao cliente.Requisitos e qualificaçõesObrigatório possuir Ensino Médio Completo (será solicitado o diploma e/ou certificado);Possuir noções de informática;Desejável experiência com atendimento ao cliente.Informações adicionaisTipo de contratação: CLT, TemporárioHorário de trabalho: Atuação presencial de segunda à sexta das 08:00 as 17:00 Local de trabalho: \n Av. da Igualdade, s/n - lote 18-19 - Nova Brasília, Aparecida de Goiânia - GO, 74946-540\nVale-refeição ou Alimentação pago por dia trabalhado no cartão Alelo;Vale-transporte desconto de 6% sob o benefício de acordo com a CCT;Plano de Saúde Cooparticipativo;Plano Odontológico;Seguro de Vida;Wellhub;Clube de Vantagens;Auxílio Creche (quando previsto em convenção ou acordo coletivo).",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13075162",
+   "fonte": "Gupy",
+   "titulo": "BI Engineer",
+   "empresa": "Stefanini Latam",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-24",
+   "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNzUxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "¡Sé parte de Stefanini!En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.Responsabilidades y atribucionesResponsabilidades:Diseñar, desarrollar y mantener canales de datos y procesos ETL para garantizar el flujo eficiente y confiable de datos desde diversas fuentes a nuestro almacén de datos.Colaborar con científicos de datos, analistas y otras partes interesadas para comprender los requisitos de datos y traducirlos en soluciones técnicas.Realizar modelado de datos y diseño de bases de datos para optimizar el almacenamiento y la recuperación de datos.Implementar procesos de validación y calidad de los datos para garantizar la precisión e integridad de los datos.Supervisar y solucionar problemas de sistemas y canalizaciones de datos para identificar y resolver cualquier problema o cuello de botella.Desarrollar y mantener documentación para procesos, sistemas y mejores prácticas de ingeniería de datos.Manténgase actualizado con las últimas tendencias y tecnologías en ingeniería de datos y recomiende mejoras para mejorar la infraestructura y los sistemas de datos.Requisitos y calificacionesRequisitos:Experiencia comprobada como ingeniero de datos o puesto similar.Fuerte dominio de SQL y experiencia con bases de datos relacionales (por ejemplo, MySQL, PostgreSQL)Dominio de al menos un lenguaje de programación (p. ej., Python, Java, Scala)Experiencia con modelado de datos y principios de diseño de bases de datos.Familiaridad con herramientas y procesos ETL.Conocimiento de plataformas de datos basadas en la nube (por ejemplo, AWS, Azure, Google Cloud)Comprensión de los conceptos y tecnologías de almacenamiento de datos.Excelentes habilidades analíticas y de resolución de problemas.Fuertes habilidades de comunicación y colaboración.Capacidad para trabajar de forma independiente y en un entorno orientado al equipo.Atención al detalle y compromiso de realizar un trabajo de alta calidad.Informaciones adicionalesBI Engineer (1 person, 50%)● MicroStrategy: schema objects, cubes, documents / dossiers, Redshiftconnection● SSRS: RDL, datasets, parameters; SQL Server● SQL on Amazon Redshift● Report-by-report parity validation● Git and CI/CD pipelines● Terraform (user level",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13074081",
+   "fonte": "Gupy",
+   "titulo": "Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiência",
+   "empresa": "Grupo Boticário",
+   "local": "Remoto",
+   "uf": null,
+   "brasil": true,
+   "modalidade": "remoto",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-23",
+   "link": "https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwNzQwODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "O Grupo Boticário é líder de Beleza no Brasil. Unimos tecnologia, varejo, logística e soluções digitais (com A Mooz) para transformar dados em desejo e conectar toda a nossa cadeia de valor. Somos uma rede de talentos que impulsiona resultados exponenciais com responsabilidade, cuidado e espírito de colaboração.Cultivamos um ambiente diverso e inclusivo onde cada talento se sente pertencente e acolhido. Por isso, esta é uma vaga afirmativa exclusiva para Pessoas com Deficiência.\nConstrua o futuro da beleza com a gente. Vamos juntos? \nResponsabilidades e atribuiçõesA pessoa analista de ciência de dados I que ocupará essa vaga atuará com o tema de lançamentos do Grupo Boticário. Temos uma cultura dinâmica em que mudanças acontecem e continuarão acontecendo, por isso buscamos alguém aberto a aprender e se adaptar em um ambiente colaborativo, atuando em conjunto com pessoas de diferentes perfis e senioridades. Entre suas principais responsabilidades estão:Apoiar o desenvolvimento de análises exploratórias e soluções de Data Science (como modelos preditivos, de otimização, uso de IA generativa) que respondam a perguntas de negócio;Executar etapas do ciclo de vida de dados sob orientação do time (extração e limpeza de bases, criação de variáveis, testes de modelos e validação de resultados);Criar visualizações, relatórios e métricas para acompanhar o desempenho dos modelos e apoiar as decisões das áreas de negócio.Requisitos e qualificaçõesFormação superior completa ou em fase final de conclusão em Ciência da Computação, Engenharia da Computação, Estatística, Matemática Aplicada, Ciência de Dados ou áreas correlatas;Conhecimento prático em Python para manipulação e análise de dados (ex: Pandas, NumPy, Scikit-learn);Conhecimento em SQL para consulta e extração de dados (vivência com Google BigQuery é um forte positivo);Noções básicas de análise de dados e estatística descritiva/inferencial (médias, distribuições, correlação, testes de hipótese e métricas básicas de avaliação de modelos);Pensamento lógico e analítico para investigar problemas e estruturar raciocínios com dados;Boa comunicação para explicar suas análises e dúvidas de forma clara para o time técnico e parceiros de negócio;Curiosidade e vontade de aprender sobre o varejo, beleza e os processos de saúde de portfólio.Informações adicionaisBenefícios que cuidam e se diferenciam: No Grupo Boticário, o cuidado é a nossa base para atingirmos resultados exponenciais. Temos um portfólio com mais de 20 benefícios para cuidar da sua saúde, bem estar e família. Confira abaixo.Saúde:Plano médico e odontológico flexíveisAuxílio medicamentos e vale saúde para familiaresSessões de psicoterapia gratuitas e telemedicina 24hProgramas contínuos de prevenção, cuidado mental e vacinaçãoAlimentação & bem-estarVale Refeição (ou restaurante local) e Vale Alimentação (com vale extra no Natal)Desconto de até 40% nas marcas do nosso ecossistemaGympass/TotalPass para academias e estúdios esportivosAuxílio Home Office para modalidades híbrida e remotaDay off de aniversário para celebrar do seu jeitoPlano de saúde pet, vantagens em convênios e programas de viagem/hospedagemPara sua famíliaLicença parental estendida (180 dias para mães e 120 dias para pais)Suporte para Pais Atípicos e auxílio babá / educação infantilAuxílio material escolar e crédito nutrição infantilOrientação jurídica, psicológica e social dedicadaSeguridade para proteção e tranquilidade financeiraPrevidência Privada e Seguro de VidaApoio ao falecimento de pais e empréstimo consignadoVale Transporte e Estacionamento (conforme o modelo de trabalho)Nota: Os pacotes de benefícios são adaptados de acordo com a elegibilidade de cada cargo e modelo de trabalho.",
+   "nivel": "junior",
+   "motivo_nivel": "título diz júnior",
+   "primeira_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13074096",
+   "fonte": "Gupy",
+   "titulo": "Atendimento ao Cliente para Coleta de Dados - Aparecida Shopping/GO (180h) Temporário",
+   "empresa": "Montreal | Tecnologia e Inovação",
+   "local": "Aparecida de Goiânia, Goiás",
+   "uf": "GO",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "Temporário",
+   "publicada_em": "2026-12-23",
+   "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNzQwOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Como Atendimento ao Cliente para Coleta de Dados alocado através da Montreal, você fará parte de uma das melhores empresas de tecnologia para se trabalhar no Brasil!Em 1986, nossa trajetória iniciou com pessoas visionárias que assumiram um compromisso com a tecnologia e sua capacidade de transformar o mundo através dela. Aquele, seria apenas o começo de uma trajetória que levou uma pequena equipe de engenharia apaixonada por inovação a se tornar referência sólida no mercado brasileiro.Responsabilidades e atribuiçõesAtendimento ao público, recepcionando os clientes cidadãos que buscam os serviços de foto digital.Verificação dos dados pessoais do cliente cidadão no início do atendimento.Responsável pela coleta de foto, digitais, assinatura e digitalização de documentos.Orientação sobre as próximas etapas do processo ao cliente.Requisitos e qualificaçõesObrigatório possuir Ensino Médio Completo (será solicitado o diploma e/ou certificado);Possuir noções de informática;Desejável experiência com atendimento ao cliente.Informações adicionaisTipo de contratação: CLT, TemporárioHorário de trabalho: Atuação presencial de segunda à sexta das 08:00 as 15:27 Local de trabalho: \n Lote 01 - S - Av. Independência, Setor - Quadra Área - Serra Dourada 3ª Etapa, Aparecida de Goiânia - GO, 74973-340\nVale-refeição ou Alimentação pago por dia trabalhado no cartão Alelo;Vale-transporte desconto de 6% sob o benefício de acordo com a CCT;Plano de Saúde Cooparticipativo;Plano Odontológico;Seguro de Vida;Wellhub;Clube de Vantagens;Auxílio Creche (quando previsto em convenção ou acordo coletivo).",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ativa": true
+  },
+  {
+   "id": "gupy:13042180",
+   "fonte": "Gupy",
+   "titulo": "Auxiliar de PCP - Conf. de Dados 1ºT - NV",
+   "empresa": "SSA - São Salvador Alimentos",
+   "local": "Nova Veneza, Goiás",
+   "uf": "GO",
+   "brasil": true,
+   "modalidade": "presencial",
+   "contrato": "CLT",
+   "publicada_em": "2026-12-23",
+   "link": "https://ssa.gupy.io/job/eyJqb2JJZCI6MTMwNDIxODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "descricao": "Buscamos Talentos para produzir alimentos com amor, zelando pelos processos e garantindo a qualidade dos nossos produtos para continuarmos alimentando vidas e construindo sonhos!Se você é um(a) profissional determinado, possui senso de propriedade e que busca por desenvolvimento profissional, a SSA é o seu lugar!Venha nos ajudar a transformar o mundo de forma sustentável e inovadora!#VemSerSSA#SSA - Alimentando vidas e construindo sonhos\nResponsabilidades e atribuições\nMonitorar os rendimentos da produção, fornecendo informações à supervisão.Realizar a coleta e análise de dados dos produtos para acompanhar os indicadores de rendimento.Cumprir as normas, os regulamentos e a legislação vigente.Apoiar a gestão em assuntos relacionados à área de atuação.Orientar a equipe sobre práticas e rotinas do setor.Identificar oportunidades e propor melhorias para otimizar os processos produtivos.Zelar pelos bens e recursos da empresa.Executar outras atividades correlatas, conforme orientação do superior imediato.\nRequisitos e qualificaçõesEnsino Médio Completo\nFlexibilidade de horário Comunicativo(a)Facilidade com trabalho em equipe",
+   "nivel": "nao_informado",
+   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
+   "primeira_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ativa": true
+  },
   {
    "id": "gupy:13027097",
    "fonte": "Gupy",
@@ -46,7 +141,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -65,7 +160,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -84,7 +179,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -103,7 +198,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -122,7 +217,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -141,7 +236,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-22T17:33:12+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -160,7 +255,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-22T17:33:12+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -179,7 +274,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-21T19:49:13+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -198,7 +293,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -217,7 +312,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -236,7 +331,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -255,7 +350,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -274,7 +369,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -293,7 +388,7 @@
    "nivel": "trainee",
    "motivo_nivel": "título/contrato de trainee ou aprendiz",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -331,7 +426,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -350,7 +445,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -369,7 +464,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -388,7 +483,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -426,7 +521,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -445,7 +540,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -464,7 +559,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -483,7 +578,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -502,7 +597,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-17T16:33:09+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -559,7 +654,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -578,7 +673,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -597,7 +692,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -616,7 +711,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -654,7 +749,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -673,7 +768,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -692,7 +787,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -711,7 +806,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -730,7 +825,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -749,7 +844,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -768,7 +863,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -787,7 +882,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -806,7 +901,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -825,7 +920,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -844,7 +939,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -883,7 +978,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
    "ultima_vez": "2026-12-23T17:15:55+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13027420",
@@ -901,7 +996,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -958,7 +1053,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -977,7 +1072,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -996,7 +1091,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1053,7 +1148,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1072,7 +1167,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1091,7 +1186,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1110,7 +1205,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1148,7 +1243,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1186,7 +1281,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1205,7 +1300,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1224,7 +1319,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1243,7 +1338,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1300,7 +1395,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
-   "ultima_vez": "2026-12-23T17:15:55+00:00",
+   "ultima_vez": "2026-12-24T17:16:03+00:00",
    "ativa": true
   },
   {
@@ -1339,7 +1434,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
    "ultima_vez": "2026-12-23T17:15:55+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12944444",
@@ -1396,7 +1491,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
    "ultima_vez": "2026-12-23T17:15:55+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13007609",
@@ -1434,7 +1529,7 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
    "ultima_vez": "2026-12-23T17:15:55+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13008995",
@@ -1453,7 +1548,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-10T00:54:20+00:00",
    "ultima_vez": "2026-12-23T17:15:55+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12976061",
@@ -2691,44 +2786,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12925225",
-   "fonte": "Gupy",
-   "titulo": "PROFESSOR ASSISTENTE I – CIÊNCIAS DE DADOS E INTELIGÊNCIA ARTIFICAL – IBMEC BARRA DA TIJUCA",
-   "empresa": "Ibmec",
-   "local": "Rio de Janeiro, Rio de Janeiro",
-   "uf": "RJ",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "Docente",
-   "publicada_em": "2026-11-23",
-   "link": "https://ibmec.gupy.io/job/eyJqb2JJZCI6MTI5MjUyMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "AQUI SUA CARREIRA COMEÇA GRANDE.VENHA SER UMA PROFESSOR ASSISTENTE I NO IBMEC.Temos um projeto grandioso e que requer um time com disposição para pensar de forma original, disruptiva, e com objetivo de resolver as grandes questões de hoje na educação: acesso, tecnologia, customização e o sucesso dos nossos alunos.Somos uma companhia cheia de energia, que já nasceu gigante e com resultados extraordinários.Venha fazer parte desse time!VENHA TRANSFORMAR VIDAS. INCLUSIVE A SUA.\nResponsabilidades e atribuições\nOs principais desafios Professor Assistente I são:Atuar como agente principal de efetivação da proposta pedagógica de nossas Instituições de Ensino, facilitando o processo de aprendizagem e cumprindo todo o programa da disciplina, o número de aulas previsto, despertando o interesse permanente dos alunos para o estudo, a reflexão e a busca de novos conhecimentos;Fazer uso devido do material didático disponível, bem como deve estimular uso do material bibliográfico da disciplina, através da consulta a livros e periódicos existentes na biblioteca, contribuindo para um aprendizado crítico e reflexivo;Cumprir os prazos estabelecidos no calendário acadêmico, bem como com as demandas solicitadas por seu respectivo coordenador de curso;Registrar, por meio de caderneta eletrônica, a frequência, o conteúdo das aulas, os resultados das atividades acadêmicas dos alunos e demais informações referentes aos componentes curriculares em prazo definido no calendário acadêmico;Contribuir para a realização de ações preparatórias para o ENADE;Orientar os alunos nos trabalhos de conclusão de curso;Utilizar metodologias ativas e sala de aula invertida para ministrar as aulas.Requisitos e qualificações\nBuscamos profissionais com:Titulação: MESTRADO;Mandatório Bacharelado/Especialização: CIÊNCIAS DE DADOS E INTELIGÊNCIA ARTIFICAL;\nCapacidade de comunicação, relacionamento com o aluno, adaptação e flexibilidade;Atualização e domínio de conhecimentos teóricos e práticos referentes ao tema;Domínio da ferramenta Microsoft Teams;É indispensável que o candidato tenha currículo Lattes atualizado, este é um dos critérios de eliminação.Observação: A sua alocação preferencial será na unidade que você será contratado e sua disponibilidade de horas deverá se manter nessa unidade.\nInformações adicionais\n🎓Acreditamos na excelência do nosso ensino e, por isso, valorizamos os egressos das nossas instituições em nossos processos seletivos.🔵 Compromisso com a inclusão: todas as nossas vagas também são destinadas a pessoas com deficiência, reforçando o quanto valorizamos a diversidadeDIVERSIDADE: Valorizamos a diversidade e as informações adicionais prestadas nos campos de diversidade são muito importantes para nós, por isso pedimos para que não deixe de responder.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-11-23T22:02:35+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12916489",
-   "fonte": "Gupy",
-   "titulo": "Engenheiro de Dados JR",
-   "empresa": "Grupo SysMap",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-23",
-   "link": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5MTY0ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Você é apaixonado(a) por tecnologia e inovação?💡 No Grupo SysMap – que reúne SysMapSolutions, TriggoLabs e triggo.ai – acreditamos que grandes resultados nascem de pessoas incríveis.Somos uma empresa brasileira de tecnologia que, desde 1999, ajuda organizações a superar desafios complexos e acelerar sua transformação digital. Nossa atuação abrange diversos segmentos, como Telecom, Varejo, Educação, Financeiro, Indústria/Cosméticos e Energia, sempre com foco em soluções inovadoras e de alto impacto. 👉 Candidate-se agora e construa o futuro da tecnologia conosco!Responsabilidades e atribuiçõesProjetar, desenvolver e manter pipelines de ingestão e processamento de dados;Estruturar processos de ETL/ELT;Integrar dados provenientes de múltiplas fontes internas e externas;Garantir a qualidade, a integridade, a segurança e a governança dos dados;Otimizar a performance de bases e fluxos de dados;Documentar arquiteturas e processos;Apoiar as áreas de BI, Analytics e Ciência de Dados;Atuar na resolução de incidentes relacionados a dados;Propor melhorias na arquitetura de dados.Requisitos e qualificaçõesFormação em TI ou Engenharia;Experiência com bancos de dados relacionais e não relacionais;Conhecimento em arquitetura de dados;Programação para processamento de dados;Visão analítica e sistêmica;Organização e documentação técnica.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-11-23T22:02:35+00:00",
-   "ativa": false
-  },
-  {
    "id": "lever:ciandt:dc14d9a8-cb4b-4028-8544-dc8daa3f5f7c",
    "fonte": "Lever",
    "titulo": "[Job-32755] Data Strategist, Brazil",
@@ -2821,25 +2878,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-19T18:59:01+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12922439",
-   "fonte": "Gupy",
-   "titulo": "Atendimento ao Cliente para Coleta de Dados - Pirenópolis/GO (200h)",
-   "empresa": "Montreal | Tecnologia e Inovação",
-   "local": "Pirenópolis, Goiás",
-   "uf": "GO",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "Temporário",
-   "publicada_em": "2026-11-19",
-   "link": "https://montreal.gupy.io/job/eyJqb2JJZCI6MTI5MjI0MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Como Atendimento ao Cliente para Coleta de Dados alocado através da Montreal, você fará parte de uma das melhores empresas de tecnologia para se trabalhar no Brasil!Em 1986, nossa trajetória iniciou com pessoas visionárias que assumiram um compromisso com a tecnologia e sua capacidade de transformar o mundo através dela. Aquele, seria apenas o começo de uma trajetória que levou uma pequena equipe de engenharia apaixonada por inovação a se tornar referência sólida no mercado brasileiro.Responsabilidades e atribuiçõesAtendimento ao público, recepcionando os clientes cidadãos que buscam os serviços de foto digital.Verificação dos dados pessoais do cliente cidadão no início do atendimento.Responsável pela coleta de foto, digitais, assinatura e digitalização de documentos.Orientação sobre as próximas etapas do processo ao cliente.Requisitos e qualificaçõesObrigatório possuir Ensino Médio Completo (será solicitado o diploma e/ou certificado);Possuir noções de informática;Desejável experiência com atendimento ao cliente.Informações adicionaisTipo de contratação: CLT, Temporário (Licença maternidade)Horário de trabalho: Atuação presencial de segunda à sexta das 08:00 as 17:00 Local de trabalho: \nEndereço: \nR. Manoel Lopes, 16 - Vila Anduzeiro, Pirenópolis - GO, 72980-000\nVale-refeição ou Alimentação pago por dia trabalhado no cartão Alelo;Vale-transporte desconto de 6% sob o benefício de acordo com a CCT;Plano de Saúde Cooparticipativo;Plano Odontológico;Seguro de Vida;Wellhub;Clube de Vantagens;Auxílio Creche (quando previsto em convenção ou acordo coletivo).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-19T18:59:01+00:00",
-   "ultima_vez": "2026-11-23T22:02:35+00:00",
    "ativa": false
   },
   {
@@ -3847,63 +3885,6 @@
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-11-10T17:49:44+00:00",
    "ultima_vez": "2026-11-24T20:39:39+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12725378",
-   "fonte": "Gupy",
-   "titulo": "ANALISTA DE INFRAESTRUTURA JR (BANCO DE DADOS)",
-   "empresa": "Globalweb",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-09",
-   "link": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI3MjUzNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Nosso time é formado por excelentes profissionais da área da tecnologia.Colaboração e comprometimento fazem parte do nosso dia-a-dia, quando desenvolvemos novas funcionalidades, construindo um produto robusto e escalável.Fazendo parte de nossa equipe, seu trabalho irá impactar em milhares de usuários, de algumas das maiores empresas do país, que utilizam nossa solução diariamente.Responsabilidades e atribuiçõesComo Analista de Infraestrutura JR - Folguista, você será responsável por garantir a continuidade dos serviços e operações de TI ao cobrir férias e folgas da equipe de infraestrutura e banco de dados. Atuando em um ambiente dinâmico e crítico, você prestará suporte técnico, monitorará servidores, além de administrar o ambiente virtual e físico do cliente. Essa função exige capacidade para lidar com incidentes e mudanças, assegurando que os sistemas e serviços estejam sempre disponíveis e operando com eficiência. Sua atuação será fundamental para manter a estabilidade da infraestrutura de TI, seguindo as melhores práticas de gestão de serviços (ITIL® V4), e garantindo a qualidade de nossas operações.Responsabilidades:Gerenciamento de Incidentes: Restabelecer a operação normal dos serviços o mais rápido possível, atuando em eventos com erros conhecidos e soluções definitivas ou paliativas. Minimizar o impacto nas operações, mantendo comunicação com a Central de Atendimento e Chefia do DAS, informando sobre escaladas e tempos estimados de solução.Gerenciamento de Mudanças: Facilitar a implementação de mudanças aprovadas, minimizando o impacto na qualidade dos serviços e na continuidade dos negócios. Garantir que as mudanças sejam implementadas de forma eficiente e com riscos aceitáveis.Instalação de Softwares e Aplicativos: Efetuar a instalação de softwares e aplicativos no Data Center, seguindo procedimentos estabelecidos pelo Setor de Suporte ao Processamento de Dados, em ambientes Windows e Linux.Monitoramento de Infraestrutura: Monitorar o desempenho de máquinas físicas e virtuais (Windows e Linux), avaliando uso de memória, discos e serviços, garantindo a operação contínua do parque de máquinas do cliente.Gerenciamento de Ambiente Virtual: Administrar o ambiente virtual do cliente, incluindo clusters, failovers, nós e storages.Atendimento a Chamados de Suporte: Realizar tarefas relacionadas a administração de bancos de dados Microsoft SQL Server.Conhecimento em Redes de Computadores: Conhecimento básico em protocolos de redes, acesso a VPN e troubleshooting básico para identificar problemas na camada de rede (ping, telnet, etc).Conhecimento em Banco de Dados: Conhecimento básico na Arquitetura do Microsoft SQL Server e em Arquitetura de Alta Disponibilidade (FCI, AlwaysON, etc); Conhecimento básico em backups e restores do SQL Server; Conhecimento básico em criação de logins e usuários no SQL Server; Conhecimento básico em diagnóstico de bloqueios (locks, blocks, deadlocks).Requisitos e qualificaçõesFormação:Graduação completa ou cursando em uma das seguintes áreas: Análise de Sistemas, Ciência da Computação, Processamento de Dados, Sistemas de Informação, Informática, Engenharia da Computação ou demais áreas de Tecnologia da Informação ou Curso Superior completo em qualquer área e Especialização na área Tecnologia da Informação.Diferenciais:Conhecimentos básicos em administração de servidores Windows.Familiaridade com sistemas de virtualização (Hyper-V, VMware, ProxMox).Noções de redes e monitoramento de infraestrutura.Desejo de aprender e se desenvolver tecnicamente em infraestrutura de TI.Experiência com suporte técnico, NOC ou infraestrutura de servidores.Conhecimentos em gerenciamento de serviços (ITIL®), MySQL e SQL.Certificações:Microsoft Certified: Solution Associate SQL 2016 Database Administrator ou superior (antiga ou atual) e/ou MySQL Database Administrator e/ou PostgreSQL Associate Certification.Informações adicionaisNossos benefícios:Plano de Saúde;Plano Odontológico;Seguro de Vida – Porto SeguroVale Refeição ou Vale Alimentação;Vale Transporte: é concedido ao colaborador, para uso no trajeto residência – trabalho – residência, e será descontado mensalmente o percentual de 6% sob o valor do salário, limitado ao valor do benefício (opcional);Day off: será concedido ao colaborador folga em virtude do dia do aniversário, devendo este ser usufruído na mesma data e/ou no mês do aniversário;Wellhub / Totalpass;Convênio PetLove;Zenklub;Convênios e Parcerias (Instituições de Ensino, Academias, Cursos de Idiomas entre outros);",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-09T20:43:38+00:00",
-   "ultima_vez": "2026-11-23T22:02:35+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12837197",
-   "fonte": "Gupy",
-   "titulo": "BEMOL DIGITAL | DATA ENGINEER I",
-   "empresa": "Bemol Digital",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-09",
-   "link": "https://bemoldigital.gupy.io/job/eyJqb2JJZCI6MTI4MzcxOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Faça Parte da Revolução Digital e Financeira na Amazônia com a Bemol!Na Bemol, estamos comprometidos em transformar a experiência dos nossos clientes e o mercado de tecnologia e serviços financeiros no Norte do Brasil. Desde 2020, a Bemol Serviços Financeiros (BSF) atua como a frente financeira das Lojas Bemol, oferecendo soluções integradas como a Conta Bemol e Crédito (Empréstimo Pessoal e Empréstimo com Garantia de Imóvel), que ajudam nossos clientes a realizar seus sonhos e conquistar independência financeira.Nossa missão na Bemol Digital é liderar a inovação, fornecendo acesso a serviços digitais conectados à marca Bemol, tudo em um ambiente de trabalho inclusivo e diverso, onde todos têm a oportunidade de crescer e se desenvolver. Procuramos profissionais talentosos que compartilhem de nossa visão e possuam as seguintes competências:Comunicação Eficaz: Capacidade de transmitir ideias de forma clara e concisa.Trabalho em Equipe: Habilidade de colaborar com pessoas de diferentes origens e perspectivas.Adaptabilidade: Disposição para abraçar mudanças e novos desafios.Resolução de Problemas: Aptidão para identificar problemas e implementar soluções eficientes.Orientação para Resultados: Foco no cumprimento de metas e na entrega de resultados de alta qualidade.Curiosidade e Aprendizado Contínuo: Interesse em explorar novas ideias, aprender novas tecnologias e se manter atualizado com as tendências do mercado.Se você se identifica com nossa proposta, venha construir o futuro conosco. Junte-se à Bemol e faça parte de uma equipe que está impulsionando a inovação digital e financeira na região amazônica.Responsabilidades e atribuiçõesDesenvolver e manter pipelines de dados para ingestão, processamento e armazenamento. Garantir a eficiência, escalabilidade e confiabilidade dos fluxos de dados. Implementar processos de ELT. Modelar e otimizar estruturas de dados para uso em análises. Trabalhar com bases SQL e NoSQL para suportar diferentes tipos de carga de trabalho. Monitorar a qualidade e integridade dos dados, implementando estratégias de validação. Criar e manter ferramentas de suporte ao processamento e análise de dados. Utilizar ou ja ter utilizado o PaaS - DatabricksIntegrar fontes de dados internas e externas, garantindo segurança e governança da informação. Trabalhar com Cloud Computing para armazenar, processar e distribuir dados de forma escalável. Auxiliar na configuração e otimização de serviços de nuvem para engenharia de dados. Implementar boas práticas de segurança para armazenamento e tráfego de dados. Garantir conformidade com regulamentações e políticas internas da Bemol Digital. Criar pipelines de governança de dados e monitoramento do ambiente e anomalias.Transformar insights técnicos em informações compreensíveis para stakeholders das áreas de negócio. \nRequisitos e qualificações\nHabilidades Comportamentais (Soft Skills) A) Compromisso com a Entrega: Identificar e reportar problemas que fogem ao seu escopo de conhecimento. Buscar feedback dos stakeholders para aprimorar a qualidade das entregas. Argumentar de forma clara e fundamentada nas interações com outras áreas. B) Atitude de Dono: Identificar oportunidades de melhoria e atuar na otimização dos processos. Desenvolver conceitos e ferramentas para aprimorar sua área de atuação. Identificar riscos e propor soluções para mitigação de problemas. C) Independência e Autogestão: Estruturar fluxos de trabalho e definir prioridades de forma estratégica. Antecipar problemas e buscar soluções antes que impactem o time. Aplicar boas práticas de planejamento e controle para garantir eficiência. D) Visão Estratégica e Sistêmica: Compreender como sua atuação contribui para os objetivos do negócio. Analisar cenários internos e externos para propor melhorias estratégicas. Participar da definição de OKRs e KPIs da área. E) Capacidade de Inovação e Mudanças: Manter-se atualizado sobre novas tecnologias e tendências do mercado. Implementar melhorias contínuas nos processos em que atua. Avaliar e validar sugestões inovadoras dentro da equipe. F) Comunicação e Trabalho em Equipe: Expressar ideias de forma clara e coerente em diferentes contextos. Dar e receber feedback de forma construtiva e contínua. Criar um ambiente colaborativo, promovendo o aprendizado entre os times. Habilidades Técnicas (Hard Skills) A) Conceitos Fundamentais: Cloud Computing (Básico), Data Pipelines (Básico), Modelagem de Dados, Entendimento de Clusters (Básico). B) Tecnologias Utilizadas: Databricks (Intermediario) – Orquestração e automação de workflows, Python (Avançado) – Desenvolvimento de scripts e automação de processos, Spark/PySpark (Intermediário) – Processamento distribuído de grandes volumes de dados e SQL (Básico) – Manipulação e consulta de bancos de dados relacionais. Formação Acadêmica\nGraduação completa em Engenharia, Estatística, Ciência da Computação, Matemática ou áreas afins, ou Mínimo de 2 anos de experiência em desenvolvimento de software na indústria.Experiên",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-09T20:43:38+00:00",
-   "ultima_vez": "2026-11-23T22:02:35+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12796174",
-   "fonte": "Gupy",
-   "titulo": "BI - Jovem Aprendiz",
-   "empresa": "Brasal",
-   "local": "Goiânia, Goiás",
-   "uf": "GO",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "Aprendiz",
-   "publicada_em": "2026-11-09",
-   "link": "https://brasal.gupy.io/job/eyJqb2JJZCI6MTI3OTYxNzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Brasal Incorporações, uma das principais construtoras e incorporadoras de Brasília, está com inscrições abertas para o seu programa de Jovem Aprendiz.Esta é uma oportunidade incrível para jovens entre 14 e 24 anos que desejam dar o primeiro passo em sua carreira profissional.Junte-se a uma equipe dinâmica e inovadora, onde você poderá desenvolver habilidades valiosas e construir os alicerces para um futuro promissor. Aproveite essa chance para impulsionar sua trajetória profissional e fazer parte do time de uma das empresas mais renomadas do país.O programa de Jovem Aprendiz da Brasal oferece:Contrato de trabalho com carteira assinada;Carga horária de 4 horas diárias, permitindo conciliar os estudos;Salário + Benefícios, como vale-transporte e vale-alimentação;Treinamentos e capacitações;Possibilidade de efetivação após o término do contrato.Candidate-se agora mesmo.Responsabilidades e atribuições• Auxiliar na organização e arquivamento de documentos • Apoiar na elaboração de relatórios e planilhas • Apoiar com a equipe nas atividades diárias da áreaRequisitos e qualificaçõesQualificações Essenciais:Cursando Ensino Médio;Pacote Office (Excel, Word e PowerPoint);Diferenciais:Certificações ou cursos complementares relacionados à área de atuação;Informações adicionais🚌 Vale Transporte;💳 Vale Alimentação;❤️ Seguro de Vida;🥼 Assistência Médica e Odontológica;🥳 Folga de Aniversário;📚 Parcerias Educacionais;🥤 Descontos em Produtos (Loja Conceito).",
-   "nivel": "trainee",
-   "motivo_nivel": "título/contrato de trainee ou aprendiz",
-   "primeira_vez": "2026-11-09T20:43:38+00:00",
-   "ultima_vez": "2026-11-23T22:02:35+00:00",
    "ativa": false
   }
  ]

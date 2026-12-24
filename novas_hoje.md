@@ -1,7 +1,7 @@
-# 5 vagas novas — 2026-12-23
+# 5 vagas novas — 2026-12-24
 
-- **CAS | Analista de Risco de Crédito JR - Foco em Modelagem de Dados** · Sicredi · Porto Alegre, Rio Grande do Sul · `junior` — [abrir](https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwMjcwOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Engenheiro de Dados** · Alltech do Brasil · Campinas, São Paulo · `nao_informado` — [abrir](https://alltechdobrasil.gupy.io/job/eyJqb2JJZCI6MTMwNzEwNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **ANALISTA DE DADOS E RELACIONAMENTO FINANCEIRO JÚNIOR | BELO HORIZONTE/MG** · Localiza&Co · Belo Horizonte, Minas Gerais · `junior` — [abrir](https://localiza.gupy.io/job/eyJqb2JJZCI6MTMwMzU4NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **Cientista de Dados** · Hitss Brasil · São Paulo, São Paulo · `nao_informado` — [abrir](https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwNjk0OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
-- **0911-  Analista de Dados (Foco em ML/IA) - Sicredi União MS/TO e Oeste da BA - Campo Grande/MS** · Sicredi · Campo Grande, Mato Grosso do Sul · `nao_informado` — [abrir](https://sicredi.gupy.io/job/eyJqb2JJZCI6MTMwNjg4MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Atendimento ao Cliente para Coleta de Dados - Garavelo/GO (200h) Temporário** · Montreal | Tecnologia e Inovação · Aparecida de Goiânia, Goiás · `nao_informado` — [abrir](https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNzQ5ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiência** · Grupo Boticário · Remoto · `junior` — [abrir](https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTMwNzQwODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Atendimento ao Cliente para Coleta de Dados - Aparecida Shopping/GO (180h) Temporário** · Montreal | Tecnologia e Inovação · Aparecida de Goiânia, Goiás · `nao_informado` — [abrir](https://montreal.gupy.io/job/eyJqb2JJZCI6MTMwNzQwOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **Auxiliar de PCP - Conf. de Dados 1ºT - NV** · SSA - São Salvador Alimentos · Nova Veneza, Goiás · `nao_informado` — [abrir](https://ssa.gupy.io/job/eyJqb2JJZCI6MTMwNDIxODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)
+- **BI Engineer** · Stefanini Latam · Remoto · `nao_informado` — [abrir](https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwNzUxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=)

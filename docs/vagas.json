@@ -1,10 +1,10 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-24T17:16:03+00:00",
+  "atualizado_em": "2026-12-25T17:13:52+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 556,
+    "brutas": 551,
     "erros": 0
    },
    "greenhouse": {
@@ -14,19 +14,18 @@
    },
    "lever": {
     "ok": true,
-    "brutas": 94,
+    "brutas": 96,
     "empresas_com_erro": []
    }
   },
-  "brutas": 1474,
-  "aceitas_hoje": 57,
-  "novas_hoje": 5,
+  "brutas": 1471,
+  "aceitas_hoje": 52,
+  "novas_hoje": 0,
   "descartes": {
-   "nível acima de júnior": 111,
-   "não é de dados": 905,
+   "nível acima de júnior": 99,
+   "não é de dados": 906,
    "nível estagio desativado": 10,
-   "antiga": 390,
-   "local/modalidade": 1
+   "antiga": 404
   }
  },
  "vagas": [
@@ -46,7 +45,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-24T17:16:03+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -65,7 +64,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-24T17:16:03+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -84,7 +83,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-24T17:16:03+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -103,7 +102,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-24T17:16:03+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -122,7 +121,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-24T17:16:03+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -141,7 +140,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -160,7 +159,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -179,7 +178,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -198,7 +197,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -217,7 +216,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -236,7 +235,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-22T17:33:12+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -255,7 +254,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-22T17:33:12+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -274,7 +273,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-21T19:49:13+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -293,7 +292,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -312,7 +311,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -331,7 +330,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -350,7 +349,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -369,7 +368,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -388,7 +387,7 @@
    "nivel": "trainee",
    "motivo_nivel": "título/contrato de trainee ou aprendiz",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -426,7 +425,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -445,7 +444,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -464,7 +463,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -483,7 +482,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -521,7 +520,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -540,7 +539,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -559,7 +558,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -578,7 +577,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -597,7 +596,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-17T16:33:09+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -654,7 +653,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -673,7 +672,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -692,7 +691,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -711,7 +710,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -749,7 +748,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -768,7 +767,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -787,7 +786,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -806,7 +805,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -825,7 +824,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -844,7 +843,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -863,7 +862,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -882,7 +881,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -901,7 +900,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -920,7 +919,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -939,7 +938,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -996,7 +995,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -1053,7 +1052,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -1072,7 +1071,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -1091,7 +1090,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -1148,7 +1147,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -1167,7 +1166,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -1186,7 +1185,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -1205,7 +1204,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -1243,7 +1242,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
-   "ultima_vez": "2026-12-24T17:16:03+00:00",
+   "ultima_vez": "2026-12-25T17:13:52+00:00",
    "ativa": true
   },
   {
@@ -1282,7 +1281,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
    "ultima_vez": "2026-12-24T17:16:03+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12948242",
@@ -1301,7 +1300,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
    "ultima_vez": "2026-12-24T17:16:03+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13017537",
@@ -1320,7 +1319,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
    "ultima_vez": "2026-12-24T17:16:03+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13016945",
@@ -1339,7 +1338,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
    "ultima_vez": "2026-12-24T17:16:03+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13009428",
@@ -1396,7 +1395,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-11T03:26:15+00:00",
    "ultima_vez": "2026-12-24T17:16:03+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13017645",
@@ -3451,25 +3450,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12884041",
-   "fonte": "Gupy",
-   "titulo": "Ingeniero Big Data - Integración de Datos y CDC",
-   "empresa": "Stefanini Latam",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-13",
-   "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTI4ODQwNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "¡Sé parte de Stefanini!\nBuscamos un Ingeniero de Datos con experiencia en integración de datos y mecanismos de captura de cambios (CDC), responsable de implementar, configurar, probar y estabilizar flujos de replicación de datos desde Oracle hacia Apache Kafka y PostgreSQL.El profesional participará en la implementación de una arquitectura de integración basada en Oracle, LogMiner, Debezium, Kafka Connect, Apache Kafka y JDBC Sink, asegurando la integridad, continuidad y trazabilidad de los datos durante su procesamiento y transferencia.Se valorará la experiencia con herramientas CDC como Debezium, Oracle GoldenGate, IBM IIDR, Qlik Replicate, AWS DMS u otras tecnologías equivalentes.\nResponsabilidades y atribucionesImplementar y configurar flujos de integración y replicación de datos mediante tecnologías CDC.Participar en la configuración de Apache Kafka, incluyendo topics, particiones, offsets, replication factor y políticas de retención.Configurar y validar los mecanismos de integración entre Oracle, Kafka y PostgreSQL.Implementar y configurar conectores de captura y escritura de datos, utilizando Kafka Connect, Debezium y JDBC Sink, según la arquitectura definida.Ejecutar pruebas de integración para validar operaciones INSERT, UPDATE y DELETE.Realizar pruebas de integridad, consistencia y reconciliación de datos entre origen y destino.Diagnosticar problemas de integración, retrasos en la captura de datos, errores de conectividad y procesamiento.Participar en pruebas de rendimiento, recuperación y continuidad operativa.Coordinar con los equipos de DBA, Infraestructura, Redes y Seguridad para la implementación de la solución.Elaborar documentación técnica, procedimientos de recuperación y manuales de operación.Realizar transferencia de conocimiento al equipo responsable del soporte y operación.\nRequisitos y calificacionesTecnología / conocimientoApache Kafka - IntermedioHerramientas CDC - Intermedio\nSQL - IntermedioApache Spark - Intermedio, sujeto a validación de necesidadLinux - IntermedioOracle - Experiencia en consultas, transacciones y validación de datosIntegración de datos - Experiencia en proyectos productivosConocimientos deseablesDebezium y Debezium Oracle Connector.Kafka Connect: workers, connectors y tasks.PostgreSQL: integración y validación de datos.Oracle LogMiner y manejo de REDO / Archived REDO.Java / JVM.Alta disponibilidad (HA), recuperación y continuidad de procesos.Monitoreo de lag, latencia, throughput y performance.Manejo de datos LOB: CLOB, BLOB y NCLOB.Automatización con Bash o Python.Redes y conectividad: DNS, puertos y NTP.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-13T17:44:03+00:00",
-   "ultima_vez": "2026-11-24T20:39:39+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12872948",
    "fonte": "Gupy",
    "titulo": "Data Scientist (Statistical Modeling & Analytics)",
@@ -3752,139 +3732,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-11T17:53:31+00:00",
    "ultima_vez": "2026-11-25T19:56:34+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12868715",
-   "fonte": "Gupy",
-   "titulo": "Analista de TI – Dados",
-   "empresa": "ESAB",
-   "local": "Contagem, Minas Gerais",
-   "uf": "MG",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-10",
-   "link": "https://esab.gupy.io/job/eyJqb2JJZCI6MTI4Njg3MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Aqui, cada talento é valorizado. Você terá a oportunidade de aprender, crescer e enfrentar desafios, contribuindo com projetos que transformam a indústria.Buscamos pessoas proativas, colaborativas e com vontade de se desenvolver. Se você quer ser protagonista da sua carreira em um ambiente dinâmico e reconhecedor, aqui é o seu lugar.#VemPraESAB 💛Responsabilidades e atribuiçõesCriar, atualizar e manter dados mestres de serviços, fornecedores, clientes, produtos e materiais de reposição operacional no ERP SAP.Identificar e tratar não conformidades relacionadas aos dados e processos, realizando análises de causa-raiz, correções e desenvolvendo soluções para melhoria contínua.Atuar como usuário-chave na gestão dos processos integrados de criação e manutenção de dados mestres de produtos manufaturados.Preparar, analisar, validar e migrar dados necessários à implantação do sistema ERP SAP em nível regional (SAM).Estruturar e aprimorar o processo de gerenciamento de demandas, incluindo implementação, configuração e administração de sistemas de tickets.Requisitos e qualificações\nFormação superior em Ciência de Dados, Ciência da Computação, Engenharia, Sistemas de Informação ou áreas correlatas.Experiência sólida e comprovada na gestão de domínios de dados mestres, envolvendo clientes, fornecedores, materiais ou produtos.Conhecimentos sólidos em Governança, Qualidade de Dados e SQL.Requisitos Desejáveis:Experiência com gestão de dados mestres (MDM) em sistemas ERP, como SAP ECC/S4, SAP Business One, Protheus ou TOTVS.Vivência em ambientes auditados por SOX.Conhecimento em ferramentas de gestão de dados, preferencialmente SAP MDG.Participação em projetos de implementação de ERP, transformação digital e automação de processos.Inglês e espanhol em nível intermediário, com capacidade de leitura, interpretação e compreensão de documentos técnicos e conteúdos profissionais.Informações adicionais✨ Nossos benefícios:🎯 PLR🍽️ Restaurante interno ou vale-refeição (de acordo com a unidade)🏥 Plano de saúde e odontológico📱 Telemedicina 24h🏋️ Wellhub (Gympass)💊 Subsídio para medicamentos🚌 Vale-transporte🛡️ Seguro de vida e auxílio-funeral👶 Auxílio-creche para mães💼 Previdência privada🤝 Clube de benefícios e descontos SESI🔥 Desconto exclusivo em produtos ESAB",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-24T20:39:39+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12857155",
-   "fonte": "Gupy",
-   "titulo": "ANALISTA DADOS",
-   "empresa": "Bernoulli Educação",
-   "local": "Belo Horizonte, Minas Gerais",
-   "uf": "MG",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-10",
-   "link": "https://bernoullieducacao.gupy.io/job/eyJqb2JJZCI6MTI4NTcxNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Se o olho brilha, vem ser Bernoulli Somos feitos de pessoas que acreditam no poder transformador da educação. Gente criativa, determinada e que gosta de aprender. Profissionais que enxergam os desafios como oportunidades para inovar, gerar ideias, soluções e impulsionar o conhecimento. Tudo isso em um ambiente onde as diferenças se encontram, dialogam e trabalham em equipe. Um ambiente acolhedor, plural e dinâmico, onde as pessoas são motivadas a se desenvolver para evoluir, prosperar e alcançar seus objetivos. Se seu olho brilha para novos desafios e você quer fazer parte de uma cultura em transformação, em uma empresa que não para de crescer, venha ser Bernoulli! Venha revolucionar a educação junto com a gente!Responsabilidades e atribuições\nOrganizar bases de dados de avaliações internas e externas;Integrar informações de diferentes fontes para possibilitar consolidações e comparações;Realizar estudos comparativos sobre o desempenho das escolas parceiras;Elaborar e automatizar relatórios para apoiar as devolutivas da área de Relacionamento com o Mercado (RM);Criar relatórios claros e confiáveis sobre o engajamento e o desempenho das escolas;Desenvolver painéis de acompanhamento de resultados, engajamento e uso das soluções avaliativas;Identificar informações relevantes e tendências que apoiem analistas, consultores e coordenação;Contribuir para o estudo e o aprimoramento de metodologias, incluindo a Teoria de Resposta ao Item (TRI);Propor melhorias em processos, ferramentas e estratégias para qualificar as análises e as devolutivas;Facilidade para transformar dados em resultados claros e úteis;Interesse em avaliações, indicadores e melhoria de processos;Disposição para trabalhar em parceria com diferentes áreas.\nRequisitos e qualificaçõesEnsino superior completo ou em andamento em Estatística, Matemática, Ciência de Dados, Administração, Economia, Sistemas de Informação ou áreas correlatas;Conhecimento em organização, tratamento e análise de dados;Domínio de planilhas eletrônicas, incluindo fórmulas, tabelas dinâmicas e recursos de análise;Experiência ou familiaridade com criação de relatórios e painéis de acompanhamento;Capacidade de integrar informações de diferentes fontes e verificar a consistência dos dados;Conhecimento em payton e IA.\nInformações adicionais🩺 Plano de saúde🦷 Plano odontológico💙 Seguro de vida🍴 Vale-alimentação e refeição no mesmo cartão☕️ Café da manhã ou lanche da tarde nas unidades físicas🚍 Vale-transporte🏋️‍♂️ Total Pass e Wellhub (acesso a academias e serviços de bem-estar)🎂 Day off no aniversário📖 Universidade Corporativa🤰🏽 Programa de acompanhamento a pessoas gestantes☎️ Programa de orientação psicológica, jurídica, financeira e social👰 Presente de casamento🍴 Duo Gourmet🛍️ Clube de Vantagens Bernoulli: acesso a uma rede de parcerias com descontos em cursos de graduação e pós-graduação, conta de energia, idiomas e muito mais para você e sua família🍼🏡 Mães em regime híbrido têm 100% home office do 6º mês de gravidez até 1 ano da criança👨‍👶🏡 Pais em regime híbrido têm 100% home office do nascimento até 6 meses da criançaProteção de dados muda tudoDurante o processo de seleção de candidatos para o preenchimento das nossas posições de trabalho, utilizaremos seus dados pessoais cadastrados na plataforma Gupy.Todas essas informações coletadas serão tratadas de acordo com rigorosos padrões de segurança da informação e em total respeito às leis de privacidade aplicáveis, entre elas a Lei Geral de Proteção de Dados Pessoais (LGPD) nº 13.709/18, bem como os termos de nossa política de privacidade, disponível no endereço:https://www.bernoulli.com.br/bernoulli-educacao/info/pol%C3%ADtica-de-privacidade/Caso não seja admitido na vaga para a qual se candidatou, seus dados pessoais permanecem em nossos bancos de dados, seguindo os mesmos parâmetros acima destacados, a fim de que possam ser considerados no caso de oportunidades futuras.Se desejar seguir em nosso processo de seleção, você declara estar ciente e de acordo para realização de sua candidatura nessas condições.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-24T20:39:39+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12777360",
-   "fonte": "Gupy",
-   "titulo": "CAS | Analista de Dados, Automação e Inteligência Artificial (IA) | Risco de Crédito",
-   "empresa": "Sicredi",
-   "local": "Porto Alegre, Rio Grande do Sul",
-   "uf": "RS",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-10",
-   "link": "https://sicredi.gupy.io/job/eyJqb2JJZCI6MTI3NzczNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Estamos buscando uma\npessoa para transformar a forma como utilizamos dados, automação e inteligência\nartificial na gestão de risco de crédito do Sicredi.\nVocê fará parte de um\ntime que está evoluindo seus processos e soluções analíticas, com autonomia\npara propor, desenvolver e implementar melhorias que impactam diretamente a\ntomada de decisão e a experiência das cooperativas.\nÉ uma oportunidade\npara quem gosta de tecnologia, inovação e desafios, com espaço para\nprotagonismo, desenvolvimento e interação com diferentes áreas e lideranças.\nResponsabilidades e atribuições\nDesenvolver\nsoluções de automação, análise de dados e IA, aumentando a eficiência e a\nqualidade das entregasCriar e\nevoluir dashboards, relatórios, apresentações e processos automatizados.Estruturar e integrar dados para análises, indicadores e aplicações de inteligência artificial.Participar da sustentação e evolução de agentes de IA e produtos analíticos.Identificar oportunidades, propor soluções e conduzir iniciativas, interagindo com áreas técnicas, gestores e cooperativas.Apoiar a organização de demandas, priorização de entregas e evolução contínua das soluções.Requisitos e qualificações\nFormação\nsuperior em Engenharia, Tecnologia da Informação, Ciência de Dados,\nEstatística, Matemática ou áreas correlatas.Experiência\nprática com análise de dados, programação e automações, utilizando ferramentas\ncomo SQL, Python e Power BI.Familiaridade\ncom inteligência artificial generativa e aplicações de IA em processos de\nnegócio.Autonomia, capacidade de resolver problemas, organização e boa\ncomunicaçãoDiferenciais\nExperiência\ncom gestão de produtos (Product Owner), projetos, metodologias ágeis ou gestão\nda mudança.Conhecimento\nde Power Automate, Databricks, agentes de IA, LLMs e outras ferramentas de\nautomação.Experiência\ncom comunicação executiva, relacionamento com stakeholders e condução de\niniciativas.Conhecimento\ndo mercado financeiro, crédito ou gestão de riscos.Informações adicionaisNo Sicredi você vai ter:14º e 15º salários fixos;Participações nos Resultados (conforme a senioridade);Plano de Saúde e Odontológico sem coparticipação,Programas de bem-estar com Wellhub (antiga Gympass), Nutrição, Psicologia, Laboral, Massagem, Grupo de corrida e academia local;Vale Alimentação e Vale Refeição – com flexibilidade de % nos cartões VA/VR, sem coparticipação;Licença maternidade e paternidade estendida;Auxílio creche ou babá para crianças até 6 anos e 11 meses;Auxílio para filhos com deficiência, sem limite de idade;Seguro de vida,Previdência Privada até 8% do salário;Plataforma de Treinamentos – Sicredi Aprende, com diversos cursos;Carga horária de 40h semanais – Utilizando sistema de banco de horas;Auxílio Teletrabalho (exceto para posições com atuação 100% presenciais).",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-24T20:39:39+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12868911",
-   "fonte": "Gupy",
-   "titulo": "Analista de Power BI",
-   "empresa": "Grupo SERENG",
-   "local": "Nova Lima, Minas Gerais",
-   "uf": "MG",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-10",
-   "link": "https://gruposereng.gupy.io/job/eyJqb2JJZCI6MTI4Njg5MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "GRUPO SERENG - empresa de engenharia especializada em projetos, consultoria, gerenciamento, apoio técnico e gestão de ativos (manutenção), atuando nos mais diversos segmentos industriais! Responsabilidades e atribuições\nDesenvolver, implementar e manter dashboards e relatórios gerenciais utilizando Power BI.Realizar extração, tratamento, transformação e análise de dados provenientes de diferentes fontes.Desenvolver consultas e modelagem de dados utilizando Power Query e linguagem DAX.Criar indicadores de desempenho (KPIs) para acompanhamento dos resultados operacionais, financeiros e administrativos.Automatizar relatórios e processos de consolidação de informações.Integrar bases de dados provenientes de Excel, SQL, ERP e outros sistemas corporativos.Desenvolver relatórios estratégicos para subsidiar a tomada de decisão da gestão.Prestar suporte aos usuários na utilização das ferramentas de Business Intelligenc.\nRequisitos e qualificaçõesREQUISITOS NECESSÁRIOS\nFormação: \nSuperior completo ou em andamento em Análise e Desenvolvimento de Sistemas, Ciência da Computação, Sistemas de Informação, Engenharia de Dados, Estatística, Administração ou áreas correlatas\nExperiência: projetos industriais mineração e siderurgiaREQUISITOS DESEJÁVEISConhecimento avançado em Power BI.Domínio de Power Query e linguagem DAX.Conhecimento avançado em Excel.Conhecimento em modelagem e relacionamento de dados.Conhecimento em SQL será considerado diferencial.Capacidade analítica e facilidade para interpretar indicadores e transformar dados em informações gerenciais.\nInformações adicionaisPlano de Saúde;Seguro de vida;Refeição;Transporte;Convênio com Wellhub (GYMPASS);Suporte Saúde Psicossocial.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-24T20:39:39+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12865392",
-   "fonte": "Gupy",
-   "titulo": "Analista de Power BI",
-   "empresa": "Grupo Breitkopf",
-   "local": "Blumenau, Santa Catarina",
-   "uf": "SC",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-10",
-   "link": "https://grupobreitkopf.gupy.io/job/eyJqb2JJZCI6MTI4NjUzOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Curte dados, indicadores e dashboards bem construídos? 📊Então vem com a gente! Estamos com uma nova oportunidade para Analista de Power BI e buscamos alguém que goste de transformar números em soluções.Responsabilidades e atribuiçõesLevantar requisitos junto às áreas de negócio.Desenvolver dashboards e relatórios interativos no Power BI.Criar e otimizar medidas utilizando DAX.Realizar tratamento e transformação de dados com Power Query.Elaborar consultas SQL para extração de dados.Desenvolver e manter modelos de dados (Star Schema).Publicar relatórios no Power BI Service.Configurar atualização automática de dados e gateways.Implementar políticas de segurança (Row-Level Security).Monitorar performance e propor melhorias contínuas.Requisitos e qualificaçõesExperiência com Power BI Desktop e Power BI Service.Conhecimento em DAX.Experiência com Power Query (linguagem M).Conhecimento em SQL.Experiência com modelagem de dados.Noções de ETL e Data Warehouse.Conhecimento em boas práticas de visualização de dados.Atuação 100% Presencial em Blumenau, Santa Catarina.Informações adicionais\n🍽️ Vale Alimentação ou Refeição;\n🎯 Prêmio Assiduidade;\n🩺 Telemedicina;\n🎓 Auxílio Educação;\n🚌 Vale Transporte;\n🏥 Convênio Unimed;\n🦷 Convênio Odontológico Uniodonto;\n📚 Convênio com Universidades;\n🤝 Convênio Sesc;\n💼 Academia de Educação Fenabrave",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-24T20:39:39+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12599447",
-   "fonte": "Gupy",
-   "titulo": "Especialista de Dados I | Santa Rita - PB",
-   "empresa": "Alpargatas",
-   "local": "Santa Rita, Paraíba",
-   "uf": "PB",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-10",
-   "link": "https://alpargatas.gupy.io/job/eyJqb2JJZCI6MTI1OTk0NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Você é daquelas pessoas que gosta de jogar junto, ficar por dentro das inovações, solucionar problemas e aprender fazendo?Na Alpargatas, com responsabilidade socioambiental e visão de futuro, levamos soluções únicas a uma escala global. Por isso, buscamos pessoas que encaram os desafios de uma forma simples, leve e direto ao ponto. Promovemos um ambiente de muita colaboração e que tenha como premissa o respeito entre todas as pessoas. Diversidade, Equidade e Inclusão aqui na Alpa é inegociável. Nós respeitamos e valorizamos as diferenças, por isso, independente de idade, identidade de gênero, raça, etnia, orientação sexual, origem nacional ou deficiência, convidamos você a fazer parte da nossa jornada. Se você se identifica com nosso jeito de ser e tem garra pra fazer acontecer todos os dias junto com a gente, vem fazer parte do nosso time de Tecnologia Industrial!Responsabilidades e atribuiçõesLiderar a definição de soluções técnicas e identificar oportunidades de produtos de dados, alinhando prioridades com as áreas de negócio, tecnologia e demais stakeholders.Traduzir problemas e necessidades de negócio em soluções analíticas de ponta a ponta, abrangendo entendimento do contexto, preparação dos dados, validação, implantação e acompanhamento dos resultados.Projetar, desenvolver, sustentar e evoluir pipelines de ingestão, transformação e disponibilização de dados, integrando fontes internas e externas por meio de tecnologias de nuvem e ferramentas de ETL/ELT.Definir e aplicar arquiteturas, modelos e padrões de dados escaláveis, incluindo data lake, data warehouse, bancos SQL/NoSQL e camadas de virtualização e consumo.Assegurar a qualidade, integridade, rastreabilidade, disponibilidade e segurança dos dados, em conformidade com as diretrizes corporativas de segurança da informação e LGPD.Desenvolver e disponibilizar análises, indicadores, relatórios e dashboards, conectando KPIs por meio de storytelling e recomendações acionáveis para a tomada de decisão.Atuar tecnicamente em projetos de alta complexidade, avaliando riscos, desempenho, escalabilidade e adequação das abordagens, além de solucionar problemas críticos dos ambientes de dados.Estabelecer metodologias, boas práticas, padrões e guard rails para o ciclo de vida dos dados, promovendo reutilização, documentação e redução de duplicidades.Orientar tecnicamente profissionais e usuários, disseminando conhecimento, habilitando o uso das soluções e promovendo aprendizado contínuo e autonomia analítica.Contribuir com lideranças, equipes multidisciplinares e fornecedores na estratégia de dados, comunicando conceitos técnicos a públicos diversos e influenciando decisões com base em evidências.Incluir o descritivo da vaga, com informações essenciais da responsabilidade e desafios da posição. Lembre-se de fazer a descrição através de bullet points, dessa forma.Requisitos e qualificaçõesFormação\nSuperior Completo em Engenharia, Ciência da\nComputação, Sistemas de Informação, Matemática, Estatística, Economia ou áreas.\nDesejável pós-graduação, MBA ou mestrado em Dados, Analytics, Big Data,\nEngenharia de Dados ou áreas afins; certificações em plataformas de dados e\nnuvem são diferenciais. \nIdiomas\nInglês intermediário ou avançado, conforme\nnecessidade de interação e documentação técnica. \nExperiência\nExperiência consolidada em dados,\npreferencialmente em ambientes corporativos e/ou industriais, com atuação em\nprojetos complexos de engenharia, arquitetura, analytics e produtos de dados.\nConhecimentos Técnicos\nSQL e Python; ETL/ELT; modelagem de dados;\ndata lake e data warehouse; bancos SQL e NoSQL; plataformas cloud; big data e\nprocessamento distribuído; Power BI, Grafana ou ferramentas equivalentes;\nestatística e machine learning; segurança da informação e LGPD. Diferencial:\nSAP, WMS, Databricks, Spark, automação industrial, OPC UA e MQTT.\nCompetências\nVisão sistêmica e de negócio; liderança\ntécnica e influência; comunicação e storytelling; colaboração; pensamento\nanalítico; resolução de problemas complexos; orientação a valor, qualidade e\nmelhoria contínua; capacidade de aprendizagem e adaptação.Conhecimento de Industrial e chão de\nfábrica serão considerados um diferencial.Disponibilidade para trabalhar presencialmente em nossa planta de Santa Rita - PB\nInformações adicionaisBenefíciosAqui na Alpa, nos preocupamos com a saúde e o bem-estar das nossas pessoas e, por isso, esperamos que você tenha tudo o que precisa para ter uma experiência incrível junto com a gente. Confira os nossos benefícios:Plano de SaúdeRestaurante na FábricaVale Transporte ou Fretado Plano Odontológico (Odontosystem)Convênio Farmácia (Goodcard)Seguro de VidaPrevidência PrivadaDesconto em Produtos HavaianasWellhubAuxilio FuneralKit BebêIncentivo aos EstudosEmpréstimo ConsignadoParticipação nos ResultadosDay Off de Aniversário",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-10T17:49:44+00:00",
-   "ultima_vez": "2026-11-24T20:39:39+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12863407",
-   "fonte": "Gupy",
-   "titulo": "Consultor(a) SAP Analytics Cloud BI/Planning - Júnior/Pleno",
-   "empresa": "SolvePlan",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "PJ",
-   "publicada_em": "2026-11-10",
-   "link": "https://solveplan.gupy.io/job/eyJqb2JJZCI6MTI4NjM0MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "A Solveplan é a principal consultoria SAP da América Latina especializada em Planejamento Orçamentário, Consolidação Societária e Analytics, com foco nas soluções SAP Analytics Cloud, SAP Business Data Cloud e Group Reporting. Somos reconhecidos pelos clientes como uma consultoria de nicho altamente especializada, que entrega valor estratégico.Sobre a posiçãoBuscamos um(a) consultor(a) para atuar em projetos de consolidação societária com SAP Analytics Cloud (SAC). A pessoa vai trabalhar diretamente com clientes, do levantamento de requisitos até a entrega de modelos de consolidação, relatórios gerenciais e soluções analíticas.\nResponsabilidades e atribuições\nResponsabilidadesDesenvolver dashboards e stories analíticos no SAC.Construir modelos de planejamento financeiro, como Budget, Forecast e Rolling Forecast.Criar e manter Data Actions e Multi Actions.Estruturar modelos de alocação e rateio.Levantar requisitos com as áreas de negócio e traduzi-los em soluções técnicas.Requisitos e qualificações\nRequisitos obrigatórios\nFormação superior completa em Ciência da Computação, Sistemas de Informação, Engenharia, Administração, Economia ou áreas afins.Experiência prática com SAP Analytics Cloud, nos módulos de Planning e Stories.Conhecimento em SQL.Vivência com modelos de planejamento financeiro.Experiência com atendimento direto ao cliente e levantamento de requisitos.\nCompetências comportamentaisComunicação clara.Visão analítica e raciocínio lógico.Autonomia e organização para trabalho remoto.Postura consultiva e foco em entrega.Colaboração em equipe.\nInformações adicionais100% Remoto",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-10T17:49:44+00:00",
-   "ultima_vez": "2026-11-24T20:39:39+00:00",
    "ativa": false
   }
  ]

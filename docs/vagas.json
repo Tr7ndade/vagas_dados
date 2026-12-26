@@ -1,10 +1,10 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-25T17:13:52+00:00",
+  "atualizado_em": "2026-12-26T16:23:44+00:00",
   "fontes": {
    "gupy": {
     "ok": true,
-    "brutas": 551,
+    "brutas": 545,
     "erros": 0
    },
    "greenhouse": {
@@ -18,14 +18,14 @@
     "empresas_com_erro": []
    }
   },
-  "brutas": 1471,
-  "aceitas_hoje": 52,
+  "brutas": 1465,
+  "aceitas_hoje": 46,
   "novas_hoje": 0,
   "descartes": {
-   "nível acima de júnior": 99,
+   "nível acima de júnior": 91,
    "não é de dados": 906,
    "nível estagio desativado": 10,
-   "antiga": 404
+   "antiga": 412
   }
  },
  "vagas": [
@@ -45,7 +45,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-24T17:16:03+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -64,7 +64,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-24T17:16:03+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -83,7 +83,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-24T17:16:03+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -102,7 +102,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-24T17:16:03+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -121,7 +121,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-24T17:16:03+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -140,7 +140,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -159,7 +159,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -178,7 +178,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -197,7 +197,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -216,7 +216,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-23T17:15:55+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -235,7 +235,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-22T17:33:12+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -254,7 +254,7 @@
    "nivel": "junior",
    "motivo_nivel": "pede só 1 ano(s) de experiência",
    "primeira_vez": "2026-12-22T17:33:12+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -274,7 +274,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-21T19:49:13+00:00",
    "ultima_vez": "2026-12-25T17:13:52+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13057609",
@@ -292,7 +292,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -311,7 +311,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -330,7 +330,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -349,7 +349,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -368,7 +368,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -387,7 +387,7 @@
    "nivel": "trainee",
    "motivo_nivel": "título/contrato de trainee ou aprendiz",
    "primeira_vez": "2026-12-19T15:28:30+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -425,7 +425,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -444,7 +444,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -463,7 +463,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -482,7 +482,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -520,7 +520,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -539,7 +539,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -558,7 +558,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -577,7 +577,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-18T16:14:34+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -596,7 +596,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-17T16:33:09+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -653,7 +653,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -672,7 +672,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -691,7 +691,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -710,7 +710,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T19:55:12+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -748,7 +748,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -767,7 +767,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -786,7 +786,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -805,7 +805,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -824,7 +824,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -843,7 +843,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -862,7 +862,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -881,7 +881,7 @@
    "nivel": "junior",
    "motivo_nivel": "título diz júnior",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -900,7 +900,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -919,7 +919,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -938,7 +938,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-16T04:44:52+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -995,7 +995,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -1052,7 +1052,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -1071,7 +1071,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -1090,7 +1090,7 @@
    "nivel": "nao_informado",
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-15T07:39:42+00:00",
-   "ultima_vez": "2026-12-25T17:13:52+00:00",
+   "ultima_vez": "2026-12-26T16:23:44+00:00",
    "ativa": true
   },
   {
@@ -1148,7 +1148,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
    "ultima_vez": "2026-12-25T17:13:52+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12994702",
@@ -1167,7 +1167,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
    "ultima_vez": "2026-12-25T17:13:52+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12866231",
@@ -1186,7 +1186,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
    "ultima_vez": "2026-12-25T17:13:52+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13022928",
@@ -1205,7 +1205,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
    "ultima_vez": "2026-12-25T17:13:52+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:13015411",
@@ -1243,7 +1243,7 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-12-12T03:22:24+00:00",
    "ultima_vez": "2026-12-25T17:13:52+00:00",
-   "ativa": true
+   "ativa": false
   },
   {
    "id": "gupy:12863804",
@@ -2747,25 +2747,6 @@
    "ativa": false
   },
   {
-   "id": "gupy:12867693",
-   "fonte": "Gupy",
-   "titulo": "Especialista em Ciência de Dados I",
-   "empresa": "PagBank",
-   "local": "São Paulo, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-11",
-   "link": "https://pagseguro.gupy.io/job/eyJqb2JJZCI6MTI4Njc2OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Quando você pensa em carreira, o que vem à sua mente? Propósito? Colaboração? Ser protagonista para fazer a diferença? No PagBank temos tudo isso e muito mais. 💛Estamos em busca de pessoas que vistam a camisa com orgulho. Gente com vontade de facilitar a vida financeira das pessoas e impulsionar negócios!Tá a fim de uma carreira que rende mais? Confira essa oportunidade e #VemProPags!Responsabilidades e atribuiçõesDesenvolver modelos para otimização de processos de banking ou adquirência.Analisar grandes volumes de dados transacionais para identificar padrões, tendências e oportunidades de melhoria nos processos.Implementar algoritmos de segmentação de clientes e predição de comportamento para aumentar a eficiência e a personalização dos serviços oferecidos.Trabalhar em estreita colaboração com equipes de engenharia, produto e negócios para definir e implementar soluções de dados que atendam às necessidades do cliente e da empresa.Fornecer insights complexos de maneira clara e eficaz para stakeholders não técnicos, ajudando na tomada de decisões estratégicas.Mentorar e fornecer orientação técnica para membros da equipe de ciência de dados com menor senioridade.Requisitos e qualificaçõesSuperior completo em Ciências da Computação, Engenharia, Matemática, Estatística ou áreas relacionadas.Experiência com análise de grandes volumes de dados para a geração de insights para times de negócio.Experiência com ferramentas de análise de dados e programação como SQL, Python, R ou bibliotecas de machine learning (TensorFlow, PyTorch, Scikit-Learn, etc.).Habilidade para resolver problemas complexos de maneira criativa e inovadora.Conhecimento de processos de versionamento de código (Git, Github).Habilidade para traduzir dúvidas e necessidades dos times de negócios em requisitos para as análises.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-24T20:39:39+00:00",
-   "ultima_vez": "2026-11-25T19:56:34+00:00",
-   "ativa": false
-  },
-  {
    "id": "gupy:12930910",
    "fonte": "Gupy",
    "titulo": "Cientista de Dados",
@@ -2820,25 +2801,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-23T22:02:35+00:00",
    "ultima_vez": "2026-12-03T12:36:00+00:00",
-   "ativa": false
-  },
-  {
-   "id": "lever:ciandt:e7de1475-a9a0-4cb1-86d0-6bf3bf0914a7",
-   "fonte": "Lever",
-   "titulo": "[Job-32776] Master Geospatial Data Scientist, Brazil",
-   "empresa": "CI&T",
-   "local": "Brazil",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "",
-   "publicada_em": "2026-11-19",
-   "link": "https://jobs.lever.co/ciandt/e7de1475-a9a0-4cb1-86d0-6bf3bf0914a7",
-   "descricao": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nWe're looking for a Senior Data Scientist who combines strong analytical and technical expertise with experience in geospatial data. The ideal candidate is comfortable working independently, leveraging GCP technologies, and delivering impactful insights and models that drive business outcomes.\nRequired qualifications\n* Proven experience as a Data Scientist working on complex analytical and machine learning projects.\n* Strong experience with geospatial analytics and location-based datasets.\n* Hands-on experience with Google Cloud Platform (GCP).\n* Advanced programming skills in Python and R.\n* Strong experience querying and analyzing large datasets using BigQuery.\n* Solid understanding of statistics, predictive modeling, and machine learning techniques.\n* Experience translating business problems into actionable data science solutions.\n* Strong communication and stakeholder management skills.\n* Dataform.\n* Carto.\n* Advanced or Fluent english level.\nNice to have\n* Experience with GIS tools and spatial analysis frameworks.\n* Knowledge of MLOps and model deployment practices.\n* Experience working with cloud-native data science environments.\n* Familiarity with data visualization and dashboarding tools.\n",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-23T22:02:35+00:00",
-   "ultima_vez": "2026-11-25T19:56:34+00:00",
    "ativa": false
   },
   {
@@ -3580,158 +3542,6 @@
    "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
    "primeira_vez": "2026-11-12T18:19:26+00:00",
    "ultima_vez": "2026-11-26T19:36:56+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12874827",
-   "fonte": "Gupy",
-   "titulo": "BANCO DE DADOS - ANALISTA FROTA",
-   "empresa": "Unidas",
-   "local": "Sertãozinho, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-11",
-   "link": "https://unidas.gupy.io/job/eyJqb2JJZCI6MTI4NzQ4MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Responsável por acompanhar, controlar e analisar as atividades relacionadas à gestão da frota de veículos pesados, garantindo a disponibilidade operacional, controle de custos, manutenção preventiva e corretiva, cumprimento das normas de segurança e eficiência dos processos.\nResponsabilidades e atribuições\nRealizar a gestão administrativa da frota de veículos pesados da operação.\nControlar inspeções obrigatórias.\nAcompanhar contratos de locação, manutenção, rastreamento, abastecimento e demais fornecedores da área.\nControlar orçamento, custos operacionais e despesas relacionadas à frota.\nRealizar abertura, acompanhamento e encerramento de requisições e ordens de serviço.\nElaborar relatórios gerenciais e apresentações para liderança.\nDesenvolver e atualizar dashboards e controles em Power BI e Excel.\nMonitorar indicadores de desempenho da frota, propondo ações para melhoria dos resultados.\nConsolidar informações operacionais para análises gerenciais e suporte à tomada de decisão.\nAcompanhar o processo de aquisição, mobilização, transferência e desmobilização de veículos.\nGarantir a atualização cadastral dos veículos e equipamentos nos sistemas corporativos.\nApoiar gestores e operações com informações e controles relacionados à frota.\nAtuar na interface com áreas como Operação, Suprimentos, Financeiro, Manutenção e Recursos Humanos.\nRequisitos e qualificaçõesEnsino superior completo em Administração, Logística, Processos Gerenciais, Engenharia de Produção ou áreas correlatas.\nConhecimento intermediário ou avançado em Excel e Power BI.\nExperiência com controles administrativos, análise de dados e indicadores.\nConhecimento em gestão de frotas e processos administrativos.\nDesejável experiência com sistemas de gestão de frota, telemetria e ERP.\nInformações adicionaisOrganização e planejamento.\nPerfil analítico.\nGestão de indicadores.\nComunicação interpessoal.\nAtenção aos detalhes.\nProatividade.\nCapacidade de trabalhar com múltiplas demandas e prazos.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-12T18:19:26+00:00",
-   "ultima_vez": "2026-11-25T19:56:34+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12863707",
-   "fonte": "Gupy",
-   "titulo": "ANALISTA CONTABIL JR - MASTER DATA",
-   "empresa": "Arteris Administrativo",
-   "local": "Ribeirão Preto, São Paulo",
-   "uf": "SP",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-11",
-   "link": "https://arterisadministrativo.gupy.io/job/eyJqb2JJZCI6MTI4NjM3MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Quem somos? Somos Vida em Movimento. Pelas nossas estradas\npassam muito além de veículos, aqui conectamos pessoas e dinamizamos o\ntransporte de cargas entre alguns dos mais importantes eixos econômicos do\nPaís.\nResponsabilidades e atribuições\nComo ANALISTA CONTABIL JR – MASTER DATA você será\nresponsável por: \n· Planejar, validar e realizar as atividades\ncompetentes a equipe de Master Data, abrangendo os cadastros, conferência de\ndocumentação e dados, visando assegurar a correta apresentação dos cadastros,\ndentro dos prazos e das normas e procedimentos estabelecidos pela companhia e\nlegislação vigente.\n· Elaborar, acompanhar e analisar os KPIs da\nequipe.\n· Participar ativamente dos projetos de melhoria\ncontínua, identificando oportunidades de melhorias, seja em termos de\nqualidade, mitigação de riscos, eficiência e/ou redução de custo.\n· Manter-se atualizado com a legislação contábil e\ntributária.\n· Atender as demandas das auditorias interna e\nexterna, prestando todos os esclarecimentos necessários dos processos sob sua\natuação.\n· ontribuir com um ambiente diverso e inclusivo,\nviabilizando o respeito e bom relacionamento entre os colaboradores e equipes.\nFornecer suporte e informações à Controladoria e\nClientes Internos. \nRequisitos e qualificações\nÉ importante para nós que você tenha:\n• Ensino superior cursando Ciências Contábeis\n• Conhecimento em nível intermediário do Pacote office \n• Conhecimento em nível básico em SAP. \nSerá um diferencial se você possuir: \n• Visão de Processos\nInformações adicionaisO que oferecemos: Programa de Participação de Resultado (PPR); Assistência Médica;Plano Odontológico;Telemedicina;Programa Cuidando de Perto;Programa Saúde Emocional; Plataforma de Bem-Estar;Programa Arteris Baby;Programa de D&I: Retificação de nome em documentação oficial para pessoas trans e não binárias;Vale Refeição ou Alimentação; Vale Farmácia;Vale Transporte; ArterisPrev (Previdência Complementar); Empréstimo Consignado;Auxílio Creche (mulheres com filhos até completar 6 anos de idade ou homens com a guarda total por decisão judicial); Seguro de Vida; Day off (folga) no dia do aniversário; Licença maternidade de 6 meses e paternidade 20 dias;Horário Flexível (apenas área administrativa); Home Office 1 dia na semana (apenas área administrativa); UAD - Universidade Arteris de Desenvolvimento.",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-12T18:19:26+00:00",
-   "ultima_vez": "2026-11-25T19:56:34+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12847233",
-   "fonte": "Gupy",
-   "titulo": "Analista Power Platform (Power Apps, Power Automate e Power BI)",
-   "empresa": "BIP Brasil",
-   "local": "Rio de Janeiro, Rio de Janeiro",
-   "uf": "RJ",
-   "brasil": true,
-   "modalidade": "hibrido",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-11",
-   "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI4NDcyMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Buscamos profissional para atuar junto ao nosso cliente com atuação na área de O&G uma pessoa com experiência e atuação no levantamento de requisitos, desenvolvimento, manutenção e evolução de soluções utilizando Power Apps, Power Automate, Power BI e Microsoft Fabric, realizando automações de processos, criação de aplicações e dashboards, documentação técnica e funcional, versionamento e publicação das entregas, suporte aos usuários, correção de incidentes, implementação de melhorias contínuas e utilização de recursos de IA Generativa para aumento da eficiência operacional.\nResponsabilidades e atribuições\nRequisitos:Vivência no desenvolvimento de sistemas de IA ponta a ponta, incluindo ingestão de dados, feature engineering e deploy.Experiência com SharePoint Online e Dataverse.Experiência na governança da Power Platform e ambientes Microsoft 365.Vivência em projetos de transformação digital e automação de processos.Perfil analítico, organizado e orientado à solução de problemas.Boa comunicação e facilidade para interação com áreas de negócio.Proatividade, autonomia e senso de responsabilidade.Capacidade de atuar em equipes multidisciplinares e ambientes dinâmicos.Foco na qualidade das entregas e melhoria contínua.Requisitos e qualificaçõesFormação:Formação superior completa. Todos os cursos são bem vindos!Conhecimentos necessários:Experiência comprovada \nem desenvolvimento de soluções utilizando Microsoft Power Platform;Power Apps.Power Automate.Power BI.Microsoft Fabric.Automação de processos.Metodologias Ágeis (Scrum e Kanban).Ferramentas de IA Generativa.Domínio de Python e bibliotecas/frameworks.HERE TO DAREInformações adicionaisCONHEÇA NOSSOS BENEFÍCIOSAssistência Médica;Assistência Odontológica;Seguro de vida;Vale Refeição e/ou Vale Alimentação.Outros benefícios:Birthday off;Gympass;Consultoria financeira e empréstimo facilitado;Clube Alelo com diversos descontos em lojas e farmácias;Licença Maternidade de 180 dias;Licença Paternidade de 30 dias;Auxílio creche no primeiro ano do bebê;Vale Transporte conforme a demanda do projeto ou área;Comissionamento por indicação de novos clientes.PROGRAMAS DE DESENVOLVIMENTOUm dos pontos fortes de ser Biper é que ousamos em pensar como empreendedores e moldamos nosso futuro com nossa capacidade de pensar minuciosamente e agir com três passos à frente, pavimentando o caminho para o futuro que nossos clientes querem viver.E para isso, precisamos estar constantemente aprendendo e reaprendendo, somos #LifeLongLearning.Na BIP temos programas consolidados a nível Global e nacional para que você tenha uma jornada de desenvolvimento, crescimento e liberdade para você conquistar o que sonha. Aqui você é o protagonista da sua carreira!Vamos juntos nessa? Confere os principais programas que a BIP pode te oferecer para você chegar aonde deseja:Um centro de CAPACITAÇÃO e FORMAÇÃO Global com os conteúdos e cursos mais atualizados do mercado;Flex Time - um momento da sua semana dedicado para o seu desenvolvimento;Programas de mentoria com Líderes referências em sua atuação;Avaliação de Desempenho semestral;Cultura de Feedback e 1:1 recorrentes com sua liderança e time;Acompanhamento de um Plano de Desenvolvimento personalizado pra você e com seus objetivos;Darwin - Programa global de formação de jovens talentos, para desenvolver soft e hard skills;Grounding –Um programa Global de formação para os profissionais recém contratados em todo o mundo que estão no começo da carreira de consultoria;Induction - Onboarding Internacional conduzido por Heads de RH e negócio para os novos entrantes da Bip de todos os países para promover nossa cultura, valores, proposito e apresentar nossos programas de iniciativa Global. Spinnaker: Treinamento focado em aprimorar habilidades estratégicas de Gerentes e Gerentes Seniores, apoiando e facilitando o desenvolvimento de negócios dentro de um ecossistema complexo.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-12T18:19:26+00:00",
-   "ultima_vez": "2026-11-25T19:56:34+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12825012",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados - TI",
-   "empresa": "Aeris Energy",
-   "local": "Caucaia, Ceará",
-   "uf": "CE",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-11",
-   "link": "https://aeris.gupy.io/job/eyJqb2JJZCI6MTI4MjUwMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Analista de Dados para atuar na coleta, tratamento, análise, modelagem e\ndisponibilização de informações estratégicas para suporte à tomada de decisão\nda organização.\nEste profissional será responsável por transformar\ndados em insights acionáveis, desenvolver indicadores de desempenho, dashboards\ngerenciais e análises preditivas, contribuindo para a melhoria contínua dos\nprocessos, aumento da eficiência operacional e geração de valor para o negócio.\nAtuará em parceria com as áreas corporativas e\noperacionais, compreendendo necessidades, estruturando bases de dados,\nautomatizando processos analíticos e promovendo uma cultura orientada a dados\n(Data Driven). Espera-se forte capacidade analítica, visão de negócio e domínio\ntécnico em manipulação, modelagem e visualização de dados.\nResponsabilidades e atribuiçõesColetar,\nconsolidar, tratar e validar dados provenientes de diferentes fontes.Desenvolver e\nmanter dashboards, relatórios gerenciais e indicadores de desempenho.Realizar análises\nexploratórias e identificar tendências, padrões e oportunidades de melhoria.Traduzir\nnecessidades do negócio em indicadores e soluções analíticas.Desenvolver\nconsultas e rotinas de extração de dados em bancos relacionais.Automatizar\nprocessos de coleta, tratamento e disponibilização de informações.Modelar dados\npara análises operacionais, gerenciais e estratégicas.Monitorar a\nqualidade e consistência dos dados utilizados nas análises.Trabalhar em\nconjunto com áreas de negócio para identificação de oportunidades baseadas em\ndados.Contribuir para\niniciativas de Business Intelligence, Analytics e Transformação Digital.Participar de\nprojetos de integração de dados e evolução da arquitetura analítica da empresa.Apoiar\niniciativas de Inteligência Artificial, Machine Learning e Analytics avançado\nquando aplicável.\nRequisitos e qualificaçõesFormação Acadêmica: Ensino Superior\ncompleto em: Ciência de Dados; Ciência da\nComputação; Sistemas de\nInformação; Engenharia da\nComputação; Engenharia de\nSoftware; Áreas correlatas.Experiência\nmínima de 2 a 4 anos em funções relacionadas à análise de dados, BI ou\nAnalytics.Vivência com\nconstrução de dashboards e indicadores gerenciais.Experiência em\nmanipulação e tratamento de grandes volumes de dados, bancos de dados relacionais, construção de relatórios executivos e operacionais.Participação em\nprojetos de Data Analytics, Data Warehouse ou Data Lake.Experiência com\nMachine Learning e Inteligência Artificial.SQL avançado.Power BI\navançado.Modelagem de\ndados para BI.Python para\nanálise de dados.Bibliotecas de\nmanipulação de dados (Pandas, NumPy).ETL e ELT.Data Warehouse.Data Lake.Integração de\ndados.Microsoft Fabric.Azure Data\nFactory.Machine Learning.Modelos\npreditivos.Processamento de\ndados utilizando IA.\nInformações adicionaisO que oferecemos a você:Assistência Médica;Assistência Odontológica;Vale Alimentação;Refeição - Restaurante Próprio ou Vale Refeição (Dependendo da Unidade);Seguro de Vida;Transporte (Rota Própria);TotalPass;Subsídio Escolar;Participação nos resultados (PLR);Licença Maternidade estendida;Licença Paternidade estendida;Centro Médico Próprio (Atendimento Clínico, Fisioterapêutico, Nutricional, Odontológico e exames Laboratoriais);Universidade Aeris (Diversos treinamentos gratuitos on-line e com emissão de certificado);Kit Natalino.Programas e Parcerias:Programa de reconhecimento de ideias de melhoria - VISA;Participar de Projetos Sociais contribuindo genuinamente com as pessoas;Parceria com AECIPP;Parceria com instituições de ensino que gera descontos diferenciados.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-25T19:56:34+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12794215",
-   "fonte": "Gupy",
-   "titulo": "ADMINISTRADOR DE DADOS",
-   "empresa": "Certsys",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-11",
-   "link": "https://certsys.gupy.io/job/eyJqb2JJZCI6MTI3OTQyMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "SOBRE NÓSDesde 2007 trabalhando com inovação, a Certsys se consolidou como uma forte parceira de Transformação Digital, apoiando empresas disruptivas por meio de soluções digitais completas e escaláveis alinhadas às principais tendências e necessidades do mercado. Temos uma cultura poderosa, conectados de ponta a ponta, colaborativos, ágeis e flexíveis para encarar o novo, transparentes em nossas ações e unidos por um grande propósito: Revolucionar negócios e impactar pessoas, resolvendo desafios complexos através da nossa cultura e tecnologia. Além disso, somos certificados pela GPTW pelo segundo ano consecutivo, sendo uma das melhores empresas para se trabalhar no Brasil.A Certsys é uma empresa especializada em Transformação Digital que, desde 2007, apoia organizações por meio de soluções tecnológicas inovadoras e escaláveis. Com uma cultura colaborativa, ágil e transparente, tem como propósito revolucionar negócios e impactar pessoas por meio da tecnologia. Além disso, é reconhecida como uma das melhores empresas para se trabalhar no Brasil, sendo certificada pelo GPTW por dois anos consecutivos.\nResponsabilidades e atribuiçõesMISSÃO DO CARGO:Garantir a estruturação e manutenção dos modelos de dados da organização, transformando necessidades de negócio em soluções aderentes às regras corporativas, padrões de qualidade, governança e segurança da informação, assegurando a consistência e a confiabilidade dos dados para suportar as aplicações e a tomada de decisão.\nPRINCIPAIS RESPONSABILIDADES:Investigar e identificar, junto aos usuários e áreas de negócio, as regras de negócio e as necessidades de informação associadas;\nElaborar e manter modelos de dados conceituais e lógicos, relacionais ou multidimensionais, representando adequadamente as necessidades do negócio;\nUtilizar o SAP PowerDesigner para criação, documentação, manutenção e evolução dos modelos de dados;\nAplicar os padrões corporativos de qualidade de dados, incluindo normalização, padronização e definição de metadados;\nGarantir a consistência dos modelos de dados e sua aderência às regras de negócio;\nSeguir as diretrizes de governança de dados e de segurança da informação para identificação e proteção de dados sensíveis;\nAplicar as normas, padrões e boas práticas estabelecidas para modelagem de dados;\nSeguir o processo corporativo definido para atendimento das demandas de modelagem, revisão e validação dos modelos de dados;\nInteragir com usuários, analistas, desenvolvedores e DBAs para esclarecer regras de negócio e garantir que os modelos representem corretamente as necessidades das aplicações.\nRequisitos e qualificaçõesVOCÊ PRECISA TER:Modelagem de dados conceitual e lógica, relacional e multidimensional;\nConhecimento de técnicas de normalização de dados e definição/manutenção de metadados;\nConhecimento de regras e boas práticas de modelagem de dados;\nConhecimento em levantamento e análise de regras de negócio e necessidades de informação junto às áreas usuárias;\nConhecimento em governança de dados, qualidade de dados e proteção de dados sensíveis;\nConhecimento em PowerDesigner e de ferramentas CASE para modelagem de dados;\nConhecimento em linguagem SQL e bancos de dados relacionais e NoSQL;\nConhecimento dos processos de validação e revisão de modelos de dados.\nVOCÊ SE DESTACA SE TIVER:Conhecimento em práticas ágeis: Manifesto Ágil; Scrum; XP; Kanban\nFORMAÇÃO ACADÊMICA:Graduação na área de TI ou graduação em qualquer área acompanhada de pós-graduação em TI.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-25T19:56:34+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12794387",
-   "fonte": "Gupy",
-   "titulo": "ADMINISTRADOR DE DADOS",
-   "empresa": "Certsys",
-   "local": "Remoto",
-   "uf": null,
-   "brasil": true,
-   "modalidade": "remoto",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-11",
-   "link": "https://certsys.gupy.io/job/eyJqb2JJZCI6MTI3OTQzODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "SOBRE NÓSDesde 2007 trabalhando com inovação, a Certsys se consolidou como uma forte parceira de Transformação Digital, apoiando empresas disruptivas por meio de soluções digitais completas e escaláveis alinhadas às principais tendências e necessidades do mercado. Temos uma cultura poderosa, conectados de ponta a ponta, colaborativos, ágeis e flexíveis para encarar o novo, transparentes em nossas ações e unidos por um grande propósito: Revolucionar negócios e impactar pessoas, resolvendo desafios complexos através da nossa cultura e tecnologia. Além disso, somos certificados pela GPTW pelo segundo ano consecutivo, sendo uma das melhores empresas para se trabalhar no Brasil.A Certsys é uma empresa especializada em Transformação Digital que, desde 2007, apoia organizações por meio de soluções tecnológicas inovadoras e escaláveis. Com uma cultura colaborativa, ágil e transparente, tem como propósito revolucionar negócios e impactar pessoas por meio da tecnologia. Além disso, é reconhecida como uma das melhores empresas para se trabalhar no Brasil, sendo certificada pelo GPTW por dois anos consecutivos.\nResponsabilidades e atribuiçõesMISSÃO DO CARGO:Garantir a estruturação e manutenção dos modelos de dados da organização, transformando necessidades de negócio em soluções aderentes às regras corporativas, padrões de qualidade, governança e segurança da informação, assegurando a consistência e a confiabilidade dos dados para suportar as aplicações e a tomada de decisão.\nPRINCIPAIS RESPONSABILIDADES:Investigar e identificar, junto aos usuários e áreas de negócio, as regras de negócio e as necessidades de informação associadas;\nElaborar e manter modelos de dados conceituais e lógicos, relacionais ou multidimensionais, representando adequadamente as necessidades do negócio;\nUtilizar o SAP PowerDesigner para criação, documentação, manutenção e evolução dos modelos de dados;\nAplicar os padrões corporativos de qualidade de dados, incluindo normalização, padronização e definição de metadados;\nGarantir a consistência dos modelos de dados e sua aderência às regras de negócio;\nSeguir as diretrizes de governança de dados e de segurança da informação para identificação e proteção de dados sensíveis;\nAplicar as normas, padrões e boas práticas estabelecidas para modelagem de dados;\nSeguir o processo corporativo definido para atendimento das demandas de modelagem, revisão e validação dos modelos de dados;\nInteragir com usuários, analistas, desenvolvedores e DBAs para esclarecer regras de negócio e garantir que os modelos representem corretamente as necessidades das aplicações.\nRequisitos e qualificaçõesVOCÊ PRECISA TER:Modelagem de dados conceitual e lógica, relacional e multidimensional;\nConhecimento de técnicas de normalização de dados e definição/manutenção de metadados;\nConhecimento de regras e boas práticas de modelagem de dados;\nConhecimento em levantamento e análise de regras de negócio e necessidades de informação junto às áreas usuárias;\nConhecimento em governança de dados, qualidade de dados e proteção de dados sensíveis;\nConhecimento em PowerDesigner e de ferramentas CASE para modelagem de dados;\nConhecimento em linguagem SQL e bancos de dados relacionais e NoSQL;\nConhecimento dos processos de validação e revisão de modelos de dados.\nVOCÊ SE DESTACA SE TIVER:Conhecimento em práticas ágeis: Manifesto Ágil; Scrum; XP; Kanban\nFORMAÇÃO ACADÊMICA:Graduação na área de TI ou graduação em qualquer área acompanhada de pós-graduação em TI.",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-25T19:56:34+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12816745",
-   "fonte": "Gupy",
-   "titulo": "Analista de Dados I - Recuperação de Crédito",
-   "empresa": "Viacredi",
-   "local": "Blumenau, Santa Catarina",
-   "uf": "SC",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-11",
-   "link": "https://viacredi.gupy.io/job/eyJqb2JJZCI6MTI4MTY3NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Na Viacredi, todos crescem e se fortalecem juntos. Somos uma cooperativa feita de pessoas para pessoas — com proximidade, confiança e compromisso. Aqui, você tem a oportunidade de transformar vidas e construir sua carreira com propósito. Temos orgulho de conquistar posições de destaque entre as melhores empresas para trabalhar pelo Great Place to Work (GPTW) 2025: 🥇1ª melhor empresa para se trabalhar em SC - categoria grandes empresas. 🥇 1ª melhor instituição financeira para se trabalhar no Brasil - categoria cooperativas de crédito. 🏆 4ª melhor empresa para se trabalhar no Brasil – categoria grandes empresas. 🌟 Certificada com o selo de saúde mental pela Great People Mental Health Valorizamos um ambiente inclusivo e respeitoso. Todas as vagas estão abertas para talentos diversos — pessoas com deficiência, pessoas negras, LGBTQIAPN+, 45+e outros. Importante: toda a comunicação do processo seletivo é feita por e-mail por meio da plataforma Gupy — desde o retorno da triagem até convites para entrevistas e etapas seguintes. Mensagens por WhatsApp são enviadas após a triagem inicial, caso você avance e converse com o recrutador, mas a comunicação principal continua sendo por e-mail. Fique de olho na sua caixa de entrada e no spam!\nResponsabilidades e atribuições\nSuas principais responsabilidades serão:\nCompreender o contexto da carteira de crédito, realizando análises que apoiem a definição de estratégias de recuperação e contribuam para os resultados da cooperativa.\nIdentificar padrões de comportamento, tendências de inadimplência, riscos e oportunidades por meio da análise de dados, métodos estatísticos e técnicas analíticas aplicadas à recuperação de crédito.\nDesenvolver e propor estratégias de cobrança e recuperação, transformando dados em insights acionáveis que apoiem a tomada de decisão e a maximização dos resultados.\nRealizar a segmentação da carteira de atraso, definindo ações específicas conforme perfil do cooperado, faixa de atraso, produto e potencial de recuperação.\nMensurar, monitorar e avaliar a efetividade das estratégias implementadas, acompanhando resultados e propondo ajustes contínuos para ganho de performance.\nDesenvolver e acompanhar indicadores de performance (KPIs), painéis gerenciais e relatórios executivos que proporcionem visibilidade dos resultados e apoiem a gestão da área.\nApoiar a definição e evolução das políticas de negociação e recuperação, contribuindo com análises sobre condições de pagamento, prazos, descontos e demais estratégias de regularização.\nIdentificar oportunidades de melhoria em processos, ferramentas e modelos analíticos, promovendo maior eficiência e assertividade nas ações de recuperação.\nParticipar do desenvolvimento e evolução de soluções analíticas, automações, dashboards e sistemas de apoio à decisão, contribuindo para a transformação digital da área.\nGarantir a qualidade, integridade e consistência dos dados utilizados nas análises, assegurando a confiabilidade das informações e recomendações geradas.\nAplicar boas práticas de mercado, inovação e melhoria contínua, contribuindo para a evolução dos processos e para o alcance dos objetivos estratégicos da cooperativa.\nRequisitos e qualificações\nO que esperamos de você:\nEnsino superior completo ou em andamento em áreas relacionadas à Tecnologia da Informação, Estatística, Análise e Desenvolvimento de Sistemas, Ciência da Computação, Engenharia de Dados, Ciência de Dados ou áreas correlatas.\nConhecimento avançado em Excel, com capacidade para tratamento, análise e consolidação de grandes volumes de dados.\nDomínio de Power BI, incluindo modelagem de dados, desenvolvimento de dashboards, criação de métricas em DAX, utilização da Linguagem M e implementação de atualizações automáticas e eficientes.\nConhecimento em SQL para extração, manipulação e análise de dados provenientes de diferentes fontes.\nCapacidade analítica para identificar padrões, tendências e oportunidades de negócio, transformando dados em informações relevantes para a tomada de decisão.\nHabilidade para construir indicadores, relatórios e visualizações que apoiem o acompanhamento de resultados e a geração de insights estratégicos.\nPerfil orientado à solução de problemas, com atenção à qualidade, consistência e confiabilidade das informações analisadas.\nInteresse por inovação, automação e melhoria contínua de processos relacionados à gestão e análise de dados.\nInformações adicionaisBenefícios:\n😊 Vale Alimentação/Refeição de R$ 2.300,00 - Para você desfrutar de uma refeição deliciosa todos os dias.🎂 Day OFF no mês do seu Aniversário - Para você aproveitar essa data especial do seu jeito.📉 PPR semestral 2x ao ano - Construímos e alcançamos juntos.🎁 13º do Vale Alimentação/Refeição de R$ 600,00 - um benefício pensado para tornar seu fim de ano ainda mais completo.😍 Plano de Saúde - Cuidar da saúde é fundamental.😃 Plano odontológico - Pois a vida é feita de sorrisos.🚌 Vale Transporte – Para o seu deslocamento com segurança.🤝 Seguro de Vida – É bom preveni",
-   "nivel": "junior",
-   "motivo_nivel": "título diz júnior",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-25T19:56:34+00:00",
-   "ativa": false
-  },
-  {
-   "id": "gupy:12870601",
-   "fonte": "Gupy",
-   "titulo": "Analista de Inteligência Competitiva | Foco em dados e Projetos | RODOIL",
-   "empresa": "RodOil Distribuidora de Combustíveis S.A.",
-   "local": "Caxias do Sul, Rio Grande do Sul",
-   "uf": "RS",
-   "brasil": true,
-   "modalidade": "presencial",
-   "contrato": "CLT",
-   "publicada_em": "2026-11-11",
-   "link": "https://rodoil.gupy.io/job/eyJqb2JJZCI6MTI4NzA2MDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Estamos em busca de um(a) Analista de Inteligência de Mercado para atuar na Célula de Inteligência Competitiva (CIC). Este(a) profissional será responsável por transformar dados em informações estratégicas, apoiando a definição de preços, o monitoramento do mercado e a análise de tendências que contribuam para a tomada de decisões do negócio.Buscamos alguém com perfil analítico, colaborativo, que goste de trabalhar com dados e tenha facilidade em se comunicar com diferentes áreas da empresa. \nSe você quer ser protagonista da sua carreira, fazer parte de um time colaborativo e crescer em um ambiente onde gente é a nossa energia, a RodOil pode ser o seu lugar!\nResponsabilidades e atribuiçõesManter, atualizar e disponibilizar dados e indicadores por meio de dashboards e painéis gerenciais.Consolidar e analisar informações provenientes de diferentes fontes internas e externas, transformando dados em insights para apoiar decisões estratégicas.Estruturar variáveis e indicadores para composição dos painéis da Inteligência Competitiva.Realizar análises de preços, custos e movimentos de mercado, elaborando cotações diárias e semanais para suporte à equipe comercial.Monitorar concorrentes, tendências de mercado e movimentações dos principais players do segmento.Desenvolver estudos de precificação, margem de contribuição, rentabilidade e comportamento do mercado spot.Analisar a carteira comercial, identificando oportunidades de segmentação, crescimento e melhoria de resultados.Elaborar relatórios gerenciais, estudos e apresentações para apoiar a tomada de decisão.Atuar em parceria com as áreas Comercial e demais setores da empresa, fornecendo suporte analítico para negociações e estratégias de mercado.Propor melhorias em processos, indicadores e ferramentas de análise de dados.Requisitos e qualificaçõesEnsino superior completo em Administração, Economia, Engenharia, Estatística ou áreas correlatas;Experiência prévia em análise de dados, inteligência de mercado, business intelligence (BI) ou áreas relacionadas;Domínio do Excel e conhecimento em ferramentas de visualização de dados, como Power BI ou Tableau;Capacidade de interpretar, correlacionar e transformar dados estratégicos em insights relevantes para o negócio;Boa comunicação, perfil analítico, pro atividade e organização.Para candidatos(as) internos(as): Estar há, no mínimo, 6 meses na RodOil Comunicar a liderança direta sobre a candidaturaInformações adicionaisBenefícios que fazem a diferença!🏥 Assistência Médica e Hospitalar - Plano de saúde com ampla cobertura, com 50% da mensalidade subsidiada pela empresa.🦷 Convênio Odontológico - Plano odontológico com cobertura nacional e opção de inclusão de dependentes.🍴 Vale Refeição - Crédito mensal proporcional aos dias úteis trabalhados, com desconto simbólico de apenas 10% em folha.🛒 Vale Alimentação - Crédito mensal para compra de alimentos, mantido inclusive durante férias e licenças.🚗 Vale Mobilidade - Crédito mensal para transporte e/ou deslocamento, podendo ser utilizado com combustível, aplicativos de mobilidade ou passagens.💙 Seguro de Vida - Seguro com coberturas amplas (morte, invalidez, acidentes e auxílio funeral), 100% custeado pela RodOil.👶 Licenças Parentais Estendidas - 180 dias de licença-maternidade e 20 dias de licença-paternidade, conforme a Lei nº 11.770.🎭 Parceria SESC - Descontos em cultura, esporte, lazer, turismo e serviços odontológicos, extensivos aos dependentes.👶 Auxílio Creche - Reembolso de despesas com creche ou cuidador infantil, mediante solicitação ao RH.👨‍👩‍👧 Salário-Família - Benefício legal concedido conforme faixa salarial e documentação vigente.🌹 Auxílio Funeral - Benefício concedido em caso de falecimento do colaborador ou de seus dependentes legais.⏳ Adicional por Tempo de Serviço - Reconhecimento pela dedicação e permanência na empresa, conforme critérios da convenção coletiva.🎓 Universidade Corporativa - Plataforma de aprendizagem online com cursos, trilhas de desenvolvimento e conteúdos atualizados, 100% custeada pela RodOil, apoiando o crescimento profissional e o aprendizado contínuo.🚑 Convênio Resgate Sul - Assistência emergencial com mensalidade 100% custeada pela empresa para o colaborador.☕ Cozinha Equipada - Espaços com geladeiras e micro-ondas, proporcionando mais conforto nas refeições.🍽️ Convênios e Parcerias - Convênios com restaurantes, além de instituições de ensino e academias e muito mais.🏪 Loja de Conveniência na Sede (TriShop) - Mais praticidade para o dia a dia, com acesso facilitado a produtos essenciais.🧉 Chimarrão - Erva-mate e máquina de água quente à disposição dos colaboradores.☕ Máquina de Café Nestlé - Mais de 10 opções de bebidas, disponíveis a custo simbólico para o colaborador.Todas as nossas vagas também estão abertas para colaboradores(as) da RodOil. Se você já faz parte do nosso time e se identifica com essa oportunidade, candidate-se até o dia 20/11/2026.Valorizamos o protagonismo interno e incentivamos o desenvolvimento das nossas pessoas",
-   "nivel": "nao_informado",
-   "motivo_nivel": "sem nível no título nem sinais de sênior/pleno",
-   "primeira_vez": "2026-11-11T17:53:31+00:00",
-   "ultima_vez": "2026-11-25T19:56:34+00:00",
    "ativa": false
   }
  ]
